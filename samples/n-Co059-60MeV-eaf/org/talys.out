@@ -6,7 +6,7 @@
  Dimensions - Cross sections: mb, Energies: MeV, Angles: degrees
 
  User: Arjan Koning
- Date: 2026-10-20
+ Date: 2026-11-01
 
  ########## USER INPUT ##########
 
@@ -491,7 +491,7 @@ file: arrays.out
  Parity=+  J= 4.0  j= 0.5  l= 1  T(j,l)= 2.57615E-05  Sum over outgoing channels= 2.57615E-05  Ratio= 1.00000
  Parity=+  J= 4.0  j= 1.5  l= 1  T(j,l)= 2.72760E-05  Sum over outgoing channels= 2.72760E-05  Ratio= 1.00000
  Parity=+  J= 4.0  j= 2.5  l= 3  T(j,l)= 4.58934E-13  Sum over outgoing channels= 4.58933E-13  Ratio= 1.00000
- Parity=+  J= 4.0  j= 3.5  l= 3  T(j,l)= 5.99255E-13  Sum over outgoing channels= 5.99255E-13  Ratio= 1.00000
+ Parity=+  J= 4.0  j= 3.5  l= 3  T(j,l)= 5.99255E-13  Sum over outgoing channels= 5.99254E-13  Ratio= 1.00000
  Parity=+  J= 5.0  j= 1.5  l= 1  T(j,l)= 2.72760E-05  Sum over outgoing channels= 2.72760E-05  Ratio= 1.00000
  Parity=+  J= 5.0  j= 2.5  l= 3  T(j,l)= 4.58934E-13  Sum over outgoing channels= 4.58934E-13  Ratio= 1.00000
  Parity=+  J= 5.0  j= 3.5  l= 3  T(j,l)= 5.99255E-13  Sum over outgoing channels= 5.99254E-13  Ratio= 1.00000
@@ -1055,11 +1055,11 @@ file: ngang.L30
                                                              1     9.23977E+01  0.62256   6.28000E+02 sec. 
     0   0   0   0   0   1    1.00000E-20  (n,a)                                                     6.73784E-23
 
- Absorption cross section                 :   148.41559
+ Absorption cross section                 :   148.41560
 
- Sum over exclusive channel cross sections:   148.41559
+ Sum over exclusive channel cross sections:   148.41560
  (n,gn) + (n,gp) +...(n,ga) cross sections:     0.00025
- Total                                    :   148.41583
+ Total                                    :   148.41585
  Non-elastic cross section                :   151.22070
 
  Check of particle production cross sections
@@ -1179,7 +1179,7 @@ file: ngang.L30
  Parity=-  J= 1.0  j= 3.5  l= 4  T(j,l)= 3.35999E-13  Sum over outgoing channels= 3.35999E-13  Ratio= 1.00000
  Parity=-  J= 1.0  j= 4.5  l= 4  T(j,l)= 3.04266E-13  Sum over outgoing channels= 3.04266E-13  Ratio= 1.00000
  Parity=-  J= 2.0  j= 1.5  l= 2  T(j,l)= 6.93098E-06  Sum over outgoing channels= 6.93098E-06  Ratio= 1.00000
- Parity=-  J= 2.0  j= 2.5  l= 2  T(j,l)= 9.42556E-06  Sum over outgoing channels= 9.42555E-06  Ratio= 1.00000
+ Parity=-  J= 2.0  j= 2.5  l= 2  T(j,l)= 9.42556E-06  Sum over outgoing channels= 9.42554E-06  Ratio= 1.00000
  Parity=-  J= 2.0  j= 3.5  l= 4  T(j,l)= 3.35999E-13  Sum over outgoing channels= 3.35999E-13  Ratio= 1.00000
  Parity=-  J= 2.0  j= 4.5  l= 4  T(j,l)= 3.04266E-13  Sum over outgoing channels= 3.04266E-13  Ratio= 1.00000
  Parity=-  J= 3.0  j= 0.5  l= 0  T(j,l)= 2.27161E-01  Sum over outgoing channels= 2.27132E-01  Ratio= 1.00013
@@ -1307,11 +1307,11 @@ file: ngang.L30
                                                              1     5.48352E+01  0.61633   6.28000E+02 sec. 
     0   0   0   0   0   1    1.00000E-20  (n,a)                                                     1.12397E-22
 
- Absorption cross section                 :    88.97058
+ Absorption cross section                 :    88.97057
 
- Sum over exclusive channel cross sections:    88.97058
+ Sum over exclusive channel cross sections:    88.97057
  (n,gn) + (n,gp) +...(n,ga) cross sections:     0.00015
- Total                                    :    88.97073
+ Total                                    :    88.97071
  Non-elastic cross section                :    91.02832
 
  Check of particle production cross sections
@@ -1469,7 +1469,7 @@ file: ngang.L30
  Parity=-  J= 8.0  j= 6.5  l= 6  T(j,l)= 3.13039E-19  Sum over outgoing channels= 3.13038E-19  Ratio= 1.00000
  Parity=-  J= 9.0  j= 5.5  l= 6  T(j,l)= 2.93377E-19  Sum over outgoing channels= 2.93377E-19  Ratio= 1.00000
  Parity=-  J= 9.0  j= 6.5  l= 6  T(j,l)= 3.13039E-19  Sum over outgoing channels= 3.13039E-19  Ratio= 1.00000
- Parity=-  J=10.0  j= 6.5  l= 6  T(j,l)= 3.13039E-19  Sum over outgoing channels= 3.13039E-19  Ratio= 1.00000
+ Parity=-  J=10.0  j= 6.5  l= 6  T(j,l)= 3.13039E-19  Sum over outgoing channels= 3.13038E-19  Ratio= 1.00000
  Parity=+  J= 0.0  j= 3.5  l= 3  T(j,l)= 5.83720E-09  Sum over outgoing channels= 5.83720E-09  Ratio= 1.00000
  Parity=+  J= 1.0  j= 2.5  l= 3  T(j,l)= 4.46117E-09  Sum over outgoing channels= 4.46117E-09  Ratio= 1.00000
  Parity=+  J= 1.0  j= 3.5  l= 3  T(j,l)= 5.83720E-09  Sum over outgoing channels= 5.83720E-09  Ratio= 1.00000
@@ -2076,7 +2076,7 @@ file: ngang.L30
  Parity=+  J= 6.0  j= 6.5  l= 7  T(j,l)= 1.43715E-17  Sum over outgoing channels= 1.43715E-17  Ratio= 1.00000
  Parity=+  J= 6.0  j= 7.5  l= 7  T(j,l)= 1.46250E-17  Sum over outgoing channels= 1.46250E-17  Ratio= 1.00000
  Parity=+  J= 7.0  j= 3.5  l= 3  T(j,l)= 1.62792E-06  Sum over outgoing channels= 1.62792E-06  Ratio= 1.00000
- Parity=+  J= 7.0  j= 4.5  l= 5  T(j,l)= 7.68487E-12  Sum over outgoing channels= 7.68486E-12  Ratio= 1.00000
+ Parity=+  J= 7.0  j= 4.5  l= 5  T(j,l)= 7.68487E-12  Sum over outgoing channels= 7.68487E-12  Ratio= 1.00000
  Parity=+  J= 7.0  j= 5.5  l= 5  T(j,l)= 1.06615E-11  Sum over outgoing channels= 1.06615E-11  Ratio= 1.00000
  Parity=+  J= 7.0  j= 6.5  l= 7  T(j,l)= 1.43715E-17  Sum over outgoing channels= 1.43715E-17  Ratio= 1.00000
  Parity=+  J= 7.0  j= 7.5  l= 7  T(j,l)= 1.46250E-17  Sum over outgoing channels= 1.46250E-17  Ratio= 1.00000
@@ -2752,7 +2752,7 @@ file: ngang.L30
  3. Total particle production cross sections
 
  gamma   = 1.52495E+01    Multiplicity= 1.72628E+00
- neutron = 9.21899E-04    Multiplicity= 1.04361E-04
+ neutron = 9.21898E-04    Multiplicity= 1.04361E-04
  proton  = 0.00000E+00    Multiplicity= 0.00000E+00
  deuteron= 0.00000E+00    Multiplicity= 0.00000E+00
  triton  = 0.00000E+00    Multiplicity= 0.00000E+00
@@ -2801,7 +2801,7 @@ file: ngang.L30
  Check of particle production cross sections
  (Only applies if non-elastic cross section is exhausted by exclusive cross sections)
 
- neutron = 9.21899E-04    Summed exclusive cross sections= 0.00000E+00
+ neutron = 9.21898E-04    Summed exclusive cross sections= 0.00000E+00
  proton  = 0.00000E+00    Summed exclusive cross sections= 0.00000E+00
  deuteron= 0.00000E+00    Summed exclusive cross sections= 0.00000E+00
  triton  = 0.00000E+00    Summed exclusive cross sections= 0.00000E+00
@@ -5071,7 +5071,7 @@ file: ngang.L30
  Parity=-  J=10.0  j= 6.5  l= 6  T(j,l)= 3.21014E-08  Sum over outgoing channels= 3.21014E-08  Ratio= 1.00000
  Parity=-  J=10.0  j= 7.5  l= 8  T(j,l)= 5.68079E-12  Sum over outgoing channels= 5.68078E-12  Ratio= 1.00000
  Parity=-  J=10.0  j= 8.5  l= 8  T(j,l)= 5.71106E-12  Sum over outgoing channels= 5.71106E-12  Ratio= 1.00000
- Parity=-  J=10.0  j= 9.5  l=10  T(j,l)= 1.10963E-15  Sum over outgoing channels= 1.10963E-15  Ratio= 1.00000
+ Parity=-  J=10.0  j= 9.5  l=10  T(j,l)= 1.10963E-15  Sum over outgoing channels= 1.10962E-15  Ratio= 1.00000
  Parity=-  J=10.0  j=10.5  l=10  T(j,l)= 1.10852E-15  Sum over outgoing channels= 1.10852E-15  Ratio= 1.00000
  Parity=-  J=10.0  j=11.5  l=12  T(j,l)= 2.25100E-19  Sum over outgoing channels= 2.25100E-19  Ratio= 1.00000
  Parity=-  J=10.0  j=12.5  l=12  T(j,l)= 2.24679E-19  Sum over outgoing channels= 2.24679E-19  Ratio= 1.00000
@@ -5856,7 +5856,7 @@ file: naang.L01
  Parity=-  J=13.0  j=12.5  l=12  T(j,l)= 1.35917E-17  Sum over outgoing channels= 1.35917E-17  Ratio= 1.00000
  Parity=-  J=14.0  j=10.5  l=10  T(j,l)= 3.49659E-14  Sum over outgoing channels= 3.49659E-14  Ratio= 1.00000
  Parity=-  J=14.0  j=11.5  l=12  T(j,l)= 1.36179E-17  Sum over outgoing channels= 1.36179E-17  Ratio= 1.00000
- Parity=-  J=14.0  j=12.5  l=12  T(j,l)= 1.35917E-17  Sum over outgoing channels= 1.35916E-17  Ratio= 1.00000
+ Parity=-  J=14.0  j=12.5  l=12  T(j,l)= 1.35917E-17  Sum over outgoing channels= 1.35917E-17  Ratio= 1.00000
  Parity=-  J=15.0  j=11.5  l=12  T(j,l)= 1.36179E-17  Sum over outgoing channels= 1.36179E-17  Ratio= 1.00000
  Parity=-  J=15.0  j=12.5  l=12  T(j,l)= 1.35917E-17  Sum over outgoing channels= 1.35917E-17  Ratio= 1.00000
  Parity=-  J=16.0  j=12.5  l=12  T(j,l)= 1.35917E-17  Sum over outgoing channels= 1.35916E-17  Ratio= 1.00000
@@ -6683,7 +6683,7 @@ file: naang.L08
  Parity=-  J= 9.0  j=11.5  l=12  T(j,l)= 2.84020E-16  Sum over outgoing channels= 2.84020E-16  Ratio= 1.00000
  Parity=-  J= 9.0  j=12.5  l=12  T(j,l)= 2.83455E-16  Sum over outgoing channels= 2.83455E-16  Ratio= 1.00000
  Parity=-  J=10.0  j= 6.5  l= 6  T(j,l)= 1.36662E-06  Sum over outgoing channels= 1.36662E-06  Ratio= 1.00000
- Parity=-  J=10.0  j= 7.5  l= 8  T(j,l)= 7.43301E-10  Sum over outgoing channels= 7.43301E-10  Ratio= 1.00000
+ Parity=-  J=10.0  j= 7.5  l= 8  T(j,l)= 7.43301E-10  Sum over outgoing channels= 7.43302E-10  Ratio= 1.00000
  Parity=-  J=10.0  j= 8.5  l= 8  T(j,l)= 7.47963E-10  Sum over outgoing channels= 7.47963E-10  Ratio= 1.00000
  Parity=-  J=10.0  j= 9.5  l=10  T(j,l)= 4.50979E-13  Sum over outgoing channels= 4.50979E-13  Ratio= 1.00000
  Parity=-  J=10.0  j=10.5  l=10  T(j,l)= 4.50536E-13  Sum over outgoing channels= 4.50536E-13  Ratio= 1.00000
@@ -8138,7 +8138,7 @@ file: naang.L16
  Parity=-  J=12.0  j=12.5  l=12  T(j,l)= 8.83390E-15  Sum over outgoing channels= 8.83390E-15  Ratio= 1.00000
  Parity=-  J=12.0  j=13.5  l=14  T(j,l)= 9.89789E-18  Sum over outgoing channels= 9.89789E-18  Ratio= 1.00000
  Parity=-  J=12.0  j=14.5  l=14  T(j,l)= 9.87378E-18  Sum over outgoing channels= 9.87378E-18  Ratio= 1.00000
- Parity=-  J=12.0  j=15.5  l=16  T(j,l)= 1.05124E-20  Sum over outgoing channels= 1.05124E-20  Ratio= 1.00000
+ Parity=-  J=12.0  j=15.5  l=16  T(j,l)= 1.05124E-20  Sum over outgoing channels= 1.05123E-20  Ratio= 1.00000
  Parity=-  J=13.0  j= 9.5  l=10  T(j,l)= 8.15349E-12  Sum over outgoing channels= 8.15349E-12  Ratio= 1.00000
  Parity=-  J=13.0  j=10.5  l=10  T(j,l)= 8.14556E-12  Sum over outgoing channels= 8.14556E-12  Ratio= 1.00000
  Parity=-  J=13.0  j=11.5  l=12  T(j,l)= 8.85237E-15  Sum over outgoing channels= 8.85237E-15  Ratio= 1.00000
@@ -8891,7 +8891,7 @@ file: naang.L22
     n   p   d   t   h   a                                        cross section   ratio
     0   0   0   0   0   0    1.74321E+00  (n,g)                                                     1.41343E-03
                                                              0     8.37617E-01  0.48050
-                                                             1     9.05590E-01  0.51950   6.28000E+02 sec. 
+                                                             1     9.05591E-01  0.51950   6.28000E+02 sec. 
     1   0   0   0   0   0    1.23149E+03  (n,n')                                                    9.98524E-01
     0   1   0   0   0   0    7.74840E-02  (n,p)                                                     6.28258E-05
     0   0   0   0   0   1    5.52033E-07  (n,a)                                                     4.47601E-10
@@ -9939,7 +9939,7 @@ file: naang.L30
  Parity=+  J=14.0  j=11.5  l=11  T(j,l)= 3.00896E-12  Sum over outgoing channels= 3.00896E-12  Ratio= 1.00000
  Parity=+  J=14.0  j=12.5  l=13  T(j,l)= 5.07178E-15  Sum over outgoing channels= 5.07178E-15  Ratio= 1.00000
  Parity=+  J=14.0  j=13.5  l=13  T(j,l)= 5.05957E-15  Sum over outgoing channels= 5.05957E-15  Ratio= 1.00000
- Parity=+  J=14.0  j=14.5  l=15  T(j,l)= 8.58769E-18  Sum over outgoing channels= 8.58769E-18  Ratio= 1.00000
+ Parity=+  J=14.0  j=14.5  l=15  T(j,l)= 8.58769E-18  Sum over outgoing channels= 8.58768E-18  Ratio= 1.00000
  Parity=+  J=14.0  j=15.5  l=15  T(j,l)= 8.56473E-18  Sum over outgoing channels= 8.56473E-18  Ratio= 1.00000
  Parity=+  J=14.0  j=16.5  l=17  T(j,l)= 1.31932E-20  Sum over outgoing channels= 1.31932E-20  Ratio= 1.00000
  Parity=+  J=14.0  j=17.5  l=17  T(j,l)= 1.31563E-20  Sum over outgoing channels= 1.31563E-20  Ratio= 1.00000
@@ -10441,7 +10441,7 @@ file: naang.L30
  Parity=-  J=14.0  j=12.5  l=12  T(j,l)= 2.60927E-13  Sum over outgoing channels= 2.60790E-13  Ratio= 1.00053
  Parity=-  J=14.0  j=13.5  l=14  T(j,l)= 5.02940E-16  Sum over outgoing channels= 5.02677E-16  Ratio= 1.00052
  Parity=-  J=14.0  j=14.5  l=14  T(j,l)= 5.01639E-16  Sum over outgoing channels= 5.01376E-16  Ratio= 1.00052
- Parity=-  J=14.0  j=15.5  l=16  T(j,l)= 9.32521E-19  Sum over outgoing channels= 9.32031E-19  Ratio= 1.00052
+ Parity=-  J=14.0  j=15.5  l=16  T(j,l)= 9.32521E-19  Sum over outgoing channels= 9.32031E-19  Ratio= 1.00053
  Parity=-  J=14.0  j=16.5  l=16  T(j,l)= 9.29883E-19  Sum over outgoing channels= 9.29394E-19  Ratio= 1.00053
  Parity=-  J=15.0  j=11.5  l=12  T(j,l)= 2.61505E-13  Sum over outgoing channels= 2.61505E-13  Ratio= 1.00000
  Parity=-  J=15.0  j=12.5  l=12  T(j,l)= 2.60927E-13  Sum over outgoing channels= 2.60927E-13  Ratio= 1.00000
@@ -11690,7 +11690,7 @@ file: naang.L30
  Parity=-  J=10.0  j=13.5  l=14  T(j,l)= 2.45627E-15  Sum over outgoing channels= 2.45566E-15  Ratio= 1.00025
  Parity=-  J=11.0  j= 7.5  l= 8  T(j,l)= 2.00753E-07  Sum over outgoing channels= 1.99150E-07  Ratio= 1.00805
  Parity=-  J=11.0  j= 8.5  l= 8  T(j,l)= 2.02519E-07  Sum over outgoing channels= 2.00901E-07  Ratio= 1.00805
- Parity=-  J=11.0  j= 9.5  l=10  T(j,l)= 4.45644E-10  Sum over outgoing channels= 4.42080E-10  Ratio= 1.00806
+ Parity=-  J=11.0  j= 9.5  l=10  T(j,l)= 4.45644E-10  Sum over outgoing channels= 4.42079E-10  Ratio= 1.00806
  Parity=-  J=11.0  j=10.5  l=10  T(j,l)= 4.45225E-10  Sum over outgoing channels= 4.41664E-10  Ratio= 1.00806
  Parity=-  J=11.0  j=11.5  l=12  T(j,l)= 1.02581E-12  Sum over outgoing channels= 1.01760E-12  Ratio= 1.00806
  Parity=-  J=11.0  j=12.5  l=12  T(j,l)= 1.02347E-12  Sum over outgoing channels= 1.01528E-12  Ratio= 1.00806
@@ -11729,7 +11729,7 @@ file: naang.L30
  Parity=-  J=15.0  j=17.5  l=18  T(j,l)= 1.15098E-20  Sum over outgoing channels= 1.15033E-20  Ratio= 1.00057
  Parity=-  J=15.0  j=18.5  l=18  T(j,l)= 1.14749E-20  Sum over outgoing channels= 1.14684E-20  Ratio= 1.00057
  Parity=-  J=16.0  j=12.5  l=12  T(j,l)= 1.02347E-12  Sum over outgoing channels= 1.02277E-12  Ratio= 1.00069
- Parity=-  J=16.0  j=13.5  l=14  T(j,l)= 2.45627E-15  Sum over outgoing channels= 2.45458E-15  Ratio= 1.00069
+ Parity=-  J=16.0  j=13.5  l=14  T(j,l)= 2.45627E-15  Sum over outgoing channels= 2.45459E-15  Ratio= 1.00069
  Parity=-  J=16.0  j=14.5  l=14  T(j,l)= 2.44970E-15  Sum over outgoing channels= 2.44801E-15  Ratio= 1.00069
  Parity=-  J=16.0  j=15.5  l=16  T(j,l)= 5.71229E-18  Sum over outgoing channels= 5.70836E-18  Ratio= 1.00069
  Parity=-  J=16.0  j=16.5  l=16  T(j,l)= 5.69578E-18  Sum over outgoing channels= 5.69187E-18  Ratio= 1.00069
@@ -11833,7 +11833,7 @@ file: naang.L30
  Parity=+  J=11.0  j= 9.5  l= 9  T(j,l)= 9.44773E-09  Sum over outgoing channels= 9.41520E-09  Ratio= 1.00345
  Parity=+  J=11.0  j=10.5  l=11  T(j,l)= 2.12525E-11  Sum over outgoing channels= 2.11793E-11  Ratio= 1.00346
  Parity=+  J=11.0  j=11.5  l=11  T(j,l)= 2.12129E-11  Sum over outgoing channels= 2.11398E-11  Ratio= 1.00346
- Parity=+  J=11.0  j=12.5  l=13  T(j,l)= 5.00699E-14  Sum over outgoing channels= 4.98974E-14  Ratio= 1.00346
+ Parity=+  J=11.0  j=12.5  l=13  T(j,l)= 5.00699E-14  Sum over outgoing channels= 4.98975E-14  Ratio= 1.00346
  Parity=+  J=11.0  j=13.5  l=13  T(j,l)= 4.99433E-14  Sum over outgoing channels= 4.97713E-14  Ratio= 1.00346
  Parity=+  J=11.0  j=14.5  l=15  T(j,l)= 1.19721E-16  Sum over outgoing channels= 1.19309E-16  Ratio= 1.00346
  Parity=+  J=12.0  j= 8.5  l= 9  T(j,l)= 9.43334E-09  Sum over outgoing channels= 9.33223E-09  Ratio= 1.01083
@@ -11858,7 +11858,7 @@ file: naang.L30
  Parity=+  J=14.0  j=13.5  l=13  T(j,l)= 4.99433E-14  Sum over outgoing channels= 4.98409E-14  Ratio= 1.00205
  Parity=+  J=14.0  j=14.5  l=15  T(j,l)= 1.19721E-16  Sum over outgoing channels= 1.19476E-16  Ratio= 1.00206
  Parity=+  J=14.0  j=15.5  l=15  T(j,l)= 1.19386E-16  Sum over outgoing channels= 1.19141E-16  Ratio= 1.00206
- Parity=+  J=14.0  j=16.5  l=17  T(j,l)= 2.62810E-19  Sum over outgoing channels= 2.62271E-19  Ratio= 1.00206
+ Parity=+  J=14.0  j=16.5  l=17  T(j,l)= 2.62810E-19  Sum over outgoing channels= 2.62271E-19  Ratio= 1.00205
  Parity=+  J=14.0  j=17.5  l=17  T(j,l)= 2.62047E-19  Sum over outgoing channels= 2.61509E-19  Ratio= 1.00206
  Parity=+  J=15.0  j=11.5  l=11  T(j,l)= 2.12129E-11  Sum over outgoing channels= 2.12008E-11  Ratio= 1.00057
  Parity=+  J=15.0  j=12.5  l=13  T(j,l)= 5.00699E-14  Sum over outgoing channels= 5.00414E-14  Ratio= 1.00057
@@ -13106,7 +13106,7 @@ file: naang.L30
  Parity=+  J= 3.0  j= 0.5  l= 1  T(j,l)= 5.33349E-01  Sum over outgoing channels= 5.33349E-01  Ratio= 1.00000
  Parity=+  J= 3.0  j= 1.5  l= 1  T(j,l)= 5.90129E-01  Sum over outgoing channels= 5.90128E-01  Ratio= 1.00000
  Parity=+  J= 3.0  j= 2.5  l= 3  T(j,l)= 2.39463E-01  Sum over outgoing channels= 2.39463E-01  Ratio= 1.00000
- Parity=+  J= 3.0  j= 3.5  l= 3  T(j,l)= 4.26015E-01  Sum over outgoing channels= 4.26014E-01  Ratio= 1.00000
+ Parity=+  J= 3.0  j= 3.5  l= 3  T(j,l)= 4.26015E-01  Sum over outgoing channels= 4.26015E-01  Ratio= 1.00000
  Parity=+  J= 3.0  j= 4.5  l= 5  T(j,l)= 3.95900E-03  Sum over outgoing channels= 3.95900E-03  Ratio= 1.00000
  Parity=+  J= 3.0  j= 5.5  l= 5  T(j,l)= 6.92509E-03  Sum over outgoing channels= 6.92509E-03  Ratio= 1.00000
  Parity=+  J= 3.0  j= 6.5  l= 7  T(j,l)= 8.91063E-06  Sum over outgoing channels= 8.91064E-06  Ratio= 1.00000
@@ -13765,11 +13765,11 @@ file: naang.L30
  Parity=-  J=21.0  j=18.5  l=18  T(j,l)= 1.62796E-19  Sum over outgoing channels= 1.62566E-19  Ratio= 1.00141
  Parity=-  J=22.0  j=18.5  l=18  T(j,l)= 1.62796E-19  Sum over outgoing channels= 1.62736E-19  Ratio= 1.00037
  Parity=+  J= 0.0  j= 3.5  l= 3  T(j,l)= 4.73988E-01  Sum over outgoing channels= 4.73988E-01  Ratio= 1.00000
- Parity=+  J= 1.0  j= 2.5  l= 3  T(j,l)= 2.68428E-01  Sum over outgoing channels= 2.68429E-01  Ratio= 1.00000
+ Parity=+  J= 1.0  j= 2.5  l= 3  T(j,l)= 2.68428E-01  Sum over outgoing channels= 2.68428E-01  Ratio= 1.00000
  Parity=+  J= 1.0  j= 3.5  l= 3  T(j,l)= 4.73988E-01  Sum over outgoing channels= 4.73988E-01  Ratio= 1.00000
  Parity=+  J= 1.0  j= 4.5  l= 5  T(j,l)= 5.10774E-03  Sum over outgoing channels= 5.10774E-03  Ratio= 1.00000
  Parity=+  J= 2.0  j= 1.5  l= 1  T(j,l)= 6.02852E-01  Sum over outgoing channels= 6.02852E-01  Ratio= 1.00000
- Parity=+  J= 2.0  j= 2.5  l= 3  T(j,l)= 2.68428E-01  Sum over outgoing channels= 2.68429E-01  Ratio= 1.00000
+ Parity=+  J= 2.0  j= 2.5  l= 3  T(j,l)= 2.68428E-01  Sum over outgoing channels= 2.68428E-01  Ratio= 1.00000
  Parity=+  J= 2.0  j= 3.5  l= 3  T(j,l)= 4.73988E-01  Sum over outgoing channels= 4.73987E-01  Ratio= 1.00000
  Parity=+  J= 2.0  j= 4.5  l= 5  T(j,l)= 5.10774E-03  Sum over outgoing channels= 5.10774E-03  Ratio= 1.00000
  Parity=+  J= 2.0  j= 5.5  l= 5  T(j,l)= 9.04114E-03  Sum over outgoing channels= 9.04112E-03  Ratio= 1.00000
@@ -13854,7 +13854,7 @@ file: naang.L30
  Parity=+  J=12.0  j=15.5  l=15  T(j,l)= 1.07491E-15  Sum over outgoing channels= 1.05479E-15  Ratio= 1.01907
  Parity=+  J=13.0  j= 9.5  l= 9  T(j,l)= 3.64207E-08  Sum over outgoing channels= 3.16202E-08  Ratio= 1.15182
  Parity=+  J=13.0  j=10.5  l=11  T(j,l)= 1.08320E-10  Sum over outgoing channels= 9.40254E-11  Ratio= 1.15203
- Parity=+  J=13.0  j=11.5  l=11  T(j,l)= 1.08111E-10  Sum over outgoing channels= 9.38439E-11  Ratio= 1.15203
+ Parity=+  J=13.0  j=11.5  l=11  T(j,l)= 1.08111E-10  Sum over outgoing channels= 9.38440E-11  Ratio= 1.15203
  Parity=+  J=13.0  j=12.5  l=13  T(j,l)= 3.37858E-13  Sum over outgoing channels= 2.93273E-13  Ratio= 1.15203
  Parity=+  J=13.0  j=13.5  l=13  T(j,l)= 3.36965E-13  Sum over outgoing channels= 2.92497E-13  Ratio= 1.15203
  Parity=+  J=13.0  j=14.5  l=15  T(j,l)= 1.07807E-15  Sum over outgoing channels= 9.35803E-16  Ratio= 1.15203
@@ -14362,7 +14362,7 @@ file: naang.L30
  Parity=-  J=10.0  j= 7.5  l= 8  T(j,l)= 9.65169E-07  Sum over outgoing channels= 9.65167E-07  Ratio= 1.00000
  Parity=-  J=10.0  j= 8.5  l= 8  T(j,l)= 9.74929E-07  Sum over outgoing channels= 9.74926E-07  Ratio= 1.00000
  Parity=-  J=10.0  j= 9.5  l=10  T(j,l)= 3.08291E-09  Sum over outgoing channels= 3.08290E-09  Ratio= 1.00000
- Parity=-  J=10.0  j=10.5  l=10  T(j,l)= 3.08012E-09  Sum over outgoing channels= 3.08010E-09  Ratio= 1.00000
+ Parity=-  J=10.0  j=10.5  l=10  T(j,l)= 3.08012E-09  Sum over outgoing channels= 3.08011E-09  Ratio= 1.00000
  Parity=-  J=10.0  j=11.5  l=12  T(j,l)= 1.02019E-11  Sum over outgoing channels= 1.02019E-11  Ratio= 1.00000
  Parity=-  J=10.0  j=12.5  l=12  T(j,l)= 1.01772E-11  Sum over outgoing channels= 1.01772E-11  Ratio= 1.00000
  Parity=-  J=10.0  j=13.5  l=14  T(j,l)= 3.53095E-14  Sum over outgoing channels= 3.53094E-14  Ratio= 1.00000
@@ -14382,7 +14382,7 @@ file: naang.L30
  Parity=-  J=12.0  j=13.5  l=14  T(j,l)= 3.53095E-14  Sum over outgoing channels= 3.38558E-14  Ratio= 1.04294
  Parity=-  J=12.0  j=14.5  l=14  T(j,l)= 3.52088E-14  Sum over outgoing channels= 3.37593E-14  Ratio= 1.04294
  Parity=-  J=12.0  j=15.5  l=16  T(j,l)= 1.20442E-16  Sum over outgoing channels= 1.15484E-16  Ratio= 1.04294
- Parity=-  J=13.0  j= 9.5  l=10  T(j,l)= 3.08291E-09  Sum over outgoing channels= 2.90136E-09  Ratio= 1.06257
+ Parity=-  J=13.0  j= 9.5  l=10  T(j,l)= 3.08291E-09  Sum over outgoing channels= 2.90137E-09  Ratio= 1.06257
  Parity=-  J=13.0  j=10.5  l=10  T(j,l)= 3.08012E-09  Sum over outgoing channels= 2.89874E-09  Ratio= 1.06257
  Parity=-  J=13.0  j=11.5  l=12  T(j,l)= 1.02019E-11  Sum over outgoing channels= 9.60113E-12  Ratio= 1.06258
  Parity=-  J=13.0  j=12.5  l=12  T(j,l)= 1.01772E-11  Sum over outgoing channels= 9.57786E-12  Ratio= 1.06258
@@ -15912,7 +15912,7 @@ file: naang.L30
  Parity=+  J=14.0  j=17.5  l=17  T(j,l)= 2.70023E-17  Sum over outgoing channels= 2.42141E-17  Ratio= 1.11515
  Parity=+  J=15.0  j=11.5  l=11  T(j,l)= 4.34587E-10  Sum over outgoing channels= 4.22558E-10  Ratio= 1.02847
  Parity=+  J=15.0  j=12.5  l=13  T(j,l)= 1.72599E-12  Sum over outgoing channels= 1.67821E-12  Ratio= 1.02847
- Parity=+  J=15.0  j=13.5  l=13  T(j,l)= 1.72121E-12  Sum over outgoing channels= 1.67355E-12  Ratio= 1.02847
+ Parity=+  J=15.0  j=13.5  l=13  T(j,l)= 1.72121E-12  Sum over outgoing channels= 1.67356E-12  Ratio= 1.02847
  Parity=+  J=15.0  j=14.5  l=15  T(j,l)= 7.04997E-15  Sum over outgoing channels= 6.85479E-15  Ratio= 1.02847
  Parity=+  J=15.0  j=15.5  l=15  T(j,l)= 7.02839E-15  Sum over outgoing channels= 6.83381E-15  Ratio= 1.02847
  Parity=+  J=15.0  j=16.5  l=17  T(j,l)= 2.70895E-17  Sum over outgoing channels= 2.63395E-17  Ratio= 1.02847
@@ -15941,8 +15941,8 @@ file: naang.L30
  Parity=+  J=18.0  j=19.5  l=19  T(j,l)= 8.70129E-20  Sum over outgoing channels= 4.85869E-20  Ratio= 1.79087
  Parity=+  J=19.0  j=15.5  l=15  T(j,l)= 7.02839E-15  Sum over outgoing channels= 5.42186E-15  Ratio= 1.29631
  Parity=+  J=19.0  j=16.5  l=17  T(j,l)= 2.70895E-17  Sum over outgoing channels= 2.06496E-17  Ratio= 1.31186
- Parity=+  J=19.0  j=17.5  l=17  T(j,l)= 2.70023E-17  Sum over outgoing channels= 2.05831E-17  Ratio= 1.31186
- Parity=+  J=19.0  j=18.5  l=19  T(j,l)= 8.73026E-20  Sum over outgoing channels= 6.65455E-20  Ratio= 1.31192
+ Parity=+  J=19.0  j=17.5  l=17  T(j,l)= 2.70023E-17  Sum over outgoing channels= 2.05832E-17  Ratio= 1.31186
+ Parity=+  J=19.0  j=18.5  l=19  T(j,l)= 8.73026E-20  Sum over outgoing channels= 6.65454E-20  Ratio= 1.31193
  Parity=+  J=19.0  j=19.5  l=19  T(j,l)= 8.70129E-20  Sum over outgoing channels= 6.63246E-20  Ratio= 1.31193
  Parity=+  J=20.0  j=16.5  l=17  T(j,l)= 2.70895E-17  Sum over outgoing channels= 2.64103E-17  Ratio= 1.02572
  Parity=+  J=20.0  j=17.5  l=17  T(j,l)= 2.70023E-17  Sum over outgoing channels= 2.63253E-17  Ratio= 1.02572
@@ -16381,7 +16381,7 @@ file: naang.L30
  Parity=-  J= 5.0  j= 3.5  l= 4  T(j,l)= 2.81757E-01  Sum over outgoing channels= 2.81757E-01  Ratio= 1.00000
  Parity=-  J= 5.0  j= 4.5  l= 4  T(j,l)= 8.21509E-02  Sum over outgoing channels= 8.21510E-02  Ratio= 1.00000
  Parity=-  J= 5.0  j= 5.5  l= 6  T(j,l)= 6.65106E-04  Sum over outgoing channels= 6.65106E-04  Ratio= 1.00000
- Parity=-  J= 5.0  j= 6.5  l= 6  T(j,l)= 7.63240E-04  Sum over outgoing channels= 7.63240E-04  Ratio= 1.00000
+ Parity=-  J= 5.0  j= 6.5  l= 6  T(j,l)= 7.63240E-04  Sum over outgoing channels= 7.63239E-04  Ratio= 1.00000
  Parity=-  J= 5.0  j= 7.5  l= 8  T(j,l)= 2.58110E-06  Sum over outgoing channels= 2.58110E-06  Ratio= 1.00000
  Parity=-  J= 5.0  j= 8.5  l= 8  T(j,l)= 2.60999E-06  Sum over outgoing channels= 2.60999E-06  Ratio= 1.00000
  Parity=-  J= 6.0  j= 2.5  l= 2  T(j,l)= 6.53392E-01  Sum over outgoing channels= 6.53392E-01  Ratio= 1.00000
@@ -16467,7 +16467,7 @@ file: naang.L30
  Parity=-  J=16.0  j=12.5  l=12  T(j,l)= 4.29315E-11  Sum over outgoing channels= 4.27811E-11  Ratio= 1.00351
  Parity=-  J=16.0  j=13.5  l=14  T(j,l)= 1.87646E-13  Sum over outgoing channels= 1.86989E-13  Ratio= 1.00351
  Parity=-  J=16.0  j=14.5  l=14  T(j,l)= 1.87082E-13  Sum over outgoing channels= 1.86428E-13  Ratio= 1.00351
- Parity=-  J=16.0  j=15.5  l=16  T(j,l)= 8.14747E-16  Sum over outgoing channels= 8.11894E-16  Ratio= 1.00351
+ Parity=-  J=16.0  j=15.5  l=16  T(j,l)= 8.14747E-16  Sum over outgoing channels= 8.11895E-16  Ratio= 1.00351
  Parity=-  J=16.0  j=16.5  l=16  T(j,l)= 8.12171E-16  Sum over outgoing channels= 8.09327E-16  Ratio= 1.00351
  Parity=-  J=16.0  j=17.5  l=18  T(j,l)= 3.14799E-18  Sum over outgoing channels= 3.13697E-18  Ratio= 1.00351
  Parity=-  J=16.0  j=18.5  l=18  T(j,l)= 3.13752E-18  Sum over outgoing channels= 3.12654E-18  Ratio= 1.00351
@@ -16577,7 +16577,7 @@ file: naang.L30
  Parity=+  J=12.0  j=10.5  l=11  T(j,l)= 6.63651E-10  Sum over outgoing channels= 6.61466E-10  Ratio= 1.00330
  Parity=+  J=12.0  j=11.5  l=11  T(j,l)= 6.62308E-10  Sum over outgoing channels= 6.60127E-10  Ratio= 1.00330
  Parity=+  J=12.0  j=12.5  l=13  T(j,l)= 2.82841E-12  Sum over outgoing channels= 2.81908E-12  Ratio= 1.00331
- Parity=+  J=12.0  j=13.5  l=13  T(j,l)= 2.82045E-12  Sum over outgoing channels= 2.81116E-12  Ratio= 1.00330
+ Parity=+  J=12.0  j=13.5  l=13  T(j,l)= 2.82045E-12  Sum over outgoing channels= 2.81116E-12  Ratio= 1.00331
  Parity=+  J=12.0  j=14.5  l=15  T(j,l)= 1.24504E-14  Sum over outgoing channels= 1.24094E-14  Ratio= 1.00330
  Parity=+  J=12.0  j=15.5  l=15  T(j,l)= 1.24117E-14  Sum over outgoing channels= 1.23709E-14  Ratio= 1.00331
  Parity=+  J=13.0  j= 9.5  l= 9  T(j,l)= 1.63501E-07  Sum over outgoing channels= 1.49028E-07  Ratio= 1.09711
@@ -17045,7 +17045,7 @@ file: naang.L30
  Parity=-  J= 2.0  j= 1.5  l= 2  T(j,l)= 8.24817E-01  Sum over outgoing channels= 8.24817E-01  Ratio= 1.00000
  Parity=-  J= 2.0  j= 2.5  l= 2  T(j,l)= 6.56736E-01  Sum over outgoing channels= 6.56736E-01  Ratio= 1.00000
  Parity=-  J= 2.0  j= 3.5  l= 4  T(j,l)= 3.07833E-01  Sum over outgoing channels= 3.07833E-01  Ratio= 1.00000
- Parity=-  J= 2.0  j= 4.5  l= 4  T(j,l)= 9.24200E-02  Sum over outgoing channels= 9.24202E-02  Ratio= 1.00000
+ Parity=-  J= 2.0  j= 4.5  l= 4  T(j,l)= 9.24200E-02  Sum over outgoing channels= 9.24201E-02  Ratio= 1.00000
  Parity=-  J= 2.0  j= 5.5  l= 6  T(j,l)= 8.37608E-04  Sum over outgoing channels= 8.37609E-04  Ratio= 1.00000
  Parity=-  J= 3.0  j= 0.5  l= 0  T(j,l)= 8.06226E-01  Sum over outgoing channels= 8.06226E-01  Ratio= 1.00000
  Parity=-  J= 3.0  j= 1.5  l= 2  T(j,l)= 8.24817E-01  Sum over outgoing channels= 8.24817E-01  Ratio= 1.00000
@@ -17055,7 +17055,7 @@ file: naang.L30
  Parity=-  J= 3.0  j= 5.5  l= 6  T(j,l)= 8.37608E-04  Sum over outgoing channels= 8.37609E-04  Ratio= 1.00000
  Parity=-  J= 3.0  j= 6.5  l= 6  T(j,l)= 9.64943E-04  Sum over outgoing channels= 9.64944E-04  Ratio= 1.00000
  Parity=-  J= 4.0  j= 0.5  l= 0  T(j,l)= 8.06226E-01  Sum over outgoing channels= 8.06225E-01  Ratio= 1.00000
- Parity=-  J= 4.0  j= 1.5  l= 2  T(j,l)= 8.24817E-01  Sum over outgoing channels= 8.24818E-01  Ratio= 1.00000
+ Parity=-  J= 4.0  j= 1.5  l= 2  T(j,l)= 8.24817E-01  Sum over outgoing channels= 8.24817E-01  Ratio= 1.00000
  Parity=-  J= 4.0  j= 2.5  l= 2  T(j,l)= 6.56736E-01  Sum over outgoing channels= 6.56736E-01  Ratio= 1.00000
  Parity=-  J= 4.0  j= 3.5  l= 4  T(j,l)= 3.07833E-01  Sum over outgoing channels= 3.07833E-01  Ratio= 1.00000
  Parity=-  J= 4.0  j= 4.5  l= 4  T(j,l)= 9.24200E-02  Sum over outgoing channels= 9.24200E-02  Ratio= 1.00000
@@ -17175,7 +17175,7 @@ file: naang.L30
  Parity=-  J=18.0  j=20.5  l=20  T(j,l)= 2.04728E-20  Sum over outgoing channels= 8.04080E-21  Ratio= 2.54611
  Parity=-  J=19.0  j=15.5  l=16  T(j,l)= 1.45695E-15  Sum over outgoing channels= 1.13890E-15  Ratio= 1.27926
  Parity=-  J=19.0  j=16.5  l=16  T(j,l)= 1.45221E-15  Sum over outgoing channels= 1.13519E-15  Ratio= 1.27926
- Parity=-  J=19.0  j=17.5  l=18  T(j,l)= 6.08277E-18  Sum over outgoing channels= 4.75359E-18  Ratio= 1.27961
+ Parity=-  J=19.0  j=17.5  l=18  T(j,l)= 6.08277E-18  Sum over outgoing channels= 4.75360E-18  Ratio= 1.27961
  Parity=-  J=19.0  j=18.5  l=18  T(j,l)= 6.06243E-18  Sum over outgoing channels= 4.73771E-18  Ratio= 1.27961
  Parity=-  J=19.0  j=19.5  l=20  T(j,l)= 2.04728E-20  Sum over outgoing channels= 1.59992E-20  Ratio= 1.27961
  Parity=-  J=19.0  j=20.5  l=20  T(j,l)= 2.04728E-20  Sum over outgoing channels= 1.59992E-20  Ratio= 1.27961
@@ -17263,7 +17263,7 @@ file: naang.L30
  Parity=+  J=10.0  j= 8.5  l= 9  T(j,l)= 2.27757E-07  Sum over outgoing channels= 2.27757E-07  Ratio= 1.00000
  Parity=+  J=10.0  j= 9.5  l= 9  T(j,l)= 2.28285E-07  Sum over outgoing channels= 2.28285E-07  Ratio= 1.00000
  Parity=+  J=10.0  j=10.5  l=11  T(j,l)= 9.92988E-10  Sum over outgoing channels= 9.92987E-10  Ratio= 1.00000
- Parity=+  J=10.0  j=11.5  l=11  T(j,l)= 9.90953E-10  Sum over outgoing channels= 9.90953E-10  Ratio= 1.00000
+ Parity=+  J=10.0  j=11.5  l=11  T(j,l)= 9.90953E-10  Sum over outgoing channels= 9.90952E-10  Ratio= 1.00000
  Parity=+  J=10.0  j=12.5  l=13  T(j,l)= 4.53607E-12  Sum over outgoing channels= 4.53607E-12  Ratio= 1.00000
  Parity=+  J=10.0  j=13.5  l=13  T(j,l)= 4.52309E-12  Sum over outgoing channels= 4.52309E-12  Ratio= 1.00000
  Parity=+  J=11.0  j= 7.5  l= 7  T(j,l)= 5.55320E-05  Sum over outgoing channels= 5.55317E-05  Ratio= 1.00001
@@ -17273,7 +17273,7 @@ file: naang.L30
  Parity=+  J=11.0  j=11.5  l=11  T(j,l)= 9.90953E-10  Sum over outgoing channels= 9.90946E-10  Ratio= 1.00001
  Parity=+  J=11.0  j=12.5  l=13  T(j,l)= 4.53607E-12  Sum over outgoing channels= 4.53604E-12  Ratio= 1.00001
  Parity=+  J=11.0  j=13.5  l=13  T(j,l)= 4.52309E-12  Sum over outgoing channels= 4.52307E-12  Ratio= 1.00001
- Parity=+  J=11.0  j=14.5  l=15  T(j,l)= 2.14488E-14  Sum over outgoing channels= 2.14487E-14  Ratio= 1.00000
+ Parity=+  J=11.0  j=14.5  l=15  T(j,l)= 2.14488E-14  Sum over outgoing channels= 2.14487E-14  Ratio= 1.00001
  Parity=+  J=12.0  j= 8.5  l= 9  T(j,l)= 2.27757E-07  Sum over outgoing channels= 2.27386E-07  Ratio= 1.00163
  Parity=+  J=12.0  j= 9.5  l= 9  T(j,l)= 2.28285E-07  Sum over outgoing channels= 2.27913E-07  Ratio= 1.00163
  Parity=+  J=12.0  j=10.5  l=11  T(j,l)= 9.92988E-10  Sum over outgoing channels= 9.91373E-10  Ratio= 1.00163
@@ -17298,7 +17298,7 @@ file: naang.L30
  Parity=+  J=14.0  j=15.5  l=15  T(j,l)= 2.13811E-14  Sum over outgoing channels= 1.92198E-14  Ratio= 1.11245
  Parity=+  J=14.0  j=16.5  l=17  T(j,l)= 9.61839E-17  Sum over outgoing channels= 8.64609E-17  Ratio= 1.11246
  Parity=+  J=14.0  j=17.5  l=17  T(j,l)= 9.58721E-17  Sum over outgoing channels= 8.61807E-17  Ratio= 1.11245
- Parity=+  J=15.0  j=11.5  l=11  T(j,l)= 9.90953E-10  Sum over outgoing channels= 9.08313E-10  Ratio= 1.09098
+ Parity=+  J=15.0  j=11.5  l=11  T(j,l)= 9.90953E-10  Sum over outgoing channels= 9.08314E-10  Ratio= 1.09098
  Parity=+  J=15.0  j=12.5  l=13  T(j,l)= 4.53607E-12  Sum over outgoing channels= 4.15772E-12  Ratio= 1.09100
  Parity=+  J=15.0  j=13.5  l=13  T(j,l)= 4.52309E-12  Sum over outgoing channels= 4.14583E-12  Ratio= 1.09100
  Parity=+  J=15.0  j=14.5  l=15  T(j,l)= 2.14488E-14  Sum over outgoing channels= 1.96598E-14  Ratio= 1.09100
@@ -17831,7 +17831,7 @@ file: naang.L30
  Parity=-  J=13.0  j= 9.5  l=10  T(j,l)= 2.13078E-08  Sum over outgoing channels= 2.10022E-08  Ratio= 1.01455
  Parity=-  J=13.0  j=10.5  l=10  T(j,l)= 2.12897E-08  Sum over outgoing channels= 2.09844E-08  Ratio= 1.01455
  Parity=-  J=13.0  j=11.5  l=12  T(j,l)= 1.01371E-10  Sum over outgoing channels= 9.99175E-11  Ratio= 1.01455
- Parity=-  J=13.0  j=12.5  l=12  T(j,l)= 1.01106E-10  Sum over outgoing channels= 9.96565E-11  Ratio= 1.01455
+ Parity=-  J=13.0  j=12.5  l=12  T(j,l)= 1.01106E-10  Sum over outgoing channels= 9.96564E-11  Ratio= 1.01455
  Parity=-  J=13.0  j=13.5  l=14  T(j,l)= 5.06998E-13  Sum over outgoing channels= 4.99726E-13  Ratio= 1.01455
  Parity=-  J=13.0  j=14.5  l=14  T(j,l)= 5.05433E-13  Sum over outgoing channels= 4.98183E-13  Ratio= 1.01455
  Parity=-  J=13.0  j=15.5  l=16  T(j,l)= 2.54232E-15  Sum over outgoing channels= 2.50585E-15  Ratio= 1.01455
@@ -17896,7 +17896,7 @@ file: naang.L30
  Parity=-  J=23.0  j=19.5  l=20  T(j,l)= 4.15728E-20  Sum over outgoing channels= 4.14979E-20  Ratio= 1.00181
  Parity=-  J=23.0  j=20.5  l=20  T(j,l)= 4.15728E-20  Sum over outgoing channels= 4.14979E-20  Ratio= 1.00181
  Parity=-  J=24.0  j=20.5  l=20  T(j,l)= 4.15728E-20  Sum over outgoing channels= 3.92877E-20  Ratio= 1.05816
- Parity=+  J= 0.0  j= 3.5  l= 3  T(j,l)= 7.21835E-01  Sum over outgoing channels= 7.21834E-01  Ratio= 1.00000
+ Parity=+  J= 0.0  j= 3.5  l= 3  T(j,l)= 7.21835E-01  Sum over outgoing channels= 7.21835E-01  Ratio= 1.00000
  Parity=+  J= 1.0  j= 2.5  l= 3  T(j,l)= 4.45363E-01  Sum over outgoing channels= 4.45363E-01  Ratio= 1.00000
  Parity=+  J= 1.0  j= 3.5  l= 3  T(j,l)= 7.21835E-01  Sum over outgoing channels= 7.21835E-01  Ratio= 1.00000
  Parity=+  J= 1.0  j= 4.5  l= 5  T(j,l)= 1.87148E-02  Sum over outgoing channels= 1.87148E-02  Ratio= 1.00000
@@ -17922,7 +17922,7 @@ file: naang.L30
  Parity=+  J= 4.0  j= 7.5  l= 7  T(j,l)= 7.16036E-05  Sum over outgoing channels= 7.16036E-05  Ratio= 1.00000
  Parity=+  J= 5.0  j= 1.5  l= 1  T(j,l)= 6.65052E-01  Sum over outgoing channels= 6.65052E-01  Ratio= 1.00000
  Parity=+  J= 5.0  j= 2.5  l= 3  T(j,l)= 4.45363E-01  Sum over outgoing channels= 4.45363E-01  Ratio= 1.00000
- Parity=+  J= 5.0  j= 3.5  l= 3  T(j,l)= 7.21835E-01  Sum over outgoing channels= 7.21837E-01  Ratio= 1.00000
+ Parity=+  J= 5.0  j= 3.5  l= 3  T(j,l)= 7.21835E-01  Sum over outgoing channels= 7.21836E-01  Ratio= 1.00000
  Parity=+  J= 5.0  j= 4.5  l= 5  T(j,l)= 1.87148E-02  Sum over outgoing channels= 1.87148E-02  Ratio= 1.00000
  Parity=+  J= 5.0  j= 5.5  l= 5  T(j,l)= 3.51961E-02  Sum over outgoing channels= 3.51961E-02  Ratio= 1.00000
  Parity=+  J= 5.0  j= 6.5  l= 7  T(j,l)= 6.87293E-05  Sum over outgoing channels= 6.87293E-05  Ratio= 1.00000
@@ -18121,9 +18121,9 @@ file: naang.L30
 
  Absorption cross section                 :    24.49320
 
- Sum over exclusive channel cross sections:  1535.34155
+ Sum over exclusive channel cross sections:  1535.34167
  (n,gn) + (n,gp) +...(n,ga) cross sections:     0.47461
- Total                                    :  1535.81616
+ Total                                    :  1535.81628
  Non-elastic cross section                :  1535.80164
 
  Check of particle production cross sections
@@ -18606,7 +18606,7 @@ file: naang.L30
  Parity=+  J= 2.0  j= 2.5  l= 3  T(j,l)= 4.73329E-01  Sum over outgoing channels= 4.73329E-01  Ratio= 1.00000
  Parity=+  J= 2.0  j= 3.5  l= 3  T(j,l)= 7.53371E-01  Sum over outgoing channels= 7.53371E-01  Ratio= 1.00000
  Parity=+  J= 2.0  j= 4.5  l= 5  T(j,l)= 2.25303E-02  Sum over outgoing channels= 2.25303E-02  Ratio= 1.00000
- Parity=+  J= 2.0  j= 5.5  l= 5  T(j,l)= 4.26798E-02  Sum over outgoing channels= 4.26798E-02  Ratio= 1.00000
+ Parity=+  J= 2.0  j= 5.5  l= 5  T(j,l)= 4.26798E-02  Sum over outgoing channels= 4.26799E-02  Ratio= 1.00000
  Parity=+  J= 3.0  j= 0.5  l= 1  T(j,l)= 6.20645E-01  Sum over outgoing channels= 6.20646E-01  Ratio= 1.00000
  Parity=+  J= 3.0  j= 1.5  l= 1  T(j,l)= 6.73485E-01  Sum over outgoing channels= 6.73485E-01  Ratio= 1.00000
  Parity=+  J= 3.0  j= 2.5  l= 3  T(j,l)= 4.73329E-01  Sum over outgoing channels= 4.73330E-01  Ratio= 1.00000
@@ -19195,7 +19195,7 @@ file: naang.L30
  Parity=-  J= 7.0  j= 5.5  l= 6  T(j,l)= 1.58275E-03  Sum over outgoing channels= 1.58275E-03  Ratio= 1.00000
  Parity=-  J= 7.0  j= 6.5  l= 6  T(j,l)= 1.84580E-03  Sum over outgoing channels= 1.84580E-03  Ratio= 1.00000
  Parity=-  J= 7.0  j= 7.5  l= 8  T(j,l)= 7.93590E-06  Sum over outgoing channels= 7.93590E-06  Ratio= 1.00000
- Parity=-  J= 7.0  j= 8.5  l= 8  T(j,l)= 8.03711E-06  Sum over outgoing channels= 8.03709E-06  Ratio= 1.00000
+ Parity=-  J= 7.0  j= 8.5  l= 8  T(j,l)= 8.03711E-06  Sum over outgoing channels= 8.03710E-06  Ratio= 1.00000
  Parity=-  J= 7.0  j= 9.5  l=10  T(j,l)= 4.13664E-08  Sum over outgoing channels= 4.13663E-08  Ratio= 1.00000
  Parity=-  J= 7.0  j=10.5  l=10  T(j,l)= 4.13325E-08  Sum over outgoing channels= 4.13324E-08  Ratio= 1.00000
  Parity=-  J= 8.0  j= 4.5  l= 4  T(j,l)= 1.26651E-01  Sum over outgoing channels= 1.26651E-01  Ratio= 1.00000
@@ -19208,7 +19208,7 @@ file: naang.L30
  Parity=-  J= 8.0  j=11.5  l=12  T(j,l)= 2.22939E-10  Sum over outgoing channels= 2.22940E-10  Ratio= 1.00000
  Parity=-  J= 9.0  j= 5.5  l= 6  T(j,l)= 1.58275E-03  Sum over outgoing channels= 1.58275E-03  Ratio= 1.00000
  Parity=-  J= 9.0  j= 6.5  l= 6  T(j,l)= 1.84580E-03  Sum over outgoing channels= 1.84580E-03  Ratio= 1.00000
- Parity=-  J= 9.0  j= 7.5  l= 8  T(j,l)= 7.93590E-06  Sum over outgoing channels= 7.93588E-06  Ratio= 1.00000
+ Parity=-  J= 9.0  j= 7.5  l= 8  T(j,l)= 7.93590E-06  Sum over outgoing channels= 7.93589E-06  Ratio= 1.00000
  Parity=-  J= 9.0  j= 8.5  l= 8  T(j,l)= 8.03711E-06  Sum over outgoing channels= 8.03710E-06  Ratio= 1.00000
  Parity=-  J= 9.0  j= 9.5  l=10  T(j,l)= 4.13664E-08  Sum over outgoing channels= 4.13664E-08  Ratio= 1.00000
  Parity=-  J= 9.0  j=10.5  l=10  T(j,l)= 4.13325E-08  Sum over outgoing channels= 4.13325E-08  Ratio= 1.00000
@@ -19245,9 +19245,9 @@ file: naang.L30
  Parity=-  J=13.0  j=13.5  l=14  T(j,l)= 1.26507E-12  Sum over outgoing channels= 1.25911E-12  Ratio= 1.00474
  Parity=-  J=13.0  j=14.5  l=14  T(j,l)= 1.26104E-12  Sum over outgoing channels= 1.25510E-12  Ratio= 1.00474
  Parity=-  J=13.0  j=15.5  l=16  T(j,l)= 7.24372E-15  Sum over outgoing channels= 7.20957E-15  Ratio= 1.00474
- Parity=-  J=13.0  j=16.5  l=16  T(j,l)= 7.21930E-15  Sum over outgoing channels= 7.18526E-15  Ratio= 1.00474
+ Parity=-  J=13.0  j=16.5  l=16  T(j,l)= 7.21930E-15  Sum over outgoing channels= 7.18527E-15  Ratio= 1.00474
  Parity=-  J=14.0  j=10.5  l=10  T(j,l)= 4.13325E-08  Sum over outgoing channels= 3.81369E-08  Ratio= 1.08379
- Parity=-  J=14.0  j=11.5  l=12  T(j,l)= 2.22939E-10  Sum over outgoing channels= 2.05697E-10  Ratio= 1.08382
+ Parity=-  J=14.0  j=11.5  l=12  T(j,l)= 2.22939E-10  Sum over outgoing channels= 2.05697E-10  Ratio= 1.08383
  Parity=-  J=14.0  j=12.5  l=12  T(j,l)= 2.22339E-10  Sum over outgoing channels= 2.05143E-10  Ratio= 1.08382
  Parity=-  J=14.0  j=13.5  l=14  T(j,l)= 1.26507E-12  Sum over outgoing channels= 1.16723E-12  Ratio= 1.08383
  Parity=-  J=14.0  j=14.5  l=14  T(j,l)= 1.26104E-12  Sum over outgoing channels= 1.16351E-12  Ratio= 1.08382
@@ -19884,7 +19884,7 @@ file: naang.L30
  Parity=-  J= 4.0  j= 6.5  l= 6  T(j,l)= 2.25454E-03  Sum over outgoing channels= 2.25455E-03  Ratio= 1.00000
  Parity=-  J= 4.0  j= 7.5  l= 8  T(j,l)= 1.02248E-05  Sum over outgoing channels= 1.02248E-05  Ratio= 1.00000
  Parity=-  J= 5.0  j= 1.5  l= 2  T(j,l)= 8.16819E-01  Sum over outgoing channels= 8.16820E-01  Ratio= 1.00000
- Parity=-  J= 5.0  j= 2.5  l= 2  T(j,l)= 6.67402E-01  Sum over outgoing channels= 6.67401E-01  Ratio= 1.00000
+ Parity=-  J= 5.0  j= 2.5  l= 2  T(j,l)= 6.67402E-01  Sum over outgoing channels= 6.67402E-01  Ratio= 1.00000
  Parity=-  J= 5.0  j= 3.5  l= 4  T(j,l)= 4.00188E-01  Sum over outgoing channels= 4.00188E-01  Ratio= 1.00000
  Parity=-  J= 5.0  j= 4.5  l= 4  T(j,l)= 1.39089E-01  Sum over outgoing channels= 1.39089E-01  Ratio= 1.00000
  Parity=-  J= 5.0  j= 5.5  l= 6  T(j,l)= 1.92501E-03  Sum over outgoing channels= 1.92502E-03  Ratio= 1.00000
@@ -19911,7 +19911,7 @@ file: naang.L30
  Parity=-  J= 8.0  j= 5.5  l= 6  T(j,l)= 1.92501E-03  Sum over outgoing channels= 1.92502E-03  Ratio= 1.00000
  Parity=-  J= 8.0  j= 6.5  l= 6  T(j,l)= 2.25454E-03  Sum over outgoing channels= 2.25454E-03  Ratio= 1.00000
  Parity=-  J= 8.0  j= 7.5  l= 8  T(j,l)= 1.02248E-05  Sum over outgoing channels= 1.02248E-05  Ratio= 1.00000
- Parity=-  J= 8.0  j= 8.5  l= 8  T(j,l)= 1.03594E-05  Sum over outgoing channels= 1.03594E-05  Ratio= 1.00000
+ Parity=-  J= 8.0  j= 8.5  l= 8  T(j,l)= 1.03594E-05  Sum over outgoing channels= 1.03595E-05  Ratio= 1.00000
  Parity=-  J= 8.0  j= 9.5  l=10  T(j,l)= 5.65425E-08  Sum over outgoing channels= 5.65426E-08  Ratio= 1.00000
  Parity=-  J= 8.0  j=10.5  l=10  T(j,l)= 5.64970E-08  Sum over outgoing channels= 5.64972E-08  Ratio= 1.00000
  Parity=-  J= 8.0  j=11.5  l=12  T(j,l)= 3.23181E-10  Sum over outgoing channels= 3.23182E-10  Ratio= 1.00000
@@ -19963,8 +19963,8 @@ file: naang.L30
  Parity=-  J=14.0  j=15.5  l=16  T(j,l)= 1.18639E-14  Sum over outgoing channels= 1.11855E-14  Ratio= 1.06065
  Parity=-  J=14.0  j=16.5  l=16  T(j,l)= 1.18231E-14  Sum over outgoing channels= 1.11470E-14  Ratio= 1.06065
  Parity=-  J=14.0  j=17.5  l=18  T(j,l)= 6.56650E-17  Sum over outgoing channels= 6.19101E-17  Ratio= 1.06065
- Parity=-  J=15.0  j=11.5  l=12  T(j,l)= 3.23181E-10  Sum over outgoing channels= 2.95199E-10  Ratio= 1.09479
- Parity=-  J=15.0  j=12.5  l=12  T(j,l)= 3.22299E-10  Sum over outgoing channels= 2.94393E-10  Ratio= 1.09479
+ Parity=-  J=15.0  j=11.5  l=12  T(j,l)= 3.23181E-10  Sum over outgoing channels= 2.95198E-10  Ratio= 1.09479
+ Parity=-  J=15.0  j=12.5  l=12  T(j,l)= 3.22299E-10  Sum over outgoing channels= 2.94392E-10  Ratio= 1.09479
  Parity=-  J=15.0  j=13.5  l=14  T(j,l)= 1.94627E-12  Sum over outgoing channels= 1.77775E-12  Ratio= 1.09479
  Parity=-  J=15.0  j=14.5  l=14  T(j,l)= 1.93996E-12  Sum over outgoing channels= 1.77199E-12  Ratio= 1.09479
  Parity=-  J=15.0  j=15.5  l=16  T(j,l)= 1.18639E-14  Sum over outgoing channels= 1.08366E-14  Ratio= 1.09479
@@ -20096,11 +20096,11 @@ file: naang.L30
  Parity=+  J=11.0  j=13.5  l=13  T(j,l)= 2.48539E-11  Sum over outgoing channels= 2.48539E-11  Ratio= 1.00000
  Parity=+  J=11.0  j=14.5  l=15  T(j,l)= 1.52607E-13  Sum over outgoing channels= 1.52607E-13  Ratio= 1.00000
  Parity=+  J=12.0  j= 8.5  l= 9  T(j,l)= 7.58736E-07  Sum over outgoing channels= 7.58717E-07  Ratio= 1.00003
- Parity=+  J=12.0  j= 9.5  l= 9  T(j,l)= 7.60849E-07  Sum over outgoing channels= 7.60830E-07  Ratio= 1.00002
+ Parity=+  J=12.0  j= 9.5  l= 9  T(j,l)= 7.60849E-07  Sum over outgoing channels= 7.60831E-07  Ratio= 1.00002
  Parity=+  J=12.0  j=10.5  l=11  T(j,l)= 4.24887E-09  Sum over outgoing channels= 4.24876E-09  Ratio= 1.00003
  Parity=+  J=12.0  j=11.5  l=11  T(j,l)= 4.23975E-09  Sum over outgoing channels= 4.23964E-09  Ratio= 1.00003
  Parity=+  J=12.0  j=12.5  l=13  T(j,l)= 2.49298E-11  Sum over outgoing channels= 2.49292E-11  Ratio= 1.00002
- Parity=+  J=12.0  j=13.5  l=13  T(j,l)= 2.48539E-11  Sum over outgoing channels= 2.48533E-11  Ratio= 1.00003
+ Parity=+  J=12.0  j=13.5  l=13  T(j,l)= 2.48539E-11  Sum over outgoing channels= 2.48533E-11  Ratio= 1.00002
  Parity=+  J=12.0  j=14.5  l=15  T(j,l)= 1.52607E-13  Sum over outgoing channels= 1.52603E-13  Ratio= 1.00003
  Parity=+  J=12.0  j=15.5  l=15  T(j,l)= 1.52093E-13  Sum over outgoing channels= 1.52089E-13  Ratio= 1.00003
  Parity=+  J=13.0  j= 9.5  l= 9  T(j,l)= 7.60849E-07  Sum over outgoing channels= 7.55320E-07  Ratio= 1.00732
@@ -20629,7 +20629,7 @@ file: naang.L30
  Parity=-  J= 9.0  j= 7.5  l= 8  T(j,l)= 1.30494E-05  Sum over outgoing channels= 1.30494E-05  Ratio= 1.00000
  Parity=-  J= 9.0  j= 8.5  l= 8  T(j,l)= 1.32268E-05  Sum over outgoing channels= 1.32268E-05  Ratio= 1.00000
  Parity=-  J= 9.0  j= 9.5  l=10  T(j,l)= 7.63908E-08  Sum over outgoing channels= 7.63909E-08  Ratio= 1.00000
- Parity=-  J= 9.0  j=10.5  l=10  T(j,l)= 7.63306E-08  Sum over outgoing channels= 7.63306E-08  Ratio= 1.00000
+ Parity=-  J= 9.0  j=10.5  l=10  T(j,l)= 7.63306E-08  Sum over outgoing channels= 7.63305E-08  Ratio= 1.00000
  Parity=-  J= 9.0  j=11.5  l=12  T(j,l)= 4.62068E-10  Sum over outgoing channels= 4.62069E-10  Ratio= 1.00000
  Parity=-  J= 9.0  j=12.5  l=12  T(j,l)= 4.60787E-10  Sum over outgoing channels= 4.60788E-10  Ratio= 1.00000
  Parity=-  J=10.0  j= 6.5  l= 6  T(j,l)= 2.73411E-03  Sum over outgoing channels= 2.73411E-03  Ratio= 1.00000
@@ -20744,7 +20744,7 @@ file: naang.L30
  Parity=+  J= 4.0  j= 1.5  l= 1  T(j,l)= 6.96164E-01  Sum over outgoing channels= 6.96165E-01  Ratio= 1.00000
  Parity=+  J= 4.0  j= 2.5  l= 3  T(j,l)= 5.51642E-01  Sum over outgoing channels= 5.51643E-01  Ratio= 1.00000
  Parity=+  J= 4.0  j= 3.5  l= 3  T(j,l)= 8.30420E-01  Sum over outgoing channels= 8.30420E-01  Ratio= 1.00000
- Parity=+  J= 4.0  j= 4.5  l= 5  T(j,l)= 3.77022E-02  Sum over outgoing channels= 3.77021E-02  Ratio= 1.00000
+ Parity=+  J= 4.0  j= 4.5  l= 5  T(j,l)= 3.77022E-02  Sum over outgoing channels= 3.77022E-02  Ratio= 1.00000
  Parity=+  J= 4.0  j= 5.5  l= 5  T(j,l)= 7.24272E-02  Sum over outgoing channels= 7.24271E-02  Ratio= 1.00000
  Parity=+  J= 4.0  j= 6.5  l= 7  T(j,l)= 1.71638E-04  Sum over outgoing channels= 1.71638E-04  Ratio= 1.00000
  Parity=+  J= 4.0  j= 7.5  l= 7  T(j,l)= 1.79705E-04  Sum over outgoing channels= 1.79705E-04  Ratio= 1.00000
@@ -20779,7 +20779,7 @@ file: naang.L30
  Parity=+  J= 8.0  j= 8.5  l= 9  T(j,l)= 9.96335E-07  Sum over outgoing channels= 9.96335E-07  Ratio= 1.00000
  Parity=+  J= 8.0  j= 9.5  l= 9  T(j,l)= 9.99236E-07  Sum over outgoing channels= 9.99234E-07  Ratio= 1.00000
  Parity=+  J= 8.0  j=10.5  l=11  T(j,l)= 5.90537E-09  Sum over outgoing channels= 5.90539E-09  Ratio= 1.00000
- Parity=+  J= 8.0  j=11.5  l=11  T(j,l)= 5.89255E-09  Sum over outgoing channels= 5.89255E-09  Ratio= 1.00000
+ Parity=+  J= 8.0  j=11.5  l=11  T(j,l)= 5.89255E-09  Sum over outgoing channels= 5.89256E-09  Ratio= 1.00000
  Parity=+  J= 9.0  j= 5.5  l= 5  T(j,l)= 7.24272E-02  Sum over outgoing channels= 7.24271E-02  Ratio= 1.00000
  Parity=+  J= 9.0  j= 6.5  l= 7  T(j,l)= 1.71638E-04  Sum over outgoing channels= 1.71638E-04  Ratio= 1.00000
  Parity=+  J= 9.0  j= 7.5  l= 7  T(j,l)= 1.79705E-04  Sum over outgoing channels= 1.79705E-04  Ratio= 1.00000
@@ -20807,7 +20807,7 @@ file: naang.L30
  Parity=+  J=12.0  j= 8.5  l= 9  T(j,l)= 9.96335E-07  Sum over outgoing channels= 9.96329E-07  Ratio= 1.00001
  Parity=+  J=12.0  j= 9.5  l= 9  T(j,l)= 9.99236E-07  Sum over outgoing channels= 9.99230E-07  Ratio= 1.00001
  Parity=+  J=12.0  j=10.5  l=11  T(j,l)= 5.90537E-09  Sum over outgoing channels= 5.90535E-09  Ratio= 1.00000
- Parity=+  J=12.0  j=11.5  l=11  T(j,l)= 5.89255E-09  Sum over outgoing channels= 5.89252E-09  Ratio= 1.00000
+ Parity=+  J=12.0  j=11.5  l=11  T(j,l)= 5.89255E-09  Sum over outgoing channels= 5.89253E-09  Ratio= 1.00000
  Parity=+  J=12.0  j=12.5  l=13  T(j,l)= 3.66704E-11  Sum over outgoing channels= 3.66701E-11  Ratio= 1.00001
  Parity=+  J=12.0  j=13.5  l=13  T(j,l)= 3.65570E-11  Sum over outgoing channels= 3.65568E-11  Ratio= 1.00001
  Parity=+  J=12.0  j=14.5  l=15  T(j,l)= 2.37987E-13  Sum over outgoing channels= 2.37985E-13  Ratio= 1.00001
@@ -20869,7 +20869,7 @@ file: naang.L30
  Parity=+  J=21.0  j=17.5  l=17  T(j,l)= 1.48894E-15  Sum over outgoing channels= 1.48517E-15  Ratio= 1.00254
  Parity=+  J=21.0  j=18.5  l=19  T(j,l)= 8.06082E-18  Sum over outgoing channels= 8.04035E-18  Ratio= 1.00255
  Parity=+  J=21.0  j=19.5  l=19  T(j,l)= 8.03163E-18  Sum over outgoing channels= 8.01123E-18  Ratio= 1.00255
- Parity=+  J=22.0  j=18.5  l=19  T(j,l)= 8.06082E-18  Sum over outgoing channels= 8.04797E-18  Ratio= 1.00160
+ Parity=+  J=22.0  j=18.5  l=19  T(j,l)= 8.06082E-18  Sum over outgoing channels= 8.04798E-18  Ratio= 1.00160
  Parity=+  J=22.0  j=19.5  l=19  T(j,l)= 8.03163E-18  Sum over outgoing channels= 8.01881E-18  Ratio= 1.00160
  Parity=+  J=23.0  j=19.5  l=19  T(j,l)= 8.03163E-18  Sum over outgoing channels= 7.72738E-18  Ratio= 1.03937
 
@@ -21661,9 +21661,9 @@ file: naang.L30
 
  Absorption cross section                 :    39.15459
 
- Sum over exclusive channel cross sections:  1546.11328
+ Sum over exclusive channel cross sections:  1546.11340
  (n,gn) + (n,gp) +...(n,ga) cross sections:     0.58296
- Total                                    :  1546.69629
+ Total                                    :  1546.69641
  Non-elastic cross section                :  1546.67468
 
  Check of particle production cross sections
@@ -21992,7 +21992,7 @@ file: naang.L30
  Moldauer model
  Parity=-  J= 0.0  j= 3.5  l= 4  T(j,l)= 4.54447E-01  Sum over outgoing channels= 4.54447E-01  Ratio= 1.00000
  Parity=-  J= 1.0  j= 2.5  l= 2  T(j,l)= 6.73299E-01  Sum over outgoing channels= 6.73299E-01  Ratio= 1.00000
- Parity=-  J= 1.0  j= 3.5  l= 4  T(j,l)= 4.54447E-01  Sum over outgoing channels= 4.54447E-01  Ratio= 1.00000
+ Parity=-  J= 1.0  j= 3.5  l= 4  T(j,l)= 4.54447E-01  Sum over outgoing channels= 4.54448E-01  Ratio= 1.00000
  Parity=-  J= 1.0  j= 4.5  l= 4  T(j,l)= 1.78927E-01  Sum over outgoing channels= 1.78927E-01  Ratio= 1.00000
  Parity=-  J= 2.0  j= 1.5  l= 2  T(j,l)= 8.10926E-01  Sum over outgoing channels= 8.10925E-01  Ratio= 1.00000
  Parity=-  J= 2.0  j= 2.5  l= 2  T(j,l)= 6.73299E-01  Sum over outgoing channels= 6.73300E-01  Ratio= 1.00000
@@ -22009,7 +22009,7 @@ file: naang.L30
  Parity=-  J= 4.0  j= 0.5  l= 0  T(j,l)= 7.97184E-01  Sum over outgoing channels= 7.97186E-01  Ratio= 1.00000
  Parity=-  J= 4.0  j= 1.5  l= 2  T(j,l)= 8.10926E-01  Sum over outgoing channels= 8.10928E-01  Ratio= 1.00000
  Parity=-  J= 4.0  j= 2.5  l= 2  T(j,l)= 6.73299E-01  Sum over outgoing channels= 6.73300E-01  Ratio= 1.00000
- Parity=-  J= 4.0  j= 3.5  l= 4  T(j,l)= 4.54447E-01  Sum over outgoing channels= 4.54448E-01  Ratio= 1.00000
+ Parity=-  J= 4.0  j= 3.5  l= 4  T(j,l)= 4.54447E-01  Sum over outgoing channels= 4.54449E-01  Ratio= 1.00000
  Parity=-  J= 4.0  j= 4.5  l= 4  T(j,l)= 1.78927E-01  Sum over outgoing channels= 1.78927E-01  Ratio= 1.00000
  Parity=-  J= 4.0  j= 5.5  l= 6  T(j,l)= 3.32155E-03  Sum over outgoing channels= 3.32155E-03  Ratio= 1.00000
  Parity=-  J= 4.0  j= 6.5  l= 6  T(j,l)= 3.94255E-03  Sum over outgoing channels= 3.94254E-03  Ratio= 1.00000
@@ -22140,7 +22140,7 @@ file: naang.L30
  Parity=-  J=21.0  j=18.5  l=18  T(j,l)= 3.11732E-16  Sum over outgoing channels= 3.10944E-16  Ratio= 1.00254
  Parity=-  J=21.0  j=19.5  l=20  T(j,l)= 1.71480E-18  Sum over outgoing channels= 1.71046E-18  Ratio= 1.00254
  Parity=-  J=21.0  j=20.5  l=20  T(j,l)= 1.71480E-18  Sum over outgoing channels= 1.71046E-18  Ratio= 1.00254
- Parity=-  J=22.0  j=18.5  l=18  T(j,l)= 3.11732E-16  Sum over outgoing channels= 3.11517E-16  Ratio= 1.00069
+ Parity=-  J=22.0  j=18.5  l=18  T(j,l)= 3.11732E-16  Sum over outgoing channels= 3.11516E-16  Ratio= 1.00069
  Parity=-  J=22.0  j=19.5  l=20  T(j,l)= 1.71480E-18  Sum over outgoing channels= 1.71361E-18  Ratio= 1.00069
  Parity=-  J=22.0  j=20.5  l=20  T(j,l)= 1.71480E-18  Sum over outgoing channels= 1.71361E-18  Ratio= 1.00069
  Parity=-  J=23.0  j=19.5  l=20  T(j,l)= 1.71480E-18  Sum over outgoing channels= 1.71344E-18  Ratio= 1.00079
@@ -22196,7 +22196,7 @@ file: naang.L30
  Parity=+  J= 7.0  j=10.5  l=11  T(j,l)= 1.10153E-08  Sum over outgoing channels= 1.10153E-08  Ratio= 1.00000
  Parity=+  J= 8.0  j= 4.5  l= 5  T(j,l)= 5.15176E-02  Sum over outgoing channels= 5.15177E-02  Ratio= 1.00000
  Parity=+  J= 8.0  j= 5.5  l= 5  T(j,l)= 9.90935E-02  Sum over outgoing channels= 9.90935E-02  Ratio= 1.00000
- Parity=+  J= 8.0  j= 6.5  l= 7  T(j,l)= 2.58140E-04  Sum over outgoing channels= 2.58139E-04  Ratio= 1.00000
+ Parity=+  J= 8.0  j= 6.5  l= 7  T(j,l)= 2.58140E-04  Sum over outgoing channels= 2.58140E-04  Ratio= 1.00000
  Parity=+  J= 8.0  j= 7.5  l= 7  T(j,l)= 2.70990E-04  Sum over outgoing channels= 2.70990E-04  Ratio= 1.00000
  Parity=+  J= 8.0  j= 8.5  l= 9  T(j,l)= 1.66882E-06  Sum over outgoing channels= 1.66882E-06  Ratio= 1.00000
  Parity=+  J= 8.0  j= 9.5  l= 9  T(j,l)= 1.67411E-06  Sum over outgoing channels= 1.67411E-06  Ratio= 1.00000
@@ -22268,7 +22268,7 @@ file: naang.L30
  Parity=+  J=16.0  j=19.5  l=19  T(j,l)= 2.37786E-17  Sum over outgoing channels= 2.32329E-17  Ratio= 1.02349
  Parity=+  J=17.0  j=13.5  l=13  T(j,l)= 7.59131E-11  Sum over outgoing channels= 4.87639E-11  Ratio= 1.55675
  Parity=+  J=17.0  j=14.5  l=15  T(j,l)= 5.52057E-13  Sum over outgoing channels= 3.54552E-13  Ratio= 1.55706
- Parity=+  J=17.0  j=15.5  l=15  T(j,l)= 5.50118E-13  Sum over outgoing channels= 3.53307E-13  Ratio= 1.55705
+ Parity=+  J=17.0  j=15.5  l=15  T(j,l)= 5.50118E-13  Sum over outgoing channels= 3.53307E-13  Ratio= 1.55706
  Parity=+  J=17.0  j=16.5  l=17  T(j,l)= 3.90151E-15  Sum over outgoing channels= 2.50569E-15  Ratio= 1.55706
  Parity=+  J=17.0  j=17.5  l=17  T(j,l)= 3.88731E-15  Sum over outgoing channels= 2.49657E-15  Ratio= 1.55706
  Parity=+  J=17.0  j=18.5  l=19  T(j,l)= 2.38672E-17  Sum over outgoing channels= 1.53284E-17  Ratio= 1.55706
@@ -22897,7 +22897,7 @@ file: naang.L30
  Parity=+  J= 6.0  j= 7.5  l= 7  T(j,l)= 3.29278E-04  Sum over outgoing channels= 3.29279E-04  Ratio= 1.00000
  Parity=+  J= 6.0  j= 8.5  l= 9  T(j,l)= 2.13112E-06  Sum over outgoing channels= 2.13112E-06  Ratio= 1.00000
  Parity=+  J= 6.0  j= 9.5  l= 9  T(j,l)= 2.13817E-06  Sum over outgoing channels= 2.13817E-06  Ratio= 1.00000
- Parity=+  J= 7.0  j= 3.5  l= 3  T(j,l)= 8.84366E-01  Sum over outgoing channels= 8.84368E-01  Ratio= 1.00000
+ Parity=+  J= 7.0  j= 3.5  l= 3  T(j,l)= 8.84366E-01  Sum over outgoing channels= 8.84367E-01  Ratio= 1.00000
  Parity=+  J= 7.0  j= 4.5  l= 5  T(j,l)= 5.97176E-02  Sum over outgoing channels= 5.97177E-02  Ratio= 1.00000
  Parity=+  J= 7.0  j= 5.5  l= 5  T(j,l)= 1.14608E-01  Sum over outgoing channels= 1.14608E-01  Ratio= 1.00000
  Parity=+  J= 7.0  j= 6.5  l= 7  T(j,l)= 3.13234E-04  Sum over outgoing channels= 3.13234E-04  Ratio= 1.00000
@@ -23422,7 +23422,7 @@ file: naang.L30
  Parity=-  J= 2.0  j= 4.5  l= 4  T(j,l)= 2.07147E-01  Sum over outgoing channels= 2.07147E-01  Ratio= 1.00000
  Parity=-  J= 2.0  j= 5.5  l= 6  T(j,l)= 4.63390E-03  Sum over outgoing channels= 4.63390E-03  Ratio= 1.00000
  Parity=-  J= 3.0  j= 0.5  l= 0  T(j,l)= 7.94648E-01  Sum over outgoing channels= 7.94647E-01  Ratio= 1.00000
- Parity=-  J= 3.0  j= 1.5  l= 2  T(j,l)= 8.07111E-01  Sum over outgoing channels= 8.07111E-01  Ratio= 1.00000
+ Parity=-  J= 3.0  j= 1.5  l= 2  T(j,l)= 8.07111E-01  Sum over outgoing channels= 8.07110E-01  Ratio= 1.00000
  Parity=-  J= 3.0  j= 2.5  l= 2  T(j,l)= 6.76513E-01  Sum over outgoing channels= 6.76512E-01  Ratio= 1.00000
  Parity=-  J= 3.0  j= 3.5  l= 4  T(j,l)= 4.83808E-01  Sum over outgoing channels= 4.83809E-01  Ratio= 1.00000
  Parity=-  J= 3.0  j= 4.5  l= 4  T(j,l)= 2.07147E-01  Sum over outgoing channels= 2.07147E-01  Ratio= 1.00000
@@ -24289,7 +24289,7 @@ file: naang.L30
  Parity=+  J= 2.0  j= 2.5  l= 3  T(j,l)= 6.60159E-01  Sum over outgoing channels= 6.60159E-01  Ratio= 1.00000
  Parity=+  J= 2.0  j= 3.5  l= 3  T(j,l)= 9.10019E-01  Sum over outgoing channels= 9.10020E-01  Ratio= 1.00000
  Parity=+  J= 2.0  j= 4.5  l= 5  T(j,l)= 7.89968E-02  Sum over outgoing channels= 7.89966E-02  Ratio= 1.00000
- Parity=+  J= 2.0  j= 5.5  l= 5  T(j,l)= 1.49951E-01  Sum over outgoing channels= 1.49951E-01  Ratio= 1.00000
+ Parity=+  J= 2.0  j= 5.5  l= 5  T(j,l)= 1.49951E-01  Sum over outgoing channels= 1.49950E-01  Ratio= 1.00000
  Parity=+  J= 3.0  j= 0.5  l= 1  T(j,l)= 6.80513E-01  Sum over outgoing channels= 6.80514E-01  Ratio= 1.00000
  Parity=+  J= 3.0  j= 1.5  l= 1  T(j,l)= 7.26726E-01  Sum over outgoing channels= 7.26727E-01  Ratio= 1.00000
  Parity=+  J= 3.0  j= 2.5  l= 3  T(j,l)= 6.60159E-01  Sum over outgoing channels= 6.60159E-01  Ratio= 1.00000
@@ -24507,9 +24507,9 @@ file: naang.L30
 
  Absorption cross section                 :    51.12600
 
- Sum over exclusive channel cross sections:  1539.56836
+ Sum over exclusive channel cross sections:  1539.56848
  (n,gn) + (n,gp) +...(n,ga) cross sections:     0.67138
- Total                                    :  1540.23975
+ Total                                    :  1540.23987
  Non-elastic cross section                :  1540.21472
 
  Check of particle production cross sections
@@ -24883,7 +24883,7 @@ file: naang.L30
  Parity=-  J= 7.0  j= 5.5  l= 6  T(j,l)= 6.32821E-03  Sum over outgoing channels= 6.32821E-03  Ratio= 1.00000
  Parity=-  J= 7.0  j= 6.5  l= 6  T(j,l)= 7.65726E-03  Sum over outgoing channels= 7.65728E-03  Ratio= 1.00000
  Parity=-  J= 7.0  j= 7.5  l= 8  T(j,l)= 4.76295E-05  Sum over outgoing channels= 4.76295E-05  Ratio= 1.00000
- Parity=-  J= 7.0  j= 8.5  l= 8  T(j,l)= 4.84088E-05  Sum over outgoing channels= 4.84088E-05  Ratio= 1.00000
+ Parity=-  J= 7.0  j= 8.5  l= 8  T(j,l)= 4.84088E-05  Sum over outgoing channels= 4.84087E-05  Ratio= 1.00000
  Parity=-  J= 7.0  j= 9.5  l=10  T(j,l)= 3.77611E-07  Sum over outgoing channels= 3.77610E-07  Ratio= 1.00000
  Parity=-  J= 7.0  j=10.5  l=10  T(j,l)= 3.77358E-07  Sum over outgoing channels= 3.77358E-07  Ratio= 1.00000
  Parity=-  J= 8.0  j= 4.5  l= 4  T(j,l)= 2.36275E-01  Sum over outgoing channels= 2.36275E-01  Ratio= 1.00000
@@ -24939,7 +24939,7 @@ file: naang.L30
  Parity=-  J=14.0  j=12.5  l=12  T(j,l)= 3.07820E-09  Sum over outgoing channels= 3.07541E-09  Ratio= 1.00091
  Parity=-  J=14.0  j=13.5  l=14  T(j,l)= 2.66803E-11  Sum over outgoing channels= 2.66561E-11  Ratio= 1.00091
  Parity=-  J=14.0  j=14.5  l=14  T(j,l)= 2.65838E-11  Sum over outgoing channels= 2.65597E-11  Ratio= 1.00091
- Parity=-  J=14.0  j=15.5  l=16  T(j,l)= 2.37914E-13  Sum over outgoing channels= 2.37698E-13  Ratio= 1.00091
+ Parity=-  J=14.0  j=15.5  l=16  T(j,l)= 2.37914E-13  Sum over outgoing channels= 2.37699E-13  Ratio= 1.00091
  Parity=-  J=14.0  j=16.5  l=16  T(j,l)= 2.37008E-13  Sum over outgoing channels= 2.36794E-13  Ratio= 1.00091
  Parity=-  J=14.0  j=17.5  l=18  T(j,l)= 1.98239E-15  Sum over outgoing channels= 1.98059E-15  Ratio= 1.00091
  Parity=-  J=15.0  j=11.5  l=12  T(j,l)= 3.08756E-09  Sum over outgoing channels= 3.04630E-09  Ratio= 1.01354
@@ -25007,7 +25007,7 @@ file: naang.L30
  Parity=+  J= 3.0  j= 1.5  l= 1  T(j,l)= 7.31926E-01  Sum over outgoing channels= 7.31926E-01  Ratio= 1.00000
  Parity=+  J= 3.0  j= 2.5  l= 3  T(j,l)= 6.78458E-01  Sum over outgoing channels= 6.78460E-01  Ratio= 1.00000
  Parity=+  J= 3.0  j= 3.5  l= 3  T(j,l)= 9.20317E-01  Sum over outgoing channels= 9.20319E-01  Ratio= 1.00000
- Parity=+  J= 3.0  j= 4.5  l= 5  T(j,l)= 9.01859E-02  Sum over outgoing channels= 9.01860E-02  Ratio= 1.00000
+ Parity=+  J= 3.0  j= 4.5  l= 5  T(j,l)= 9.01859E-02  Sum over outgoing channels= 9.01861E-02  Ratio= 1.00000
  Parity=+  J= 3.0  j= 5.5  l= 5  T(j,l)= 1.69662E-01  Sum over outgoing channels= 1.69662E-01  Ratio= 1.00000
  Parity=+  J= 3.0  j= 6.5  l= 7  T(j,l)= 5.38966E-04  Sum over outgoing channels= 5.38966E-04  Ratio= 1.00000
  Parity=+  J= 4.0  j= 0.5  l= 1  T(j,l)= 6.86607E-01  Sum over outgoing channels= 6.86608E-01  Ratio= 1.00000
@@ -25024,7 +25024,7 @@ file: naang.L30
  Parity=+  J= 5.0  j= 4.5  l= 5  T(j,l)= 9.01859E-02  Sum over outgoing channels= 9.01858E-02  Ratio= 1.00000
  Parity=+  J= 5.0  j= 5.5  l= 5  T(j,l)= 1.69662E-01  Sum over outgoing channels= 1.69662E-01  Ratio= 1.00000
  Parity=+  J= 5.0  j= 6.5  l= 7  T(j,l)= 5.38966E-04  Sum over outgoing channels= 5.38965E-04  Ratio= 1.00000
- Parity=+  J= 5.0  j= 7.5  l= 7  T(j,l)= 5.69016E-04  Sum over outgoing channels= 5.69015E-04  Ratio= 1.00000
+ Parity=+  J= 5.0  j= 7.5  l= 7  T(j,l)= 5.69016E-04  Sum over outgoing channels= 5.69016E-04  Ratio= 1.00000
  Parity=+  J= 5.0  j= 8.5  l= 9  T(j,l)= 4.23265E-06  Sum over outgoing channels= 4.23264E-06  Ratio= 1.00000
  Parity=+  J= 6.0  j= 2.5  l= 3  T(j,l)= 6.78458E-01  Sum over outgoing channels= 6.78458E-01  Ratio= 1.00000
  Parity=+  J= 6.0  j= 3.5  l= 3  T(j,l)= 9.20317E-01  Sum over outgoing channels= 9.20320E-01  Ratio= 1.00000
@@ -25072,10 +25072,10 @@ file: naang.L30
  Parity=+  J=11.0  j=10.5  l=11  T(j,l)= 3.39462E-08  Sum over outgoing channels= 3.39462E-08  Ratio= 1.00000
  Parity=+  J=11.0  j=11.5  l=11  T(j,l)= 3.38674E-08  Sum over outgoing channels= 3.38674E-08  Ratio= 1.00000
  Parity=+  J=11.0  j=12.5  l=13  T(j,l)= 2.84946E-10  Sum over outgoing channels= 2.84946E-10  Ratio= 1.00000
- Parity=+  J=11.0  j=13.5  l=13  T(j,l)= 2.83978E-10  Sum over outgoing channels= 2.83978E-10  Ratio= 1.00000
+ Parity=+  J=11.0  j=13.5  l=13  T(j,l)= 2.83978E-10  Sum over outgoing channels= 2.83977E-10  Ratio= 1.00000
  Parity=+  J=11.0  j=14.5  l=15  T(j,l)= 2.52151E-12  Sum over outgoing channels= 2.52151E-12  Ratio= 1.00000
  Parity=+  J=12.0  j= 8.5  l= 9  T(j,l)= 4.23265E-06  Sum over outgoing channels= 4.23264E-06  Ratio= 1.00000
- Parity=+  J=12.0  j= 9.5  l= 9  T(j,l)= 4.24847E-06  Sum over outgoing channels= 4.24847E-06  Ratio= 1.00000
+ Parity=+  J=12.0  j= 9.5  l= 9  T(j,l)= 4.24847E-06  Sum over outgoing channels= 4.24846E-06  Ratio= 1.00000
  Parity=+  J=12.0  j=10.5  l=11  T(j,l)= 3.39462E-08  Sum over outgoing channels= 3.39462E-08  Ratio= 1.00000
  Parity=+  J=12.0  j=11.5  l=11  T(j,l)= 3.38674E-08  Sum over outgoing channels= 3.38674E-08  Ratio= 1.00000
  Parity=+  J=12.0  j=12.5  l=13  T(j,l)= 2.84946E-10  Sum over outgoing channels= 2.84946E-10  Ratio= 1.00000
@@ -25220,9 +25220,9 @@ file: naang.L30
 
  Absorption cross section                 :    54.26810
 
- Sum over exclusive channel cross sections:  1537.50757
+ Sum over exclusive channel cross sections:  1537.50732
  (n,gn) + (n,gp) +...(n,ga) cross sections:     0.69645
- Total                                    :  1538.20398
+ Total                                    :  1538.20374
  Non-elastic cross section                :  1538.17798
 
  Check of particle production cross sections
@@ -25575,7 +25575,7 @@ file: naang.L30
  Parity=-  J= 4.0  j= 3.5  l= 4  T(j,l)= 5.19290E-01  Sum over outgoing channels= 5.19290E-01  Ratio= 1.00000
  Parity=-  J= 4.0  j= 4.5  l= 4  T(j,l)= 2.51067E-01  Sum over outgoing channels= 2.51068E-01  Ratio= 1.00000
  Parity=-  J= 4.0  j= 5.5  l= 6  T(j,l)= 7.34147E-03  Sum over outgoing channels= 7.34151E-03  Ratio= 1.00000
- Parity=-  J= 4.0  j= 6.5  l= 6  T(j,l)= 8.92841E-03  Sum over outgoing channels= 8.92842E-03  Ratio= 1.00000
+ Parity=-  J= 4.0  j= 6.5  l= 6  T(j,l)= 8.92841E-03  Sum over outgoing channels= 8.92841E-03  Ratio= 1.00000
  Parity=-  J= 4.0  j= 7.5  l= 8  T(j,l)= 5.76993E-05  Sum over outgoing channels= 5.76995E-05  Ratio= 1.00000
  Parity=-  J= 5.0  j= 1.5  l= 2  T(j,l)= 8.01599E-01  Sum over outgoing channels= 8.01600E-01  Ratio= 1.00000
  Parity=-  J= 5.0  j= 2.5  l= 2  T(j,l)= 6.80524E-01  Sum over outgoing channels= 6.80524E-01  Ratio= 1.00000
@@ -25637,7 +25637,7 @@ file: naang.L30
  Parity=-  J=12.0  j= 9.5  l=10  T(j,l)= 4.78550E-07  Sum over outgoing channels= 4.78549E-07  Ratio= 1.00000
  Parity=-  J=12.0  j=10.5  l=10  T(j,l)= 4.78240E-07  Sum over outgoing channels= 4.78239E-07  Ratio= 1.00000
  Parity=-  J=12.0  j=11.5  l=12  T(j,l)= 4.09221E-09  Sum over outgoing channels= 4.09221E-09  Ratio= 1.00000
- Parity=-  J=12.0  j=12.5  l=12  T(j,l)= 4.07962E-09  Sum over outgoing channels= 4.07961E-09  Ratio= 1.00000
+ Parity=-  J=12.0  j=12.5  l=12  T(j,l)= 4.07962E-09  Sum over outgoing channels= 4.07962E-09  Ratio= 1.00000
  Parity=-  J=12.0  j=13.5  l=14  T(j,l)= 3.69903E-11  Sum over outgoing channels= 3.69902E-11  Ratio= 1.00000
  Parity=-  J=12.0  j=14.5  l=14  T(j,l)= 3.68543E-11  Sum over outgoing channels= 3.68542E-11  Ratio= 1.00000
  Parity=-  J=12.0  j=15.5  l=16  T(j,l)= 3.45875E-13  Sum over outgoing channels= 3.45875E-13  Ratio= 1.00000
@@ -26467,12 +26467,12 @@ file: naang.L30
  Parity=+  J= 6.0  j= 6.5  l= 7  T(j,l)= 7.52535E-04  Sum over outgoing channels= 7.52534E-04  Ratio= 1.00000
  Parity=+  J= 6.0  j= 7.5  l= 7  T(j,l)= 7.96905E-04  Sum over outgoing channels= 7.96904E-04  Ratio= 1.00000
  Parity=+  J= 6.0  j= 8.5  l= 9  T(j,l)= 6.45595E-06  Sum over outgoing channels= 6.45596E-06  Ratio= 1.00000
- Parity=+  J= 6.0  j= 9.5  l= 9  T(j,l)= 6.48204E-06  Sum over outgoing channels= 6.48205E-06  Ratio= 1.00000
+ Parity=+  J= 6.0  j= 9.5  l= 9  T(j,l)= 6.48204E-06  Sum over outgoing channels= 6.48204E-06  Ratio= 1.00000
  Parity=+  J= 7.0  j= 3.5  l= 3  T(j,l)= 9.36689E-01  Sum over outgoing channels= 9.36693E-01  Ratio= 1.00000
  Parity=+  J= 7.0  j= 4.5  l= 5  T(j,l)= 1.15903E-01  Sum over outgoing channels= 1.15903E-01  Ratio= 1.00000
  Parity=+  J= 7.0  j= 5.5  l= 5  T(j,l)= 2.12605E-01  Sum over outgoing channels= 2.12606E-01  Ratio= 1.00000
  Parity=+  J= 7.0  j= 6.5  l= 7  T(j,l)= 7.52535E-04  Sum over outgoing channels= 7.52537E-04  Ratio= 1.00000
- Parity=+  J= 7.0  j= 7.5  l= 7  T(j,l)= 7.96905E-04  Sum over outgoing channels= 7.96908E-04  Ratio= 1.00000
+ Parity=+  J= 7.0  j= 7.5  l= 7  T(j,l)= 7.96905E-04  Sum over outgoing channels= 7.96907E-04  Ratio= 1.00000
  Parity=+  J= 7.0  j= 8.5  l= 9  T(j,l)= 6.45595E-06  Sum over outgoing channels= 6.45598E-06  Ratio= 1.00000
  Parity=+  J= 7.0  j= 9.5  l= 9  T(j,l)= 6.48204E-06  Sum over outgoing channels= 6.48207E-06  Ratio= 1.00000
  Parity=+  J= 7.0  j=10.5  l=11  T(j,l)= 5.65762E-08  Sum over outgoing channels= 5.65764E-08  Ratio= 1.00000
@@ -26997,7 +26997,7 @@ file: naang.L30
  Parity=-  J= 1.0  j= 2.5  l= 2  T(j,l)= 6.82767E-01  Sum over outgoing channels= 6.82768E-01  Ratio= 1.00000
  Parity=-  J= 1.0  j= 3.5  l= 4  T(j,l)= 5.38292E-01  Sum over outgoing channels= 5.38291E-01  Ratio= 1.00000
  Parity=-  J= 1.0  j= 4.5  l= 4  T(j,l)= 2.80897E-01  Sum over outgoing channels= 2.80897E-01  Ratio= 1.00000
- Parity=-  J= 2.0  j= 1.5  l= 2  T(j,l)= 7.98068E-01  Sum over outgoing channels= 7.98067E-01  Ratio= 1.00000
+ Parity=-  J= 2.0  j= 1.5  l= 2  T(j,l)= 7.98068E-01  Sum over outgoing channels= 7.98068E-01  Ratio= 1.00000
  Parity=-  J= 2.0  j= 2.5  l= 2  T(j,l)= 6.82767E-01  Sum over outgoing channels= 6.82767E-01  Ratio= 1.00000
  Parity=-  J= 2.0  j= 3.5  l= 4  T(j,l)= 5.38292E-01  Sum over outgoing channels= 5.38290E-01  Ratio= 1.00000
  Parity=-  J= 2.0  j= 4.5  l= 4  T(j,l)= 2.80897E-01  Sum over outgoing channels= 2.80896E-01  Ratio= 1.00001
@@ -27053,7 +27053,7 @@ file: naang.L30
  Parity=-  J= 9.0  j= 6.5  l= 6  T(j,l)= 1.19816E-02  Sum over outgoing channels= 1.19816E-02  Ratio= 1.00000
  Parity=-  J= 9.0  j= 7.5  l= 8  T(j,l)= 8.32208E-05  Sum over outgoing channels= 8.32209E-05  Ratio= 1.00000
  Parity=-  J= 9.0  j= 8.5  l= 8  T(j,l)= 8.47102E-05  Sum over outgoing channels= 8.47103E-05  Ratio= 1.00000
- Parity=-  J= 9.0  j= 9.5  l=10  T(j,l)= 7.52419E-07  Sum over outgoing channels= 7.52420E-07  Ratio= 1.00000
+ Parity=-  J= 9.0  j= 9.5  l=10  T(j,l)= 7.52419E-07  Sum over outgoing channels= 7.52421E-07  Ratio= 1.00000
  Parity=-  J= 9.0  j=10.5  l=10  T(j,l)= 7.51970E-07  Sum over outgoing channels= 7.51971E-07  Ratio= 1.00000
  Parity=-  J= 9.0  j=11.5  l=12  T(j,l)= 7.00988E-09  Sum over outgoing channels= 7.00990E-09  Ratio= 1.00000
  Parity=-  J= 9.0  j=12.5  l=12  T(j,l)= 6.98769E-09  Sum over outgoing channels= 6.98772E-09  Ratio= 1.00000
@@ -27083,11 +27083,11 @@ file: naang.L30
  Parity=-  J=12.0  j=15.5  l=16  T(j,l)= 7.06895E-13  Sum over outgoing channels= 7.06895E-13  Ratio= 1.00000
  Parity=-  J=13.0  j= 9.5  l=10  T(j,l)= 7.52419E-07  Sum over outgoing channels= 7.52419E-07  Ratio= 1.00000
  Parity=-  J=13.0  j=10.5  l=10  T(j,l)= 7.51970E-07  Sum over outgoing channels= 7.51970E-07  Ratio= 1.00000
- Parity=-  J=13.0  j=11.5  l=12  T(j,l)= 7.00988E-09  Sum over outgoing channels= 7.00989E-09  Ratio= 1.00000
+ Parity=-  J=13.0  j=11.5  l=12  T(j,l)= 7.00988E-09  Sum over outgoing channels= 7.00988E-09  Ratio= 1.00000
  Parity=-  J=13.0  j=12.5  l=12  T(j,l)= 6.98769E-09  Sum over outgoing channels= 6.98770E-09  Ratio= 1.00000
  Parity=-  J=13.0  j=13.5  l=14  T(j,l)= 6.90549E-11  Sum over outgoing channels= 6.90547E-11  Ratio= 1.00000
  Parity=-  J=13.0  j=14.5  l=14  T(j,l)= 6.87930E-11  Sum over outgoing channels= 6.87929E-11  Ratio= 1.00000
- Parity=-  J=13.0  j=15.5  l=16  T(j,l)= 7.06895E-13  Sum over outgoing channels= 7.06896E-13  Ratio= 1.00000
+ Parity=-  J=13.0  j=15.5  l=16  T(j,l)= 7.06895E-13  Sum over outgoing channels= 7.06895E-13  Ratio= 1.00000
  Parity=-  J=13.0  j=16.5  l=16  T(j,l)= 7.04081E-13  Sum over outgoing channels= 7.04080E-13  Ratio= 1.00000
  Parity=-  J=14.0  j=10.5  l=10  T(j,l)= 7.51970E-07  Sum over outgoing channels= 7.51947E-07  Ratio= 1.00003
  Parity=-  J=14.0  j=11.5  l=12  T(j,l)= 7.00988E-09  Sum over outgoing channels= 7.00967E-09  Ratio= 1.00003
@@ -27131,7 +27131,7 @@ file: naang.L30
  Parity=-  J=19.0  j=15.5  l=16  T(j,l)= 7.06895E-13  Sum over outgoing channels= 6.99023E-13  Ratio= 1.01126
  Parity=-  J=19.0  j=16.5  l=16  T(j,l)= 7.04081E-13  Sum over outgoing channels= 6.96240E-13  Ratio= 1.01126
  Parity=-  J=19.0  j=17.5  l=18  T(j,l)= 6.84458E-15  Sum over outgoing channels= 6.76834E-15  Ratio= 1.01126
- Parity=-  J=19.0  j=18.5  l=18  T(j,l)= 6.81719E-15  Sum over outgoing channels= 6.74125E-15  Ratio= 1.01126
+ Parity=-  J=19.0  j=18.5  l=18  T(j,l)= 6.81719E-15  Sum over outgoing channels= 6.74126E-15  Ratio= 1.01126
  Parity=-  J=19.0  j=19.5  l=20  T(j,l)= 5.56507E-17  Sum over outgoing channels= 5.50309E-17  Ratio= 1.01126
  Parity=-  J=19.0  j=20.5  l=20  T(j,l)= 5.56507E-17  Sum over outgoing channels= 5.50309E-17  Ratio= 1.01126
  Parity=-  J=20.0  j=16.5  l=16  T(j,l)= 7.04081E-13  Sum over outgoing channels= 7.02401E-13  Ratio= 1.00239
@@ -27171,7 +27171,7 @@ file: naang.L30
  Parity=+  J= 4.0  j= 3.5  l= 3  T(j,l)= 9.43058E-01  Sum over outgoing channels= 9.43061E-01  Ratio= 1.00000
  Parity=+  J= 4.0  j= 4.5  l= 5  T(j,l)= 1.30506E-01  Sum over outgoing channels= 1.30506E-01  Ratio= 1.00000
  Parity=+  J= 4.0  j= 5.5  l= 5  T(j,l)= 2.35513E-01  Sum over outgoing channels= 2.35514E-01  Ratio= 1.00000
- Parity=+  J= 4.0  j= 6.5  l= 7  T(j,l)= 8.82549E-04  Sum over outgoing channels= 8.82553E-04  Ratio= 1.00000
+ Parity=+  J= 4.0  j= 6.5  l= 7  T(j,l)= 8.82549E-04  Sum over outgoing channels= 8.82552E-04  Ratio= 1.00000
  Parity=+  J= 4.0  j= 7.5  l= 7  T(j,l)= 9.36052E-04  Sum over outgoing channels= 9.36055E-04  Ratio= 1.00000
  Parity=+  J= 5.0  j= 1.5  l= 1  T(j,l)= 7.45997E-01  Sum over outgoing channels= 7.45998E-01  Ratio= 1.00000
  Parity=+  J= 5.0  j= 2.5  l= 3  T(j,l)= 7.26965E-01  Sum over outgoing channels= 7.26966E-01  Ratio= 1.00000
@@ -27189,7 +27189,7 @@ file: naang.L30
  Parity=+  J= 6.0  j= 7.5  l= 7  T(j,l)= 9.36052E-04  Sum over outgoing channels= 9.36055E-04  Ratio= 1.00000
  Parity=+  J= 6.0  j= 8.5  l= 9  T(j,l)= 7.89795E-06  Sum over outgoing channels= 7.89792E-06  Ratio= 1.00000
  Parity=+  J= 6.0  j= 9.5  l= 9  T(j,l)= 7.93113E-06  Sum over outgoing channels= 7.93111E-06  Ratio= 1.00000
- Parity=+  J= 7.0  j= 3.5  l= 3  T(j,l)= 9.43058E-01  Sum over outgoing channels= 9.43061E-01  Ratio= 1.00000
+ Parity=+  J= 7.0  j= 3.5  l= 3  T(j,l)= 9.43058E-01  Sum over outgoing channels= 9.43062E-01  Ratio= 1.00000
  Parity=+  J= 7.0  j= 4.5  l= 5  T(j,l)= 1.30506E-01  Sum over outgoing channels= 1.30506E-01  Ratio= 1.00000
  Parity=+  J= 7.0  j= 5.5  l= 5  T(j,l)= 2.35513E-01  Sum over outgoing channels= 2.35514E-01  Ratio= 1.00000
  Parity=+  J= 7.0  j= 6.5  l= 7  T(j,l)= 8.82549E-04  Sum over outgoing channels= 8.82552E-04  Ratio= 1.00000
@@ -27367,13 +27367,13 @@ file: naang.L30
 
      Emitted particles     cross section reaction         level    isomeric    isomeric    lifetime relative yield
     n   p   d   t   h   a                                        cross section   ratio
-    0   0   0   0   0   0    7.13685E-01  (n,g)                                                     4.65905E-04
+    0   0   0   0   0   0    7.13684E-01  (n,g)                                                     4.65905E-04
                                                              0     3.83746E-01  0.53770
                                                              1     3.29938E-01  0.46230   6.28000E+02 sec. 
     1   0   0   0   0   0    1.46922E+03  (n,n')                                                    9.59132E-01
     0   1   0   0   0   0    4.96559E+01  (n,p)                                                     3.24161E-02
     0   0   1   0   0   0    1.85213E-02  (n,d)                                                     1.20910E-05
-    0   0   0   0   0   1    1.22139E+01  (n,a)                                                     7.97346E-03
+    0   0   0   0   0   1    1.22139E+01  (n,a)                                                     7.97345E-03
     1   1   0   0   0   0    1.61581E-07  (n,np)                                                    1.05483E-10
 
  Absorption cross section                 :    62.60200
@@ -27747,7 +27747,7 @@ file: naang.L30
  Parity=-  J= 5.0  j= 4.5  l= 4  T(j,l)= 3.18237E-01  Sum over outgoing channels= 3.18235E-01  Ratio= 1.00001
  Parity=-  J= 5.0  j= 5.5  l= 6  T(j,l)= 1.35864E-02  Sum over outgoing channels= 1.35863E-02  Ratio= 1.00000
  Parity=-  J= 5.0  j= 6.5  l= 6  T(j,l)= 1.69247E-02  Sum over outgoing channels= 1.69245E-02  Ratio= 1.00001
- Parity=-  J= 5.0  j= 7.5  l= 8  T(j,l)= 1.27708E-04  Sum over outgoing channels= 1.27707E-04  Ratio= 1.00001
+ Parity=-  J= 5.0  j= 7.5  l= 8  T(j,l)= 1.27708E-04  Sum over outgoing channels= 1.27706E-04  Ratio= 1.00001
  Parity=-  J= 5.0  j= 8.5  l= 8  T(j,l)= 1.30167E-04  Sum over outgoing channels= 1.30167E-04  Ratio= 1.00000
  Parity=-  J= 6.0  j= 2.5  l= 2  T(j,l)= 6.85193E-01  Sum over outgoing channels= 6.85190E-01  Ratio= 1.00000
  Parity=-  J= 6.0  j= 3.5  l= 4  T(j,l)= 5.57962E-01  Sum over outgoing channels= 5.57961E-01  Ratio= 1.00000
@@ -28016,7 +28016,7 @@ file: naang.L30
  Parity=+  J=20.0  j=18.5  l=19  T(j,l)= 1.74853E-15  Sum over outgoing channels= 1.74468E-15  Ratio= 1.00221
  Parity=+  J=20.0  j=19.5  l=19  T(j,l)= 1.74133E-15  Sum over outgoing channels= 1.73750E-15  Ratio= 1.00221
  Parity=+  J=21.0  j=17.5  l=17  T(j,l)= 1.71701E-13  Sum over outgoing channels= 1.71561E-13  Ratio= 1.00082
- Parity=+  J=21.0  j=18.5  l=19  T(j,l)= 1.74853E-15  Sum over outgoing channels= 1.74711E-15  Ratio= 1.00082
+ Parity=+  J=21.0  j=18.5  l=19  T(j,l)= 1.74853E-15  Sum over outgoing channels= 1.74711E-15  Ratio= 1.00081
  Parity=+  J=21.0  j=19.5  l=19  T(j,l)= 1.74133E-15  Sum over outgoing channels= 1.73992E-15  Ratio= 1.00081
  Parity=+  J=22.0  j=18.5  l=19  T(j,l)= 1.74853E-15  Sum over outgoing channels= 1.74755E-15  Ratio= 1.00056
  Parity=+  J=22.0  j=19.5  l=19  T(j,l)= 1.74133E-15  Sum over outgoing channels= 1.74036E-15  Ratio= 1.00056
@@ -29197,7 +29197,7 @@ file: naang.L30
 
  Moldauer model
  Parity=-  J= 0.0  j= 3.5  l= 4  T(j,l)= 5.87508E-01  Sum over outgoing channels= 5.87507E-01  Ratio= 1.00000
- Parity=-  J= 1.0  j= 2.5  l= 2  T(j,l)= 6.89107E-01  Sum over outgoing channels= 6.89108E-01  Ratio= 1.00000
+ Parity=-  J= 1.0  j= 2.5  l= 2  T(j,l)= 6.89107E-01  Sum over outgoing channels= 6.89107E-01  Ratio= 1.00000
  Parity=-  J= 1.0  j= 3.5  l= 4  T(j,l)= 5.87508E-01  Sum over outgoing channels= 5.87506E-01  Ratio= 1.00000
  Parity=-  J= 1.0  j= 4.5  l= 4  T(j,l)= 3.91106E-01  Sum over outgoing channels= 3.91105E-01  Ratio= 1.00000
  Parity=-  J= 2.0  j= 1.5  l= 2  T(j,l)= 7.85862E-01  Sum over outgoing channels= 7.85862E-01  Ratio= 1.00000
@@ -29209,7 +29209,7 @@ file: naang.L30
  Parity=-  J= 3.0  j= 1.5  l= 2  T(j,l)= 7.85862E-01  Sum over outgoing channels= 7.85865E-01  Ratio= 1.00000
  Parity=-  J= 3.0  j= 2.5  l= 2  T(j,l)= 6.89107E-01  Sum over outgoing channels= 6.89110E-01  Ratio= 1.00000
  Parity=-  J= 3.0  j= 3.5  l= 4  T(j,l)= 5.87508E-01  Sum over outgoing channels= 5.87510E-01  Ratio= 1.00000
- Parity=-  J= 3.0  j= 4.5  l= 4  T(j,l)= 3.91106E-01  Sum over outgoing channels= 3.91108E-01  Ratio= 1.00000
+ Parity=-  J= 3.0  j= 4.5  l= 4  T(j,l)= 3.91106E-01  Sum over outgoing channels= 3.91108E-01  Ratio= 0.99999
  Parity=-  J= 3.0  j= 5.5  l= 6  T(j,l)= 2.47044E-02  Sum over outgoing channels= 2.47046E-02  Ratio= 0.99999
  Parity=-  J= 3.0  j= 6.5  l= 6  T(j,l)= 3.16753E-02  Sum over outgoing channels= 3.16755E-02  Ratio= 0.99999
  Parity=-  J= 4.0  j= 0.5  l= 0  T(j,l)= 7.79396E-01  Sum over outgoing channels= 7.79392E-01  Ratio= 1.00001
@@ -29304,7 +29304,7 @@ file: naang.L30
  Parity=-  J=15.0  j=12.5  l=12  T(j,l)= 4.08808E-08  Sum over outgoing channels= 4.08808E-08  Ratio= 1.00000
  Parity=-  J=15.0  j=13.5  l=14  T(j,l)= 5.35946E-10  Sum over outgoing channels= 5.35944E-10  Ratio= 1.00000
  Parity=-  J=15.0  j=14.5  l=14  T(j,l)= 5.33665E-10  Sum over outgoing channels= 5.33663E-10  Ratio= 1.00000
- Parity=-  J=15.0  j=15.5  l=16  T(j,l)= 7.37662E-12  Sum over outgoing channels= 7.37659E-12  Ratio= 1.00000
+ Parity=-  J=15.0  j=15.5  l=16  T(j,l)= 7.37662E-12  Sum over outgoing channels= 7.37660E-12  Ratio= 1.00000
  Parity=-  J=15.0  j=16.5  l=16  T(j,l)= 7.34377E-12  Sum over outgoing channels= 7.34374E-12  Ratio= 1.00000
  Parity=-  J=15.0  j=17.5  l=18  T(j,l)= 9.88815E-14  Sum over outgoing channels= 9.88815E-14  Ratio= 1.00000
  Parity=-  J=15.0  j=18.5  l=18  T(j,l)= 9.84454E-14  Sum over outgoing channels= 9.84456E-14  Ratio= 1.00000
@@ -29312,7 +29312,7 @@ file: naang.L30
  Parity=-  J=16.0  j=13.5  l=14  T(j,l)= 5.35946E-10  Sum over outgoing channels= 5.35859E-10  Ratio= 1.00016
  Parity=-  J=16.0  j=14.5  l=14  T(j,l)= 5.33665E-10  Sum over outgoing channels= 5.33580E-10  Ratio= 1.00016
  Parity=-  J=16.0  j=15.5  l=16  T(j,l)= 7.37662E-12  Sum over outgoing channels= 7.37543E-12  Ratio= 1.00016
- Parity=-  J=16.0  j=16.5  l=16  T(j,l)= 7.34377E-12  Sum over outgoing channels= 7.34259E-12  Ratio= 1.00016
+ Parity=-  J=16.0  j=16.5  l=16  T(j,l)= 7.34377E-12  Sum over outgoing channels= 7.34258E-12  Ratio= 1.00016
  Parity=-  J=16.0  j=17.5  l=18  T(j,l)= 9.88815E-14  Sum over outgoing channels= 9.88660E-14  Ratio= 1.00016
  Parity=-  J=16.0  j=18.5  l=18  T(j,l)= 9.84454E-14  Sum over outgoing channels= 9.84298E-14  Ratio= 1.00016
  Parity=-  J=16.0  j=19.5  l=20  T(j,l)= 1.14240E-15  Sum over outgoing channels= 1.14222E-15  Ratio= 1.00016
@@ -29524,7 +29524,7 @@ file: naang.L30
  neutron = 1.43922E+03
  proton  = 5.83781E+01
  deuteron= 5.33024E-01
- triton  = 1.85186E-19
+ triton  = 1.85185E-19
  helium-3= 0.00000E+00
  alpha   = 2.16336E+01
 
@@ -29534,7 +29534,7 @@ file: naang.L30
  neutron = 1.44005E+03    Multiplicity= 9.46625E-01
  proton  = 6.48302E+01    Multiplicity= 4.26165E-02
  deuteron= 5.33024E-01    Multiplicity= 3.50386E-04
- triton  = 1.85186E-19    Multiplicity= 1.21733E-22
+ triton  = 1.85185E-19    Multiplicity= 1.21733E-22
  helium-3= 0.00000E+00    Multiplicity= 0.00000E+00
  alpha   = 2.16338E+01    Multiplicity= 1.42211E-02
 
@@ -29578,7 +29578,7 @@ file: naang.L30
     0   0   1   0   0   0    5.33023E-01  (n,d)                                                     3.50561E-04
     0   0   0   1   0   0    1.85144E-19  (n,t)                                                     1.21766E-22
     0   0   0   0   0   1    2.16336E+01  (n,a)                                                     1.42280E-02
-    1   1   0   0   0   0    6.48171E+00  (n,np)                                                    4.26292E-03
+    1   1   0   0   0   0    6.48172E+00  (n,np)                                                    4.26292E-03
     1   0   0   0   0   1    1.34644E-07  (n,na)                                                    8.85534E-11
 
  Absorption cross section                 :    81.19839
@@ -29594,7 +29594,7 @@ file: naang.L30
  neutron = 1.44005E+03    Summed exclusive cross sections= 1.43929E+03
  proton  = 6.48302E+01    Summed exclusive cross sections= 6.48220E+01
  deuteron= 5.33024E-01    Summed exclusive cross sections= 5.33023E-01
- triton  = 1.85186E-19    Summed exclusive cross sections= 1.85144E-19
+ triton  = 1.85185E-19    Summed exclusive cross sections= 1.85144E-19
  helium-3= 0.00000E+00    Summed exclusive cross sections= 0.00000E+00
  alpha   = 2.16338E+01    Summed exclusive cross sections= 2.16336E+01
 
@@ -29995,7 +29995,7 @@ file: naang.L30
  Parity=-  J= 4.0  j= 0.5  l= 0  T(j,l)= 7.76517E-01  Sum over outgoing channels= 7.76507E-01  Ratio= 1.00001
  Parity=-  J= 4.0  j= 1.5  l= 2  T(j,l)= 7.82151E-01  Sum over outgoing channels= 7.82139E-01  Ratio= 1.00002
  Parity=-  J= 4.0  j= 2.5  l= 2  T(j,l)= 6.90730E-01  Sum over outgoing channels= 6.90720E-01  Ratio= 1.00001
- Parity=-  J= 4.0  j= 3.5  l= 4  T(j,l)= 5.98884E-01  Sum over outgoing channels= 5.98875E-01  Ratio= 1.00002
+ Parity=-  J= 4.0  j= 3.5  l= 4  T(j,l)= 5.98884E-01  Sum over outgoing channels= 5.98875E-01  Ratio= 1.00001
  Parity=-  J= 4.0  j= 4.5  l= 4  T(j,l)= 4.25819E-01  Sum over outgoing channels= 4.25813E-01  Ratio= 1.00001
  Parity=-  J= 4.0  j= 5.5  l= 6  T(j,l)= 3.23760E-02  Sum over outgoing channels= 3.23755E-02  Ratio= 1.00001
  Parity=-  J= 4.0  j= 6.5  l= 6  T(j,l)= 4.21448E-02  Sum over outgoing channels= 4.21442E-02  Ratio= 1.00002
@@ -30153,7 +30153,7 @@ file: naang.L30
  Parity=+  J= 4.0  j= 2.5  l= 3  T(j,l)= 8.32191E-01  Sum over outgoing channels= 8.32194E-01  Ratio= 1.00000
  Parity=+  J= 4.0  j= 3.5  l= 3  T(j,l)= 9.65311E-01  Sum over outgoing channels= 9.65317E-01  Ratio= 0.99999
  Parity=+  J= 4.0  j= 4.5  l= 5  T(j,l)= 3.40620E-01  Sum over outgoing channels= 3.40621E-01  Ratio= 1.00000
- Parity=+  J= 4.0  j= 5.5  l= 5  T(j,l)= 4.66138E-01  Sum over outgoing channels= 4.66141E-01  Ratio= 0.99999
+ Parity=+  J= 4.0  j= 5.5  l= 5  T(j,l)= 4.66138E-01  Sum over outgoing channels= 4.66142E-01  Ratio= 0.99999
  Parity=+  J= 4.0  j= 6.5  l= 7  T(j,l)= 3.47128E-03  Sum over outgoing channels= 3.47129E-03  Ratio= 1.00000
  Parity=+  J= 4.0  j= 7.5  l= 7  T(j,l)= 3.74749E-03  Sum over outgoing channels= 3.74752E-03  Ratio= 0.99999
  Parity=+  J= 5.0  j= 1.5  l= 1  T(j,l)= 7.79787E-01  Sum over outgoing channels= 7.79795E-01  Ratio= 0.99999
@@ -30176,7 +30176,7 @@ file: naang.L30
  Parity=+  J= 7.0  j= 4.5  l= 5  T(j,l)= 3.40620E-01  Sum over outgoing channels= 3.40618E-01  Ratio= 1.00001
  Parity=+  J= 7.0  j= 5.5  l= 5  T(j,l)= 4.66138E-01  Sum over outgoing channels= 4.66137E-01  Ratio= 1.00000
  Parity=+  J= 7.0  j= 6.5  l= 7  T(j,l)= 3.47128E-03  Sum over outgoing channels= 3.47127E-03  Ratio= 1.00000
- Parity=+  J= 7.0  j= 7.5  l= 7  T(j,l)= 3.74749E-03  Sum over outgoing channels= 3.74748E-03  Ratio= 1.00000
+ Parity=+  J= 7.0  j= 7.5  l= 7  T(j,l)= 3.74749E-03  Sum over outgoing channels= 3.74747E-03  Ratio= 1.00000
  Parity=+  J= 7.0  j= 8.5  l= 9  T(j,l)= 4.47100E-05  Sum over outgoing channels= 4.47099E-05  Ratio= 1.00000
  Parity=+  J= 7.0  j= 9.5  l= 9  T(j,l)= 4.49794E-05  Sum over outgoing channels= 4.49792E-05  Ratio= 1.00000
  Parity=+  J= 7.0  j=10.5  l=11  T(j,l)= 5.90010E-07  Sum over outgoing channels= 5.90005E-07  Ratio= 1.00001
@@ -30191,7 +30191,7 @@ file: naang.L30
  Parity=+  J= 9.0  j= 5.5  l= 5  T(j,l)= 4.66138E-01  Sum over outgoing channels= 4.66142E-01  Ratio= 0.99999
  Parity=+  J= 9.0  j= 6.5  l= 7  T(j,l)= 3.47128E-03  Sum over outgoing channels= 3.47131E-03  Ratio= 0.99999
  Parity=+  J= 9.0  j= 7.5  l= 7  T(j,l)= 3.74749E-03  Sum over outgoing channels= 3.74752E-03  Ratio= 0.99999
- Parity=+  J= 9.0  j= 8.5  l= 9  T(j,l)= 4.47100E-05  Sum over outgoing channels= 4.47102E-05  Ratio= 0.99999
+ Parity=+  J= 9.0  j= 8.5  l= 9  T(j,l)= 4.47100E-05  Sum over outgoing channels= 4.47103E-05  Ratio= 0.99999
  Parity=+  J= 9.0  j= 9.5  l= 9  T(j,l)= 4.49794E-05  Sum over outgoing channels= 4.49795E-05  Ratio= 1.00000
  Parity=+  J= 9.0  j=10.5  l=11  T(j,l)= 5.90010E-07  Sum over outgoing channels= 5.90012E-07  Ratio= 1.00000
  Parity=+  J= 9.0  j=11.5  l=11  T(j,l)= 5.88445E-07  Sum over outgoing channels= 5.88446E-07  Ratio= 1.00000
@@ -30204,10 +30204,10 @@ file: naang.L30
  Parity=+  J=10.0  j=11.5  l=11  T(j,l)= 5.88445E-07  Sum over outgoing channels= 5.88444E-07  Ratio= 1.00000
  Parity=+  J=10.0  j=12.5  l=13  T(j,l)= 8.11840E-09  Sum over outgoing channels= 8.11840E-09  Ratio= 1.00000
  Parity=+  J=10.0  j=13.5  l=13  T(j,l)= 8.08474E-09  Sum over outgoing channels= 8.08468E-09  Ratio= 1.00001
- Parity=+  J=11.0  j= 7.5  l= 7  T(j,l)= 3.74749E-03  Sum over outgoing channels= 3.74751E-03  Ratio= 1.00000
+ Parity=+  J=11.0  j= 7.5  l= 7  T(j,l)= 3.74749E-03  Sum over outgoing channels= 3.74751E-03  Ratio= 0.99999
  Parity=+  J=11.0  j= 8.5  l= 9  T(j,l)= 4.47100E-05  Sum over outgoing channels= 4.47102E-05  Ratio= 1.00000
  Parity=+  J=11.0  j= 9.5  l= 9  T(j,l)= 4.49794E-05  Sum over outgoing channels= 4.49795E-05  Ratio= 1.00000
- Parity=+  J=11.0  j=10.5  l=11  T(j,l)= 5.90010E-07  Sum over outgoing channels= 5.90009E-07  Ratio= 1.00000
+ Parity=+  J=11.0  j=10.5  l=11  T(j,l)= 5.90010E-07  Sum over outgoing channels= 5.90010E-07  Ratio= 1.00000
  Parity=+  J=11.0  j=11.5  l=11  T(j,l)= 5.88445E-07  Sum over outgoing channels= 5.88444E-07  Ratio= 1.00000
  Parity=+  J=11.0  j=12.5  l=13  T(j,l)= 8.11840E-09  Sum over outgoing channels= 8.11838E-09  Ratio= 1.00000
  Parity=+  J=11.0  j=13.5  l=13  T(j,l)= 8.08474E-09  Sum over outgoing channels= 8.08471E-09  Ratio= 1.00000
@@ -31821,7 +31821,7 @@ file: naang.L30
 
      Emitted particles     cross section reaction         level    isomeric    isomeric    lifetime relative yield
     n   p   d   t   h   a                                        cross section   ratio
-    0   0   0   0   0   0    8.34364E-01  (n,g)                                                     5.58253E-04
+    0   0   0   0   0   0    8.34365E-01  (n,g)                                                     5.58253E-04
                                                              0     3.99572E-01  0.47889
                                                              1     4.34792E-01  0.52111   6.28000E+02 sec. 
     1   0   0   0   0   0    1.09094E+03  (n,n')                                                    7.29918E-01
@@ -31837,9 +31837,9 @@ file: naang.L30
 
  Absorption cross section                 :    98.81429
 
- Sum over exclusive channel cross sections:  1494.59998
+ Sum over exclusive channel cross sections:  1494.60022
  (n,gn) + (n,gp) +...(n,ga) cross sections:     0.76532
- Total                                    :  1495.36536
+ Total                                    :  1495.36560
  Non-elastic cross section                :  1495.48193
 
  Check of particle production cross sections
@@ -33432,14 +33432,14 @@ file: naang.L30
                                                              0     2.15222E+02  0.33902
                                                              1     4.19610E+02  0.66098   3.27600E+04 sec. 
     1   1   0   0   0   0    9.33153E+01  (n,np)                                                    6.36323E-02
-    1   0   0   0   0   1    2.25920E-01  (n,na)                                                    1.54057E-04
-    0   1   0   0   0   1    3.62789E-14  (n,pa)                                                    2.47388E-17
+    1   0   0   0   0   1    2.25920E-01  (n,na)                                                    1.54056E-04
+    0   1   0   0   0   1    3.62790E-14  (n,pa)                                                    2.47388E-17
 
  Absorption cross section                 :    99.83545
 
- Sum over exclusive channel cross sections:  1466.47791
+ Sum over exclusive channel cross sections:  1466.47803
  (n,gn) + (n,gp) +...(n,ga) cross sections:     0.71043
- Total                                    :  1467.18835
+ Total                                    :  1467.18848
  Non-elastic cross section                :  1467.34814
 
  Check of particle production cross sections
@@ -33984,7 +33984,7 @@ file: naang.L30
     1   0   0   0   0   1    5.80478E-01  (n,na)                                                    3.98426E-04
     0   1   0   0   0   1    4.36001E-12  (n,pa)                                                    2.99260E-15
 
- Absorption cross section                 :    98.62743
+ Absorption cross section                 :    98.62742
 
  Sum over exclusive channel cross sections:  1456.92749
  (n,gn) + (n,gp) +...(n,ga) cross sections:     0.69034
@@ -35092,7 +35092,7 @@ file: naang.L30
     0   1   0   0   0   1    1.72051E-09  (n,pa)                                                    1.19563E-12
     0   0   0   0   0   2    1.14028E-17  (n,2a)                                                    7.92416E-21
 
- Absorption cross section                 :    95.05609
+ Absorption cross section                 :    95.05610
 
  Sum over exclusive channel cross sections:  1438.99304
  (n,gn) + (n,gp) +...(n,ga) cross sections:     0.69218
@@ -36895,11 +36895,11 @@ file: naang.L30
     0   0   1   0   0   1    1.37020E-14  (n,da)                                                    9.74676E-18
     0   0   0   0   0   2    2.08042E-09  (n,2a)                                                    1.47989E-12
 
- Absorption cross section                 :    84.70094
+ Absorption cross section                 :    84.70093
 
- Sum over exclusive channel cross sections:  1405.79590
+ Sum over exclusive channel cross sections:  1405.79578
  (n,gn) + (n,gp) +...(n,ga) cross sections:     0.80145
- Total                                    :  1406.59729
+ Total                                    :  1406.59717
  Non-elastic cross section                :  1407.19507
 
  Check of particle production cross sections
@@ -37510,9 +37510,9 @@ file: naang.L30
     0   1   0   0   0   1    3.73460E-04  (n,pa)                                                    2.67622E-07
     0   0   1   0   0   1    4.07167E-12  (n,da)                                                    2.91777E-15
     0   0   0   0   0   2    1.05406E-07  (n,2a)                                                    7.55339E-11
-    1   1   0   0   0   1    8.96908E-20  (n,npa)                                                   6.42726E-23
+    1   1   0   0   0   1    8.96909E-20  (n,npa)                                                   6.42726E-23
 
- Absorption cross section                 :    82.87735
+ Absorption cross section                 :    82.87734
 
  Sum over exclusive channel cross sections:  1395.47583
  (n,gn) + (n,gp) +...(n,ga) cross sections:     0.91417
@@ -39372,7 +39372,7 @@ file: naang.L30
                                                              0     2.95788E+02  0.38543
                                                              1     4.71635E+02  0.61457   3.27600E+04 sec. 
     1   1   0   0   0   0    1.96688E+02  (n,np)                                                    1.44679E-01
-    0   2   0   0   0   0    6.58446E-02  (n,2p)                                                    4.84338E-05
+    0   2   0   0   0   0    6.58447E-02  (n,2p)                                                    4.84338E-05
                                                              0     2.75635E-02  0.41861
                                                              1     3.82811E-02  0.58139   6.54000E+01 sec. 
     1   0   1   0   0   0    1.26352E+00  (n,nd)                                                    9.29413E-04
@@ -39390,7 +39390,7 @@ file: naang.L30
     1   1   0   0   0   1    1.49597E-07  (n,npa)                                                   1.10040E-10
     1   0   0   0   0   2    3.32958E-17  (n,n2a)                                                   2.44916E-20
 
- Absorption cross section                 :    80.46816
+ Absorption cross section                 :    80.46815
 
  Sum over exclusive channel cross sections:  1359.47717
  (n,gn) + (n,gp) +...(n,ga) cross sections:     1.20703
@@ -40019,7 +40019,7 @@ file: naang.L30
     2   1   0   0   0   0    8.67460E+00  (n,2np)                                                   6.45238E-03
     1   2   0   0   0   0    1.11772E-11  (n,n2p)                                                   8.31391E-15
     2   0   0   0   0   1    7.17512E-06  (n,2na)                                                   5.33704E-09
-    1   1   0   0   0   1    2.53992E-05  (n,npa)                                                   1.88926E-08
+    1   1   0   0   0   1    2.53993E-05  (n,npa)                                                   1.88926E-08
     1   0   0   0   0   2    6.73697E-15  (n,n2a)                                                   5.01113E-18
 
  Absorption cross section                 :    79.73846
@@ -41290,11 +41290,11 @@ file: naang.L30
     2   1   0   0   0   0    4.04865E+01  (n,2np)                                                   3.08432E-02
     1   2   0   0   0   0    7.98012E-06  (n,n2p)                                                   6.07937E-09
     2   0   1   0   0   0    6.93039E-15  (n,2nd)                                                   5.27968E-18
-    2   0   0   0   0   1    4.58553E-02  (n,2na)                                                   3.49332E-05
+    2   0   0   0   0   1    4.58553E-02  (n,2na)                                                   3.49333E-05
     1   1   0   0   0   1    6.00272E-03  (n,npa)                                                   4.57296E-06
     1   0   0   0   0   2    1.33074E-10  (n,n2a)                                                   1.01378E-13
 
- Absorption cross section                 :    76.52065
+ Absorption cross section                 :    76.52066
 
  Sum over exclusive channel cross sections:  1312.65442
  (n,gn) + (n,gp) +...(n,ga) cross sections:     1.33447
@@ -41901,7 +41901,7 @@ file: naang.L30
     0   0   0   0   0   0    2.60411E-01  (n,g)                                                     2.00738E-04
                                                              0     1.38695E-01  0.53260
                                                              1     1.21715E-01  0.46740   6.28000E+02 sec. 
-    1   0   0   0   0   0    1.90773E+02  (n,n')                                                    1.47057E-01
+    1   0   0   0   0   0    1.90773E+02  (n,n')                                                    1.47058E-01
     0   1   0   0   0   0    2.19547E+01  (n,p)                                                     1.69238E-02
     0   0   1   0   0   0    3.31423E+01  (n,d)                                                     2.55478E-02
     0   0   0   1   0   0    6.44831E+00  (n,t)                                                     4.97070E-03
@@ -43208,7 +43208,7 @@ file: naang.L30
     1   2   0   0   0   0    1.09232E-01  (n,n2p)                                                   8.61674E-05
     2   0   1   0   0   0    6.55815E-03  (n,2nd)                                                   5.17337E-06
     2   0   0   0   0   1    4.72959E+00  (n,2na)                                                   3.73091E-03
-    1   1   0   0   0   1    1.32141E-01  (n,npa)                                                   1.04239E-04
+    1   1   0   0   0   1    1.32141E-01  (n,npa)                                                   1.04238E-04
     1   0   1   0   0   1    2.14866E-17  (n,nda)                                                   1.69496E-20
     1   0   0   0   0   2    5.13514E-06  (n,n2a)                                                   4.05084E-09
     3   1   0   0   0   0    1.64376E-04  (n,3np)                                                   1.29667E-07
@@ -43852,14 +43852,14 @@ file: naang.L30
     2   0   1   0   0   0    5.92442E-02  (n,2nd)                                                   4.72559E-05
     1   1   1   0   0   0    2.99989E-19  (n,npd)                                                   2.39285E-22
     2   0   0   0   0   1    9.25141E+00  (n,2na)                                                   7.37935E-03
-    1   1   0   0   0   1    2.67088E-01  (n,npa)                                                   2.13042E-04
+    1   1   0   0   0   1    2.67089E-01  (n,npa)                                                   2.13042E-04
     1   0   1   0   0   1    5.23302E-14  (n,nda)                                                   4.17410E-17
     1   0   0   0   0   2    4.26202E-05  (n,n2a)                                                   3.39958E-08
     0   1   0   0   0   2    1.46408E-17  (n,p2a)                                                   1.16781E-20
     3   1   0   0   0   0    2.11656E-02  (n,3np)                                                   1.68827E-05
     2   1   0   0   0   1    1.11685E-19  (n,2npa)                                                  8.90853E-23
 
- Absorption cross section                 :    70.72668
+ Absorption cross section                 :    70.72667
 
  Sum over exclusive channel cross sections:  1253.68945
  (n,gn) + (n,gp) +...(n,ga) cross sections:     1.35805
@@ -44488,7 +44488,7 @@ file: naang.L30
     1   0   0   0   1   0    1.37214E-01  (n,nh)                                                    1.10633E-04
     0   1   0   0   1   0    3.90934E-09  (n,ph)                                                    3.15201E-12
     1   0   0   0   0   1    6.64296E+01  (n,na)                                                    5.35607E-02
-    0   1   0   0   0   1    7.93723E-01  (n,pa)                                                    6.39962E-04
+    0   1   0   0   0   1    7.93724E-01  (n,pa)                                                    6.39962E-04
     0   0   1   0   0   1    1.87089E-02  (n,da)                                                    1.50846E-05
     0   0   0   1   0   1    5.36148E-04  (n,ta)                                                    4.32285E-07
     0   0   0   0   1   1    1.80677E-12  (n,ha)                                                    1.45676E-15
@@ -44508,7 +44508,7 @@ file: naang.L30
     1   0   0   0   0   2    5.93178E-04  (n,n2a)                                                   4.78266E-07
     0   1   0   0   0   2    8.47148E-13  (n,p2a)                                                   6.83037E-16
     3   1   0   0   0   0    2.91227E-01  (n,3np)                                                   2.34810E-04
-    3   0   0   0   0   1    6.43188E-12  (n,3na)                                                   5.18588E-15
+    3   0   0   0   0   1    6.43187E-12  (n,3na)                                                   5.18588E-15
     2   1   0   0   0   1    1.55455E-14  (n,2npa)                                                  1.25340E-17
 
  Absorption cross section                 :    68.67235
@@ -45790,7 +45790,7 @@ file: naang.L30
     0   0   0   0   0   1    4.50121E+00  (n,a)                                                     3.74484E-03
     2   0   0   0   0   0    2.75101E+02  (n,2n)                                                    2.28874E-01
                                                              0     1.08960E+02  0.39607
-                                                             1     1.66140E+02  0.60393   3.27600E+04 sec. 
+                                                             1     1.66141E+02  0.60393   3.27600E+04 sec. 
     1   1   0   0   0   0    1.17768E+02  (n,np)                                                    9.79781E-02
     0   2   0   0   0   0    1.18306E+00  (n,2p)                                                    9.84262E-04
                                                              0     3.94382E-01  0.33336
@@ -45811,14 +45811,14 @@ file: naang.L30
     0   0   0   0   0   2    1.29626E-01  (n,2a)                                                    1.07844E-04
     3   0   0   0   0   0    2.79372E+02  (n,3n)                                                    2.32427E-01
     2   1   0   0   0   0    1.82543E+02  (n,2np)                                                   1.51869E-01
-    1   2   0   0   0   0    2.76471E+00  (n,n2p)                                                   2.30013E-03
+    1   2   0   0   0   0    2.76471E+00  (n,n2p)                                                   2.30014E-03
     0   3   0   0   0   0    1.09851E-07  (n,3p)                                                    9.13917E-11
     2   0   1   0   0   0    2.06276E+00  (n,2nd)                                                   1.71614E-03
     1   1   1   0   0   0    2.75120E-04  (n,npd)                                                   2.28889E-07
     0   2   1   0   0   0    6.56857E-15  (n,2pd)                                                   5.46480E-18
     2   0   0   1   0   0    5.53294E-06  (n,2nt)                                                   4.60320E-09
-    1   1   0   1   0   0    1.17076E-06  (n,npt)                                                   9.74027E-10
-    2   0   0   0   1   0    1.07772E-08  (n,2nh)                                                   8.96627E-12
+    1   1   0   1   0   0    1.17076E-06  (n,npt)                                                   9.74028E-10
+    2   0   0   0   1   0    1.07773E-08  (n,2nh)                                                   8.96627E-12
     2   0   0   0   0   1    3.39813E+01  (n,2na)                                                   2.82711E-02
     1   1   0   0   0   1    1.38113E+00  (n,npa)                                                   1.14905E-03
     0   2   0   0   0   1    3.72554E-09  (n,2pa)                                                   3.09951E-12
@@ -46488,7 +46488,7 @@ file: naang.L30
     1   1   0   1   0   0    3.07450E-03  (n,npt)                                                   2.61122E-06
     0   2   0   1   0   0    7.12245E-16  (n,2pt)                                                   6.04921E-19
     2   0   0   0   1   0    4.33645E-04  (n,2nh)                                                   3.68302E-07
-    1   1   0   0   1   0    7.35465E-18  (n,nph)                                                   6.24642E-21
+    1   1   0   0   1   0    7.35464E-18  (n,nph)                                                   6.24642E-21
     2   0   0   0   0   1    4.36143E+01  (n,2na)                                                   3.70423E-02
     1   1   0   0   0   1    2.29479E+00  (n,npa)                                                   1.94900E-03
     0   2   0   0   0   1    6.82702E-07  (n,2pa)                                                   5.79830E-10
@@ -47822,13 +47822,13 @@ file: naang.L30
     0   0   2   0   0   0    5.53182E-03  (n,2d)                                                    4.89303E-06
     1   0   0   1   0   0    1.18689E+01  (n,nt)                                                    1.04983E-02
     0   1   0   1   0   0    4.25334E-01  (n,pt)                                                    3.76217E-04
-    0   0   1   1   0   0    2.87609E-03  (n,dt)                                                    2.54396E-06
+    0   0   1   1   0   0    2.87608E-03  (n,dt)                                                    2.54396E-06
     1   0   0   0   1   0    5.38339E+00  (n,nh)                                                    4.76174E-03
     0   1   0   0   1   0    1.43064E-03  (n,ph)                                                    1.26544E-06
     0   0   1   0   1   0    7.10542E-07  (n,dh)                                                    6.28491E-10
     0   0   0   1   1   0    1.04606E-07  (n,th)                                                    9.25267E-11
     1   0   0   0   0   1    3.21912E+01  (n,na)                                                    2.84739E-02
-    0   1   0   0   0   1    4.69861E-01  (n,pa)                                                    4.15602E-04
+    0   1   0   0   0   1    4.69860E-01  (n,pa)                                                    4.15602E-04
     0   0   1   0   0   1    1.57034E-01  (n,da)                                                    1.38900E-04
     0   0   0   1   0   1    8.00827E-02  (n,ta)                                                    7.08350E-05
     0   0   0   0   1   1    2.08028E-04  (n,ha)                                                    1.84005E-07
@@ -47836,7 +47836,7 @@ file: naang.L30
     3   0   0   0   0   0    1.95166E+02  (n,3n)                                                    1.72629E-01
     2   1   0   0   0   0    1.63369E+02  (n,2np)                                                   1.44503E-01
     1   2   0   0   0   0    7.60570E+00  (n,n2p)                                                   6.72742E-03
-    0   3   0   0   0   0    6.03750E-05  (n,3p)                                                    5.34030E-08
+    0   3   0   0   0   0    6.03749E-05  (n,3p)                                                    5.34030E-08
     2   0   1   0   0   0    1.20830E+01  (n,2nd)                                                   1.06877E-02
     1   1   1   0   0   0    3.16813E-01  (n,npd)                                                   2.80229E-04
     0   2   1   0   0   0    3.47864E-06  (n,2pd)                                                   3.07694E-09
@@ -48539,7 +48539,7 @@ file: naang.L30
     0   1   1   1   0   0    6.55622E-11  (n,pdt)                                                   5.91366E-14
     2   0   0   0   1   0    8.92546E-01  (n,2nh)                                                   8.05070E-04
     1   1   0   0   1   0    9.37504E-06  (n,nph)                                                   8.45622E-09
-    1   0   1   0   1   0    7.65589E-15  (n,ndh)                                                   6.90555E-18
+    1   0   1   0   1   0    7.65589E-15  (n,ndh)                                                   6.90556E-18
     2   0   0   0   0   1    5.18401E+01  (n,2na)                                                   4.67594E-02
     1   1   0   0   0   1    4.71789E+00  (n,npa)                                                   4.25550E-03
     0   2   0   0   0   1    2.17896E-03  (n,2pa)                                                   1.96541E-06
@@ -48557,7 +48557,7 @@ file: naang.L30
     4   0   0   0   0   0    2.44024E+01  (n,4n)                                                    2.20108E-02
     3   1   0   0   0   0    1.38780E+02  (n,3np)                                                   1.25178E-01
     2   2   0   0   0   0    2.24004E+00  (n,2n2p)                                                  2.02050E-03
-    1   3   0   0   0   0    8.60691E-06  (n,n3p)                                                   7.76337E-09
+    1   3   0   0   0   0    8.60690E-06  (n,n3p)                                                   7.76336E-09
     3   0   1   0   0   0    1.98837E-02  (n,3nd)                                                   1.79349E-05
     2   1   1   0   0   0    1.22751E-03  (n,2npd)                                                  1.10721E-06
     1   2   1   0   0   0    1.10368E-15  (n,n2pd)                                                  9.95513E-19
@@ -49123,7 +49123,7 @@ file: naang.L30
 
  3. Total particle production cross sections
 
- gamma   = 9.20061E+02    Multiplicity= 8.44465E-01
+ gamma   = 9.20062E+02    Multiplicity= 8.44465E-01
  neutron = 2.21350E+03    Multiplicity= 2.03163E+00
  proton  = 4.34589E+02    Multiplicity= 3.98881E-01
  deuteron= 6.69743E+01    Multiplicity= 6.14713E-02
@@ -49210,7 +49210,7 @@ file: naang.L30
     0   2   0   0   0   0    4.18569E-01  (n,2p)                                                    3.84789E-04
                                                              0     1.47200E-01  0.35168
                                                              1     2.71369E-01  0.64832   6.54000E+01 sec. 
-    1   0   1   0   0   0    2.49336E+01  (n,nd)                                                    2.29213E-02
+    1   0   1   0   0   0    2.49336E+01  (n,nd)                                                    2.29214E-02
     0   1   1   0   0   0    6.20718E-01  (n,pd)                                                    5.70623E-04
     0   0   2   0   0   0    1.35624E-02  (n,2d)                                                    1.24678E-05
     1   0   0   1   0   0    1.18309E+01  (n,nt)                                                    1.08761E-02
@@ -49951,7 +49951,7 @@ file: naang.L30
     2   0   1   0   0   0    2.26092E+01  (n,2nd)                                                   2.11703E-02
     1   1   1   0   0   0    1.73576E+00  (n,npd)                                                   1.62529E-03
     0   2   1   0   0   0    3.98845E-04  (n,2pd)                                                   3.73462E-07
-    1   0   2   0   0   0    9.42192E-03  (n,n2d)                                                   8.82230E-06
+    1   0   2   0   0   0    9.42192E-03  (n,n2d)                                                   8.82229E-06
     0   1   2   0   0   0    5.28808E-07  (n,p2d)                                                   4.95154E-10
     2   0   0   1   0   0    3.26840E+00  (n,2nt)                                                   3.06039E-03
     1   1   0   1   0   0    9.82033E-01  (n,npt)                                                   9.19535E-04
@@ -49973,11 +49973,11 @@ file: naang.L30
     0   1   0   1   0   1    5.17819E-05  (n,pta)                                                   4.84864E-08
     0   0   1   1   0   1    4.58877E-11  (n,dta)                                                   4.29673E-14
     1   0   0   0   1   1    1.18420E-04  (n,nha)                                                   1.10883E-07
-    0   1   0   0   1   1    6.64562E-13  (n,pha)                                                   6.22269E-16
+    0   1   0   0   1   1    6.64563E-13  (n,pha)                                                   6.22269E-16
     1   0   0   0   0   2    5.76017E-01  (n,n2a)                                                   5.39359E-04
     0   1   0   0   0   2    3.88901E-03  (n,p2a)                                                   3.64151E-06
     0   0   1   0   0   2    1.94466E-05  (n,d2a)                                                   1.82090E-08
-    0   0   0   1   0   2    9.13393E-08  (n,t2a)                                                   8.55264E-11
+    0   0   0   1   0   2    9.13394E-08  (n,t2a)                                                   8.55264E-11
     0   0   0   0   1   2    2.58769E-17  (n,h2a)                                                   2.42301E-20
     0   0   0   0   0   3    1.54973E-05  (n,3a)                                                    1.45110E-08
     4   0   0   0   0   0    3.30922E+01  (n,4n)                                                    3.09862E-02
@@ -49987,7 +49987,7 @@ file: naang.L30
     3   0   1   0   0   0    7.20741E-01  (n,3nd)                                                   6.74872E-04
     2   1   1   0   0   0    2.04738E-01  (n,2npd)                                                  1.91708E-04
     1   2   1   0   0   0    3.41839E-07  (n,n2pd)                                                  3.20084E-10
-    2   0   2   0   0   0    3.88980E-18  (n,2n2d)                                                  3.64224E-21
+    2   0   2   0   0   0    3.88979E-18  (n,2n2d)                                                  3.64224E-21
     1   1   2   0   0   0    2.60954E-16  (n,np2d)                                                  2.44346E-19
     3   0   0   1   0   0    1.69279E-03  (n,3nt)                                                   1.58506E-06
     2   1   0   1   0   0    1.35774E-04  (n,2npt)                                                  1.27133E-07
@@ -50735,7 +50735,7 @@ file: naang.L30
     1   1   0   1   0   1    9.04149E-10  (n,npta)                                                  8.61911E-13
     2   0   0   0   1   1    4.78439E-10  (n,2nha)                                                  4.56088E-13
     2   0   0   0   0   2    8.77991E-02  (n,2n2a)                                                  8.36974E-05
-    1   1   0   0   0   2    6.51805E-03  (n,np2a)                                                  6.21355E-06
+    1   1   0   0   0   2    6.51805E-03  (n,np2a)                                                  6.21356E-06
     0   2   0   0   0   2    1.22213E-16  (n,2p2a)                                                  1.16504E-19
                                                              0     1.21204E-16  0.99175
                                                              1     1.00867E-18  0.00825   3.50000E-01 sec. 
@@ -50749,7 +50749,7 @@ file: naang.L30
     2   3   0   0   0   0    3.95689E-07  (n,2n3p)                                                  3.77203E-10
     4   0   1   0   0   0    8.81707E-10  (n,4nd)                                                   8.40517E-13
     3   1   1   0   0   0    4.68890E-13  (n,3npd)                                                  4.46985E-16
-    2   2   1   0   0   0    2.66210E-12  (n,2n2pd)                                                 2.53773E-15
+    2   2   1   0   0   0    2.66209E-12  (n,2n2pd)                                                 2.53773E-15
     4   0   0   0   0   1    4.35465E-06  (n,4na)                                                   4.15122E-09
                                                              0     4.28349E-06  0.98366
                                                              1     7.11554E-08  0.01634   1.26600E+03 sec. 
@@ -50760,7 +50760,7 @@ file: naang.L30
     5   1   0   0   0   0    9.04730E-13  (n,5np)                                                   8.62464E-16
     3   3   0   0   0   0    2.23300E-17  (n,3n3p)                                                  2.12868E-20
 
- Absorption cross section                 :    33.19866
+ Absorption cross section                 :    33.19865
 
  Sum over exclusive channel cross sections:  1049.00574
  (n,gn) + (n,gp) +...(n,ga) cross sections:     1.12532
@@ -51429,10 +51429,10 @@ file: naang.L30
     0   2   0   1   0   0    2.69295E-03  (n,2pt)                                                   2.61209E-06
     1   0   1   1   0   0    5.59975E-03  (n,ndt)                                                   5.43161E-06
     0   1   1   1   0   0    8.61764E-05  (n,pdt)                                                   8.35889E-08
-    0   0   2   1   0   0    3.51144E-15  (n,2dt)                                                   3.40601E-18
+    0   0   2   1   0   0    3.51145E-15  (n,2dt)                                                   3.40601E-18
     2   0   0   0   1   0    7.89200E+00  (n,2nh)                                                   7.65503E-03
     1   1   0   0   1   0    4.05913E-02  (n,nph)                                                   3.93725E-05
-    0   2   0   0   1   0    1.84754E-09  (n,2ph)                                                   1.79207E-12
+    0   2   0   0   1   0    1.84754E-09  (n,2ph)                                                   1.79206E-12
     1   0   1   0   1   0    1.46796E-04  (n,ndh)                                                   1.42388E-07
     0   1   1   0   1   0    3.85568E-18  (n,pdh)                                                   3.73991E-21
     1   0   0   1   1   0    4.97439E-07  (n,nth)                                                   4.82503E-10
@@ -51446,7 +51446,7 @@ file: naang.L30
     1   0   0   1   0   1    1.75039E-01  (n,nta)                                                   1.69783E-04
     0   1   0   1   0   1    9.73295E-04  (n,pta)                                                   9.44071E-07
     0   0   1   1   0   1    3.12701E-07  (n,dta)                                                   3.03312E-10
-    1   0   0   0   1   1    6.74931E-03  (n,nha)                                                   6.54665E-06
+    1   0   0   0   1   1    6.74931E-03  (n,nha)                                                   6.54666E-06
     0   1   0   0   1   1    3.83776E-08  (n,pha)                                                   3.72253E-11
     0   0   1   0   1   1    1.78960E-15  (n,dha)                                                   1.73586E-18
     0   0   0   1   1   1    4.91503E-16  (n,tha)                                                   4.76745E-19
@@ -51469,9 +51469,9 @@ file: naang.L30
     3   0   0   1   0   0    7.84121E-02  (n,3nt)                                                   7.60577E-05
     2   1   0   1   0   0    5.31107E-02  (n,2npt)                                                  5.15159E-05
     1   2   0   1   0   0    1.01103E-03  (n,n2pt)                                                  9.80673E-07
-    2   0   1   1   0   0    9.84393E-15  (n,2ndt)                                                  9.54835E-18
+    2   0   1   1   0   0    9.84394E-15  (n,2ndt)                                                  9.54836E-18
     1   1   1   1   0   0    1.75829E-16  (n,npdt)                                                  1.70549E-19
-    3   0   0   0   1   0    4.17253E-02  (n,3nh)                                                   4.04724E-05
+    3   0   0   0   1   0    4.17253E-02  (n,3nh)                                                   4.04725E-05
     2   1   0   0   1   0    1.90498E-03  (n,2nph)                                                  1.84778E-06
     2   0   1   0   1   0    3.90534E-20  (n,2ndh)                                                  3.78808E-23
     3   0   0   0   0   1    3.07165E+01  (n,3na)                                                   2.97942E-02
@@ -51501,7 +51501,7 @@ file: naang.L30
     3   2   0   0   0   0    1.71657E+00  (n,3n2p)                                                  1.66502E-03
     2   3   0   0   0   0    2.15053E-05  (n,2n3p)                                                  2.08596E-08
     4   0   1   0   0   0    1.48750E-05  (n,4nd)                                                   1.44283E-08
-    3   1   1   0   0   0    7.62866E-08  (n,3npd)                                                  7.39959E-11
+    3   1   1   0   0   0    7.62866E-08  (n,3npd)                                                  7.39960E-11
     2   2   1   0   0   0    1.70208E-08  (n,2n2pd)                                                 1.65098E-11
     3   1   0   1   0   0    3.18251E-20  (n,3npt)                                                  3.08695E-23
     4   0   0   0   0   1    1.11174E-02  (n,4na)                                                   1.07835E-05
@@ -51511,7 +51511,7 @@ file: naang.L30
     2   2   0   0   0   1    2.77695E-07  (n,2n2pa)                                                 2.69356E-10
     1   3   0   0   0   1    3.69999E-17  (n,n3pa)                                                  3.58889E-20
     3   0   1   0   0   1    1.23376E-15  (n,3nda)                                                  1.19671E-18
-    2   1   1   0   0   1    4.24457E-16  (n,2npda)                                                 4.11712E-19
+    2   1   1   0   0   1    4.24458E-16  (n,2npda)                                                 4.11713E-19
     3   0   0   0   0   2    3.91071E-09  (n,3n2a)                                                  3.79329E-12
     2   1   0   0   0   2    4.17127E-11  (n,2np2a)                                                 4.04602E-14
     1   2   0   0   0   2    3.17363E-19  (n,n2p2a)                                                 3.07834E-22
@@ -51519,7 +51519,7 @@ file: naang.L30
     4   2   0   0   0   0    7.42614E-11  (n,4n2p)                                                  7.20316E-14
     3   3   0   0   0   0    9.53834E-12  (n,3n3p)                                                  9.25194E-15
     4   1   0   0   0   1    1.06192E-18  (n,4npa)                                                  1.03004E-21
-    3   2   0   0   0   1    4.92377E-20  (n,3n2pa)                                                 4.77592E-23
+    3   2   0   0   0   1    4.92377E-20  (n,3n2pa)                                                 4.77593E-23
 
  Absorption cross section                 :    31.25275
 
@@ -52170,7 +52170,7 @@ file: naang.L30
     1   0   0   0   1   0    6.62383E+00  (n,nh)                                                    6.53351E-03
     0   1   0   0   1   0    2.11677E-02  (n,ph)                                                    2.08791E-05
     0   0   1   0   1   0    1.61497E-03  (n,dh)                                                    1.59295E-06
-    0   0   0   1   1   0    3.94427E-04  (n,th)                                                    3.89049E-07
+    0   0   0   1   1   0    3.94427E-04  (n,th)                                                    3.89048E-07
     1   0   0   0   0   1    1.24733E+01  (n,na)                                                    1.23032E-02
     0   1   0   0   0   1    2.10170E-01  (n,pa)                                                    2.07304E-04
     0   0   1   0   0   1    1.74837E-01  (n,da)                                                    1.72453E-04
@@ -52200,7 +52200,7 @@ file: naang.L30
     1   0   0   1   1   0    7.79028E-06  (n,nth)                                                   7.68406E-09
     0   1   0   1   1   0    3.81909E-14  (n,pth)                                                   3.76702E-17
     2   0   0   0   0   1    3.48628E+01  (n,2na)                                                   3.43875E-02
-    1   1   0   0   0   1    3.65667E+00  (n,npa)                                                   3.60681E-03
+    1   1   0   0   0   1    3.65667E+00  (n,npa)                                                   3.60680E-03
     0   2   0   0   0   1    1.85761E-02  (n,2pa)                                                   1.83228E-05
     1   0   1   0   0   1    5.00878E-01  (n,nda)                                                   4.94048E-04
     0   1   1   0   0   1    2.95031E-03  (n,pda)                                                   2.91008E-06
@@ -52210,7 +52210,7 @@ file: naang.L30
     0   0   1   1   0   1    4.25565E-06  (n,dta)                                                   4.19763E-09
     1   0   0   0   1   1    1.74235E-02  (n,nha)                                                   1.71859E-05
     0   1   0   0   1   1    3.51264E-07  (n,pha)                                                   3.46474E-10
-    0   0   1   0   1   1    6.66499E-12  (n,dha)                                                   6.57411E-15
+    0   0   1   0   1   1    6.66500E-12  (n,dha)                                                   6.57411E-15
     0   0   0   1   1   1    5.92261E-13  (n,tha)                                                   5.84185E-16
     1   0   0   0   0   2    6.47168E-01  (n,n2a)                                                   6.38343E-04
     0   1   0   0   0   2    8.23840E-03  (n,p2a)                                                   8.12606E-06
@@ -52232,7 +52232,7 @@ file: naang.L30
     3   0   0   1   0   0    1.93990E-01  (n,3nt)                                                   1.91345E-04
     2   1   0   1   0   0    2.28321E-01  (n,2npt)                                                  2.25208E-04
     1   2   0   1   0   0    1.89245E-03  (n,n2pt)                                                  1.86664E-06
-    0   3   0   1   0   0    8.32029E-16  (n,3pt)                                                   8.20684E-19
+    0   3   0   1   0   0    8.32030E-16  (n,3pt)                                                   8.20684E-19
     2   0   1   1   0   0    1.03304E-08  (n,2ndt)                                                  1.01895E-11
     1   1   1   1   0   0    3.78751E-11  (n,npdt)                                                  3.73587E-14
     3   0   0   0   1   0    3.57965E-01  (n,3nh)                                                   3.53084E-04
@@ -52283,7 +52283,7 @@ file: naang.L30
     3   0   1   0   0   1    1.10527E-10  (n,3nda)                                                  1.09020E-13
     2   1   1   0   0   1    3.69914E-11  (n,2npda)                                                 3.64870E-14
     3   0   0   0   0   2    1.11216E-06  (n,3n2a)                                                  1.09700E-09
-    2   1   0   0   0   2    1.34485E-08  (n,2np2a)                                                 1.32652E-11
+    2   1   0   0   0   2    1.34486E-08  (n,2np2a)                                                 1.32652E-11
     1   2   0   0   0   2    8.65877E-16  (n,n2p2a)                                                 8.54070E-19
     2   0   1   0   0   2    2.59097E-19  (n,2nd2a)                                                 2.55564E-22
     5   1   0   0   0   0    5.39073E-05  (n,5np)                                                   5.31722E-08
@@ -52958,7 +52958,7 @@ file: naang.L30
     0   2   1   0   0   0    4.09038E-03  (n,2pd)                                                   4.10059E-06
     1   0   2   0   0   0    9.20593E-02  (n,n2d)                                                   9.22890E-05
     0   1   2   0   0   0    2.89410E-04  (n,p2d)                                                   2.90133E-07
-    2   0   0   1   0   0    5.93245E+00  (n,2nt)                                                   5.94725E-03
+    2   0   0   1   0   0    5.93244E+00  (n,2nt)                                                   5.94725E-03
     1   1   0   1   0   0    2.45933E+00  (n,npt)                                                   2.46547E-03
     0   2   0   1   0   0    6.12738E-03  (n,2pt)                                                   6.14267E-06
     1   0   1   1   0   0    2.57152E-02  (n,ndt)                                                   2.57794E-05
@@ -52969,7 +52969,7 @@ file: naang.L30
     0   2   0   0   1   0    5.28131E-07  (n,2ph)                                                   5.29449E-10
     1   0   1   0   1   0    2.23805E-03  (n,ndh)                                                   2.24363E-06
     0   1   1   0   1   0    1.58634E-10  (n,pdh)                                                   1.59030E-13
-    1   0   0   1   1   0    4.88922E-05  (n,nth)                                                   4.90143E-08
+    1   0   0   1   1   0    4.88922E-05  (n,nth)                                                   4.90142E-08
     0   1   0   1   1   0    4.32610E-11  (n,pth)                                                   4.33690E-14
     2   0   0   0   0   1    3.06094E+01  (n,2na)                                                   3.06858E-02
     1   1   0   0   0   1    3.39746E+00  (n,npa)                                                   3.40594E-03
@@ -52983,7 +52983,7 @@ file: naang.L30
     1   0   0   0   1   1    3.39839E-02  (n,nha)                                                   3.40688E-05
     0   1   0   0   1   1    1.40476E-06  (n,pha)                                                   1.40827E-09
     0   0   1   0   1   1    6.29167E-10  (n,dha)                                                   6.30737E-13
-    0   0   0   1   1   1    5.21722E-11  (n,tha)                                                   5.23025E-14
+    0   0   0   1   1   1    5.21723E-11  (n,tha)                                                   5.23025E-14
     1   0   0   0   0   2    6.09740E-01  (n,n2a)                                                   6.11262E-04
     0   1   0   0   0   2    7.88814E-03  (n,p2a)                                                   7.90782E-06
     0   0   1   0   0   2    4.05674E-04  (n,d2a)                                                   4.06686E-07
@@ -53002,7 +53002,7 @@ file: naang.L30
     2   0   2   0   0   0    2.26972E-03  (n,2n2d)                                                  2.27538E-06
     1   1   2   0   0   0    2.61992E-05  (n,np2d)                                                  2.62646E-08
     3   0   0   1   0   0    3.58380E-01  (n,3nt)                                                   3.59274E-04
-    2   1   0   1   0   0    5.01860E-01  (n,2npt)                                                  5.03113E-04
+    2   1   0   1   0   0    5.01860E-01  (n,2npt)                                                  5.03112E-04
     1   2   0   1   0   0    4.77840E-03  (n,n2pt)                                                  4.79033E-06
     0   3   0   1   0   0    1.98400E-12  (n,3pt)                                                   1.98895E-15
     2   0   1   1   0   0    1.95540E-05  (n,2ndt)                                                  1.96028E-08
@@ -53038,7 +53038,7 @@ file: naang.L30
     0   1   1   0   0   2    5.56392E-11  (n,pd2a)                                                  5.57781E-14
     1   0   0   1   0   2    7.38110E-09  (n,nt2a)                                                  7.39952E-12
     0   1   0   1   0   2    3.74670E-17  (n,pt2a)                                                  3.75605E-20
-    1   0   0   0   1   2    8.32740E-18  (n,nh2a)                                                  8.34818E-21
+    1   0   0   0   1   2    8.32739E-18  (n,nh2a)                                                  8.34818E-21
     1   0   0   0   0   3    7.74964E-06  (n,n3a)                                                   7.76898E-09
     5   0   0   0   0   0    7.68204E-01  (n,5n)                                                    7.70121E-04
     4   1   0   0   0   0    3.02544E+01  (n,4np)                                                   3.03299E-02
@@ -53091,7 +53091,7 @@ file: naang.L30
  deuteron= 7.69225E+01    Summed exclusive cross sections= 7.68501E+01
  triton  = 2.08767E+01    Summed exclusive cross sections= 2.08112E+01
  helium-3= 2.12235E+01    Summed exclusive cross sections= 2.12142E+01
- alpha   = 9.48136E+01    Summed exclusive cross sections= 9.46778E+01
+ alpha   = 9.48136E+01    Summed exclusive cross sections= 9.46779E+01
 
  8. Discrete state angular distributions
 
@@ -53623,7 +53623,7 @@ file: naang.L30
 
  3. Total particle production cross sections
 
- gamma   = 8.26680E+02    Multiplicity= 8.40556E-01
+ gamma   = 8.26680E+02    Multiplicity= 8.40557E-01
  neutron = 2.18566E+03    Multiplicity= 2.22235E+00
  proton  = 4.74725E+02    Multiplicity= 4.82694E-01
  deuteron= 7.83332E+01    Multiplicity= 7.96481E-02
@@ -53725,7 +53725,7 @@ file: naang.L30
     0   1   1   0   0   0    6.06063E-01  (n,pd)                                                    6.17244E-04
     0   0   2   0   0   0    2.29286E-02  (n,2d)                                                    2.33516E-05
     1   0   0   1   0   0    7.96150E+00  (n,nt)                                                    8.10838E-03
-    0   1   0   1   0   0    4.71916E-01  (n,pt)                                                    4.80623E-04
+    0   1   0   1   0   0    4.71917E-01  (n,pt)                                                    4.80623E-04
     0   0   1   1   0   0    2.99652E-02  (n,dt)                                                    3.05181E-05
     1   0   0   0   1   0    5.86193E+00  (n,nh)                                                    5.97008E-03
     0   1   0   0   1   0    2.30046E-02  (n,ph)                                                    2.34290E-05
@@ -53775,7 +53775,7 @@ file: naang.L30
     0   0   0   1   1   1    2.15858E-09  (n,tha)                                                   2.19841E-12
     1   0   0   0   0   2    6.00795E-01  (n,n2a)                                                   6.11879E-04
     0   1   0   0   0   2    7.32818E-03  (n,p2a)                                                   7.46338E-06
-    0   0   1   0   0   2    5.89005E-04  (n,d2a)                                                   5.99871E-07
+    0   0   1   0   0   2    5.89004E-04  (n,d2a)                                                   5.99871E-07
     0   0   0   1   0   2    7.12563E-05  (n,t2a)                                                   7.25709E-08
     0   0   0   0   1   2    2.47759E-06  (n,h2a)                                                   2.52330E-09
     0   0   0   0   0   3    7.27798E-04  (n,3a)                                                    7.41226E-07
@@ -53842,7 +53842,7 @@ file: naang.L30
     2   2   1   0   0   0    7.78181E-04  (n,2n2pd)                                                 7.92538E-07
     1   3   1   0   0   0    5.13461E-20  (n,n3pd)                                                  5.22934E-23
     3   0   2   0   0   0    1.88652E-15  (n,3n2d)                                                  1.92133E-18
-    2   1   2   0   0   0    3.42198E-15  (n,2np2d)                                                 3.48511E-18
+    2   1   2   0   0   0    3.42197E-15  (n,2np2d)                                                 3.48511E-18
     4   0   0   1   0   0    8.52194E-17  (n,4nt)                                                   8.67916E-20
                                                              0     8.52194E-17  1.00000
                                                             22     0.00000E+00  0.00000   1.52400E+02 sec. 
@@ -53872,7 +53872,7 @@ file: naang.L30
     5   1   0   0   0   0    3.96108E-02  (n,5np)                                                   4.03416E-05
     4   2   0   0   0   0    4.91852E-03  (n,4n2p)                                                  5.00926E-06
     3   3   0   0   0   0    1.32574E-04  (n,3n3p)                                                  1.35020E-07
-    4   1   1   0   0   0    9.41479E-16  (n,4npd)                                                  9.58848E-19
+    4   1   1   0   0   0    9.41478E-16  (n,4npd)                                                  9.58848E-19
     3   2   1   0   0   0    5.74336E-18  (n,3n2pd)                                                 5.84932E-21
     5   0   0   0   0   1    8.76124E-15  (n,5na)                                                   8.92288E-18
     4   1   0   0   0   1    5.26637E-07  (n,4npa)                                                  5.36353E-10
@@ -54557,7 +54557,7 @@ file: naang.L30
     1   0   1   1   0   0    6.08720E-02  (n,ndt)                                                   6.29441E-05
     0   1   1   1   0   0    1.29774E-03  (n,pdt)                                                   1.34191E-06
     0   0   2   1   0   0    1.38043E-06  (n,2dt)                                                   1.42742E-09
-    2   0   0   0   1   0    1.40092E+01  (n,2nh)                                                   1.44860E-02
+    2   0   0   0   1   0    1.40091E+01  (n,2nh)                                                   1.44860E-02
     1   1   0   0   1   0    2.42848E-01  (n,nph)                                                   2.51114E-04
     0   2   0   0   1   0    3.31979E-06  (n,2ph)                                                   3.43280E-09
     1   0   1   0   1   0    1.02931E-02  (n,ndh)                                                   1.06435E-05
@@ -54566,7 +54566,7 @@ file: naang.L30
     1   0   0   1   1   0    5.87377E-04  (n,nth)                                                   6.07372E-07
     0   1   0   1   1   0    9.17248E-08  (n,pth)                                                   9.48471E-11
     2   0   0   0   0   1    2.61848E+01  (n,2na)                                                   2.70762E-02
-    1   1   0   0   0   1    2.75195E+00  (n,npa)                                                   2.84562E-03
+    1   1   0   0   0   1    2.75194E+00  (n,npa)                                                   2.84562E-03
     0   2   0   0   0   1    1.41766E-02  (n,2pa)                                                   1.46592E-05
     1   0   1   0   0   1    6.09547E-01  (n,nda)                                                   6.30296E-04
     0   1   1   0   0   1    7.35896E-03  (n,pda)                                                   7.60946E-06
@@ -54579,7 +54579,7 @@ file: naang.L30
     0   0   1   0   1   1    2.60817E-07  (n,dha)                                                   2.69695E-10
     0   0   0   1   1   1    2.95601E-08  (n,tha)                                                   3.05663E-11
     1   0   0   0   0   2    5.87632E-01  (n,n2a)                                                   6.07636E-04
-    0   1   0   0   0   2    6.97552E-03  (n,p2a)                                                   7.21296E-06
+    0   1   0   0   0   2    6.97552E-03  (n,p2a)                                                   7.21297E-06
     0   0   1   0   0   2    7.83153E-04  (n,d2a)                                                   8.09811E-07
     0   0   0   1   0   2    5.92037E-04  (n,t2a)                                                   6.12190E-07
     0   0   0   0   1   2    6.07941E-06  (n,h2a)                                                   6.28636E-09
@@ -54595,7 +54595,7 @@ file: naang.L30
     0   3   1   0   0   0    1.82343E-08  (n,3pd)                                                   1.88550E-11
     2   0   2   0   0   0    2.88928E-02  (n,2n2d)                                                  2.98763E-05
     1   1   2   0   0   0    5.58401E-04  (n,np2d)                                                  5.77409E-07
-    0   2   2   0   0   0    4.31777E-13  (n,2p2d)                                                  4.46474E-16
+    0   2   2   0   0   0    4.31777E-13  (n,2p2d)                                                  4.46475E-16
     3   0   0   1   0   0    7.59787E-01  (n,3nt)                                                   7.85651E-04
     2   1   0   1   0   0    1.48654E+00  (n,2npt)                                                  1.53714E-03
     1   2   0   1   0   0    2.22125E-02  (n,n2pt)                                                  2.29686E-05
@@ -54614,11 +54614,11 @@ file: naang.L30
     1   2   0   0   0   1    1.28649E-01  (n,n2pa)                                                  1.33029E-04
     0   3   0   0   0   1    1.65298E-06  (n,3pa)                                                   1.70925E-09
     2   0   1   0   0   1    5.37462E-01  (n,2nda)                                                  5.55758E-04
-    1   1   1   0   0   1    8.14474E-03  (n,npda)                                                  8.42198E-06
+    1   1   1   0   0   1    8.14473E-03  (n,npda)                                                  8.42198E-06
     0   2   1   0   0   1    1.12805E-07  (n,2pda)                                                  1.16645E-10
     1   0   2   0   0   1    1.15579E-05  (n,n2da)                                                  1.19514E-08
     0   1   2   0   0   1    7.43372E-12  (n,p2da)                                                  7.68677E-15
-    2   0   0   1   0   1    6.72735E-02  (n,2nta)                                                  6.95635E-05
+    2   0   0   1   0   1    6.72735E-02  (n,2nta)                                                  6.95636E-05
     1   1   0   1   0   1    6.01288E-03  (n,npta)                                                  6.21756E-06
     0   2   0   1   0   1    8.55277E-08  (n,2pta)                                                  8.84391E-11
     1   0   1   1   0   1    3.58024E-10  (n,ndta)                                                  3.70211E-13
@@ -54633,11 +54633,11 @@ file: naang.L30
                                                              1     7.87744E-07  0.19265   3.50000E-01 sec. 
     1   0   1   0   0   2    1.48446E-04  (n,nd2a)                                                  1.53499E-07
     0   1   1   0   0   2    3.30816E-08  (n,pd2a)                                                  3.42077E-11
-    1   0   0   1   0   2    2.27016E-06  (n,nt2a)                                                  2.34744E-09
+    1   0   0   1   0   2    2.27016E-06  (n,nt2a)                                                  2.34743E-09
     0   1   0   1   0   2    1.41653E-11  (n,pt2a)                                                  1.46475E-14
     1   0   0   0   1   2    2.01295E-11  (n,nh2a)                                                  2.08147E-14
     1   0   0   0   0   3    1.49603E-04  (n,n3a)                                                   1.54696E-07
-    5   0   0   0   0   0    1.45251E+00  (n,5n)                                                    1.50196E-03
+    5   0   0   0   0   0    1.45252E+00  (n,5n)                                                    1.50196E-03
     4   1   0   0   0   0    4.75793E+01  (n,4np)                                                   4.91989E-02
     3   2   0   0   0   0    1.28492E+01  (n,3n2p)                                                  1.32866E-02
     2   3   0   0   0   0    2.91861E-02  (n,2n3p)                                                  3.01796E-05
@@ -54655,7 +54655,7 @@ file: naang.L30
     2   2   0   1   0   0    1.67094E-05  (n,2n2pt)                                                 1.72782E-08
     1   3   0   1   0   0    3.60666E-15  (n,n3pt)                                                  3.72944E-18
     2   1   1   1   0   0    1.73294E-14  (n,2npdt)                                                 1.79193E-17
-    4   0   0   0   1   0    2.58748E-03  (n,4nh)                                                   2.67556E-06
+    4   0   0   0   1   0    2.58749E-03  (n,4nh)                                                   2.67556E-06
     3   1   0   0   1   0    4.34902E-05  (n,3nph)                                                  4.49706E-08
     4   0   0   0   0   1    1.93436E+00  (n,4na)                                                   2.00021E-03
                                                              0     1.50775E+00  0.77946
@@ -54691,9 +54691,9 @@ file: naang.L30
 
  Absorption cross section                 :    23.58499
 
- Sum over exclusive channel cross sections:   967.08026
+ Sum over exclusive channel cross sections:   967.08020
  (n,gn) + (n,gp) +...(n,ga) cross sections:     0.99967
- Total                                    :   968.07996
+ Total                                    :   968.07990
  Non-elastic cross section                :   968.62000
 
  Check of particle production cross sections
@@ -55333,7 +55333,7 @@ file: naang.L30
     2   0   0   0   0   0    1.26725E+02  (n,2n)                                                    1.32984E-01
                                                              0     5.32134E+01  0.41991
                                                              1     7.35115E+01  0.58009   3.27600E+04 sec. 
-    1   1   0   0   0   0    6.52982E+01  (n,np)                                                    6.85236E-02
+    1   1   0   0   0   0    6.52982E+01  (n,np)                                                    6.85235E-02
     0   2   0   0   0   0    2.40916E-01  (n,2p)                                                    2.52816E-04
                                                              0     8.54715E-02  0.35478
                                                              1     1.55445E-01  0.64522   6.54000E+01 sec. 
@@ -55395,7 +55395,7 @@ file: naang.L30
     0   0   0   1   0   2    8.65644E-04  (n,t2a)                                                   9.08402E-07
     0   0   0   0   1   2    1.10849E-05  (n,h2a)                                                   1.16325E-08
     0   0   0   0   0   3    8.10472E-04  (n,3a)                                                    8.50505E-07
-    4   0   0   0   0   0    2.47400E+01  (n,4n)                                                    2.59620E-02
+    4   0   0   0   0   0    2.47400E+01  (n,4n)                                                    2.59621E-02
     3   1   0   0   0   0    1.55586E+02  (n,3np)                                                   1.63271E-01
     2   2   0   0   0   0    1.26245E+01  (n,2n2p)                                                  1.32481E-02
     1   3   0   0   0   0    2.61737E-02  (n,n3p)                                                   2.74666E-05
@@ -55404,7 +55404,7 @@ file: naang.L30
     2   1   1   0   0   0    7.10377E+00  (n,2npd)                                                  7.45465E-03
     1   2   1   0   0   0    3.43030E-02  (n,n2pd)                                                  3.59974E-05
     0   3   1   0   0   0    8.71373E-08  (n,3pd)                                                   9.14414E-11
-    2   0   2   0   0   0    6.07371E-02  (n,2n2d)                                                  6.37371E-05
+    2   0   2   0   0   0    6.07370E-02  (n,2n2d)                                                  6.37371E-05
     1   1   2   0   0   0    1.32781E-03  (n,np2d)                                                  1.39340E-06
     0   2   2   0   0   0    1.13974E-10  (n,2p2d)                                                  1.19603E-13
     3   0   0   1   0   0    9.62696E-01  (n,3nt)                                                   1.01025E-03
@@ -55494,7 +55494,7 @@ file: naang.L30
     3   2   0   1   0   0    1.75683E-13  (n,3n2pt)                                                 1.84361E-16
     5   0   0   0   0   1    3.95308E-08  (n,5na)                                                   4.14834E-11
     4   1   0   0   0   1    4.78187E-03  (n,4npa)                                                  5.01806E-06
-    3   2   0   0   0   1    8.62725E-05  (n,3n2pa)                                                 9.05339E-08
+    3   2   0   0   0   1    8.62726E-05  (n,3n2pa)                                                 9.05339E-08
     2   3   0   0   0   1    3.70491E-13  (n,2n3pa)                                                 3.88791E-16
     3   1   0   0   0   2    9.01785E-10  (n,3np2a)                                                 9.46328E-13
     5   2   0   0   0   0    6.78475E-09  (n,5n2p)                                                  7.11988E-12
@@ -56166,7 +56166,7 @@ file: naang.L30
     0   0   0   0   0   2    2.96300E-02  (n,2a)                                                    3.15406E-05
     3   0   0   0   0   0    9.79013E+01  (n,3n)                                                    1.04214E-01
     2   1   0   0   0   0    1.02268E+02  (n,2np)                                                   1.08863E-01
-    1   2   0   0   0   0    3.82168E+00  (n,n2p)                                                   4.06811E-03
+    1   2   0   0   0   0    3.82168E+00  (n,n2p)                                                   4.06812E-03
     0   3   0   0   0   0    3.12037E-04  (n,3p)                                                    3.32158E-07
     2   0   1   0   0   0    2.46564E+01  (n,2nd)                                                   2.62463E-02
     1   1   1   0   0   0    3.20420E+00  (n,npd)                                                   3.41081E-03
@@ -56180,7 +56180,7 @@ file: naang.L30
     0   1   1   1   0   0    2.65731E-03  (n,pdt)                                                   2.82865E-06
     0   0   2   1   0   0    1.45182E-05  (n,2dt)                                                   1.54544E-08
     2   0   0   0   1   0    1.43928E+01  (n,2nh)                                                   1.53209E-02
-    1   1   0   0   1   0    3.12555E-01  (n,nph)                                                   3.32709E-04
+    1   1   0   0   1   0    3.12554E-01  (n,nph)                                                   3.32709E-04
     0   2   0   0   1   0    7.16017E-06  (n,2ph)                                                   7.62188E-09
     1   0   1   0   1   0    2.73962E-02  (n,ndh)                                                   2.91627E-05
     0   1   1   0   1   0    1.21242E-05  (n,pdh)                                                   1.29060E-08
@@ -56254,7 +56254,7 @@ file: naang.L30
                                                              0     8.47372E-06  0.78901
                                                              1     2.26599E-06  0.21099   3.50000E-01 sec. 
     1   0   1   0   0   2    9.23403E-04  (n,nd2a)                                                  9.82947E-07
-    0   1   1   0   0   2    8.14194E-07  (n,pd2a)                                                  8.66695E-10
+    0   1   1   0   0   2    8.14194E-07  (n,pd2a)                                                  8.66696E-10
     1   0   0   1   0   2    3.90661E-05  (n,nt2a)                                                  4.15852E-08
     0   1   0   1   0   2    1.11169E-08  (n,pt2a)                                                  1.18337E-11
     1   0   0   0   1   2    8.43140E-08  (n,nh2a)                                                  8.97508E-11
@@ -57041,6 +57041,6 @@ file: xs310002.tot
 file: xs520000.tot
 file: xs430000.tot
 
- Execution time:  0 hours  0 minutes 27.54 seconds 
+ Execution time:  0 hours  0 minutes 32.27 seconds 
 
  The TALYS team congratulates you with this successful calculation.

@@ -6,7 +6,7 @@
  Dimensions - Cross sections: mb, Energies: MeV, Angles: degrees
 
  User: Arjan Koning
- Date: 2026-10-20
+ Date: 2026-11-01
 
  ########## USER INPUT ##########
 
@@ -5262,9 +5262,9 @@ file: paang.L30
  30   6.47730   4.12446    3.5-     0.00242     7.18350     7.18592    Direct
                                   ---------   ---------   ---------
  Discrete  Inelastic:              76.85048   267.49060   344.34106
- Continuum Inelastic:              27.86805   152.22394   180.09198
+ Continuum Inelastic:              27.86805   152.22392   180.09196
                                   ---------   ---------   ---------
- Total     Inelastic:             104.71853   419.71454   524.43323
+ Total     Inelastic:             104.71853   419.71454   524.43317
 
  (p,gp) cross section:     0.00824
 
@@ -7073,7 +7073,7 @@ file: paang.L30
  30   6.34600   1.55162    6.5-     3.04841     2.00289     5.05130    Preeq 
                                   ---------   ---------   ---------
  Discrete    (p,n)  :              23.78481    58.85609    82.64090
- Continuum   (p,n)  :               3.60671    20.72335    24.33006
+ Continuum   (p,n)  :               3.60671    20.72336    24.33006
                                   ---------   ---------   ---------
  Total       (p,n)  :              27.39152    79.57944   106.97100
 
@@ -7968,7 +7968,7 @@ file: paang.L30
  Discrete    (p,a)  :              10.97994    81.23727    92.21721
  Continuum   (p,a)  :               3.23956    34.49316    37.73272
                                   ---------   ---------   ---------
- Total       (p,a)  :              14.21950   115.73043   129.94997
+ Total       (p,a)  :              14.21950   115.73042   129.94997
 
  (p,ga) cross section:     0.00548
 
@@ -9287,7 +9287,7 @@ file: paang.L30
  Discrete    (p,n)  :              22.47852    21.15751    43.63603
  Continuum   (p,n)  :              16.34060    48.32545    64.66605
                                   ---------   ---------   ---------
- Total       (p,n)  :              38.81912    69.48296   108.30212
+ Total       (p,n)  :              38.81912    69.48296   108.30211
 
  (p,gn) cross section:     0.00093
 
@@ -15396,7 +15396,7 @@ file: paang.L30
    12  23 ( 23Mg) 1.09625E+01    0    1.09625E+01  1.00000
    11  23 ( 23Na) 6.18425E+01    0    6.18425E+01  1.00000
    11  22 ( 22Na) 8.39247E-02    0    8.39247E-02  1.00000
-   10  22 ( 22Ne) 5.17231E-01    0    5.17231E-01  1.00000
+   10  22 ( 22Ne) 5.17230E-01    0    5.17230E-01  1.00000
    10  20 ( 20Ne) 1.41564E+01    0    1.41564E+01  1.00000
     8  16 ( 16O ) 3.84314E-02    0    3.84314E-02  1.00000
 
@@ -15546,9 +15546,9 @@ file: paang.L30
  30   6.47730  20.50053    3.5-     0.00827     0.00736     0.01563    Direct
                                   ---------   ---------   ---------
  Discrete  Inelastic:              61.03355     0.17443    61.20798
- Continuum Inelastic:             302.14774   132.60551   434.75323
+ Continuum Inelastic:             302.14774   132.60553   434.75327
                                   ---------   ---------   ---------
- Total     Inelastic:             363.18127   132.77994   495.96136
+ Total     Inelastic:             363.18127   132.77995   495.96136
 
  (p,gp) cross section:     0.46966
 
@@ -16485,7 +16485,7 @@ file: paang.L30
  Discrete  Inelastic:              58.39414     0.06812    58.46226
  Continuum Inelastic:             313.08365   111.09937   424.18301
                                   ---------   ---------   ---------
- Total     Inelastic:             371.47778   111.16750   482.64532
+ Total     Inelastic:             371.47778   111.16749   482.64532
 
  (p,gp) cross section:     0.45426
 
@@ -21118,7 +21118,7 @@ file: paang.L30
    14 4.88377E-03
    12 1.68611E-02
 
- Total residual production cross section:   573.9429932
+ Total residual production cross section:   573.9429321
  Non-elastic cross section              :   571.7230225
 
  5. Binary reactions to discrete levels and continuum
@@ -24943,7 +24943,7 @@ file: paang.L30
    11 7.10516E-03
    10 2.17726E-03
 
- Total residual production cross section:   471.6760254
+ Total residual production cross section:   471.6760559
  Non-elastic cross section              :   470.7189941
 
  5. Binary reactions to discrete levels and continuum
@@ -28847,7 +28847,7 @@ file: paang.L30
    11  22 ( 22Na) 2.07280E+01    0    2.07280E+01  1.00000
    10  22 ( 22Ne) 1.49159E+01    0    1.49159E+01  1.00000
     9  22 ( 22F ) 2.31774E-02    0    2.31774E-02  1.00000
-   12  21 ( 21Mg) 5.20054E-03    0    5.20054E-03  1.00000
+   12  21 ( 21Mg) 5.20053E-03    0    5.20053E-03  1.00000
    11  21 ( 21Na) 5.11305E+00    0    5.11305E+00  1.00000
    10  21 ( 21Ne) 2.93201E+01    0    2.93201E+01  1.00000
     9  21 ( 21F ) 4.53475E-01    0    4.53475E-01  1.00000
@@ -32129,6 +32129,6 @@ file: pa.L28
 file: pa.L29
 file: pa.L30
 
- Execution time:  0 hours  0 minutes 15.68 seconds 
+ Execution time:  0 hours  0 minutes 16.06 seconds 
 
  The TALYS team congratulates you with this successful calculation.
