@@ -662,7 +662,7 @@ module A0_tefal_mod
   integer                              :: NI31 ! number of NI-type sub-subsections
   integer                              :: NL31 ! number of subsections
   integer                              :: NT31 ! total number of entries
-  real(sgl), allocatable               :: b31(:)   ! covariance matrix element
+  real(dbl), allocatable               :: b31(:)   ! covariance matrix element
 !
 ! read32
 !
@@ -689,14 +689,14 @@ module A0_tefal_mod
 
   real(sgl), allocatable :: AJ32(:,:,:)   ! spin of the resonance
   real(sgl)              :: APLQX         ! l-dependent scattering radius
-  real(sgl), allocatable :: b32URR(:)     ! covariance matrix element
+  real(dbl), allocatable :: b32URR(:)     ! covariance matrix element
   real(sgl), allocatable :: D32(:,:,:)    ! MF32 resonance parameter
   real(sgl), allocatable :: DAP(:)        ! uncertainty in scattering radius
   real(sgl), allocatable :: GF32(:,:,:)   ! fission width
   real(sgl), allocatable :: GG32(:,:,:)   ! gamma width
   real(sgl), allocatable :: GNO32(:,:,:)  ! neutron width
   real(sgl), allocatable :: GX32(:,:,:)   ! competitive width
-  real(sgl), allocatable :: b32(:)        ! covariance matrix
+  real(dbl), allocatable :: b32(:)        ! covariance matrix
 !
 ! read33
 !
@@ -713,7 +713,7 @@ module A0_tefal_mod
   integer, dimension(nummf,nummt)                         :: NL33read  ! number of subsections
   integer, dimension(numchan)                             :: NT8read   ! total number of entries
   integer, dimension(numchan,numchan)                     :: NT33read  ! total number of entries
-  real(sgl), allocatable :: b33read(:,:,:)   ! covariance matrix element
+  real(dbl), allocatable :: b33read(:,:,:)   ! covariance matrix element
   real(dbl), allocatable                                  :: b33MTread(:,:) ! covariance matrix element
   real(dbl), allocatable                                  :: b8read(:,:)    ! covariance matrix element
   real(sgl), dimension(numchan,numchan)                   :: XLFS1read ! second state discrete level number
