@@ -714,8 +714,8 @@ module A0_tefal_mod
   integer, dimension(numchan)                             :: NT8read   ! total number of entries
   integer, dimension(numchan,numchan)                     :: NT33read  ! total number of entries
   real(sgl), allocatable :: b33read(:,:,:)   ! covariance matrix element
-  real(sgl), allocatable                                  :: b33MTread(:,:) ! covariance matrix element
-  real(sgl), allocatable                                  :: b8read(:,:)    ! covariance matrix element
+  real(dbl), allocatable                                  :: b33MTread(:,:) ! covariance matrix element
+  real(dbl), allocatable                                  :: b8read(:,:)    ! covariance matrix element
   real(sgl), dimension(numchan,numchan)                   :: XLFS1read ! second state discrete level number
   real(sgl), dimension(numchan,numchan)                   :: XMF1read  ! second MF-number
 !
@@ -744,10 +744,10 @@ module A0_tefal_mod
   integer, dimension(numchan,numchan)                     :: NT33      ! total number of entries
   integer, dimension(numsec,numchan)                      :: NT33ZA    ! total number of entries
   integer, dimension(numchan)                             :: NT8       ! total number of entries
-  real(sgl), allocatable                                  :: b33(:,:,:)       ! covariance matrix element
-  real(sgl), allocatable               :: b33MT(:,:)     ! covariance matrix element
-  real(sgl), allocatable               :: b33ZA(:,:)     ! covariance matrix element
-  real(sgl), allocatable               :: b8(:,:)        ! covariance matrix element
+  real(dbl), allocatable                                  :: b33(:,:,:)       ! covariance matrix element
+  real(dbl), allocatable               :: b33MT(:,:)     ! covariance matrix element
+  real(dbl), allocatable               :: b33ZA(:,:)     ! covariance matrix element
+  real(dbl), allocatable               :: b8(:,:)        ! covariance matrix element
   real(sgl)                                               :: Emincov   ! minimum energy for covariance information
   real(sgl), dimension(numchan,numchan)                   :: XLFS1     ! second state discrete level number
   real(sgl), dimension(numchan,numchan)                   :: XMF1      ! second MF-number
@@ -757,7 +757,7 @@ module A0_tefal_mod
   integer, allocatable   :: NE34(:,:)    ! number of energies in energy array
   integer, allocatable   :: NI34(:,:)    ! number of NI-type sub-subsections
   integer, allocatable   :: NT34(:,:)    ! total number of entries
-  real(sgl), allocatable :: b34(:,:,:)   ! covariance matrix element
+  real(dbl), allocatable :: b34(:,:,:)   ! covariance matrix element
   integer                                         :: LB34  ! flag for meaning of numbers
   integer                                         :: LS34  ! symmetry flag
   integer                                         :: LTT34 ! representation
@@ -775,7 +775,7 @@ integer, parameter              :: numencov35=750 ! number of incident energies 
   integer                         :: LS35           ! symmetry flag
   integer, allocatable            :: NE35(:)        ! number of energies in energy array
   integer, allocatable            :: NT35(:)        ! total number of entries
-  real(sgl), allocatable          :: b35(:,:)       ! covariance matrix element
+  real(dbl), allocatable          :: b35(:,:)       ! covariance matrix element
   real(sgl), allocatable          :: E35b(:)        ! start energy of block
   real(sgl), allocatable          :: E35e(:)        ! end energy of block
 !
@@ -1015,11 +1015,11 @@ integer, parameter              :: numencov35=750 ! number of incident energies 
   integer, dimension(numchan)                                   :: Zrpcov        ! charge number of residual product
   real(sgl), dimension(0:numencov+1)                            :: Ecov          ! energy grid for covariances
   real(sgl), dimension(0:numencov)                              :: Eleg          ! energy for Legendre covariance data
-  real(sgl), allocatable                                        :: Rcov(:,:,:,:) ! relative covariance matrix
-  real(sgl), allocatable                                        :: relerr(:,:)   ! relative cross section uncertainty
-  real(sgl), allocatable                                        :: Rleg(:,:,:,:) ! covariance matrix element for Legend
-  real(sgl), allocatable                                        :: Rmt(:,:,:)    ! relative covariance matrix within same MT number
-  real(sgl), allocatable                                        :: Rrp(:,:,:)    ! covariance element for residual cross sections
-  real(sgl), allocatable                                        :: xserr(:,:)    ! cross section uncertainty
+  real(dbl), allocatable                                        :: Rcov(:,:,:,:) ! relative covariance matrix
+  real(dbl), allocatable                                        :: relerr(:,:)   ! relative cross section uncertainty
+  real(dbl), allocatable                                        :: Rleg(:,:,:,:) ! covariance matrix element for Legend
+  real(dbl), allocatable                                        :: Rmt(:,:,:)    ! relative covariance matrix within same MT number
+  real(dbl), allocatable                                        :: Rrp(:,:,:)    ! covariance element for residual cross sections
+  real(dbl), allocatable                                        :: xserr(:,:)    ! cross section uncertainty
 end module A0_tefal_mod
 ! Copyright A.J. Koning 2026
