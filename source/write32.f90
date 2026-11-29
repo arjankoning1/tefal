@@ -115,13 +115,13 @@ subroutine write32
       if (LCOMP(n) <= 1) then
         call hrwrite(AWRI(n, 1), 0., 0, 0, NSRS, NLRS, MAT, MF, MT, NS)
         if (LRF(n) <= 2) call hrwrite(0., 0., MPAR, 0, N32, NRB, MAT, MF, MT, NS)
-        call xwrite(N32, b32, MAT, MF, MT, NS)
+        call xwrite(N32, real(b32), MAT, MF, MT, NS)
       else
 !
 ! Compact format
 !
         call hrwrite(AWRI(n, 1), APLQX, 0, LRX32, NSRS, NLRS, MAT, MF, MT, NS)
-        call xwrite(N32, b32, MAT, MF, MT, NS)
+        call xwrite(N32, real(b32), MAT, MF, MT, NS)
         call hrwrite(0., 0., NDIGIT, NNN, NM, 0, MAT, MF, MT, NS)
         do i = 1, NM
           write(2, '(2i5, 14a4, i4, i2, i3, i5)') (covix32(i, j), j = 1, 2), (covdigit(i, j), j = 1, 14), MAT, MF, MT, NS
@@ -139,7 +139,7 @@ subroutine write32
         enddo
       enddo
       call hrwrite(0., 0., MPARURR, 0, N32URR, NPARURR, MAT, MF, MT, NS)
-      call xwrite(N32URR, b32URR, MAT, MF, MT, NS)
+      call xwrite(N32URR, real(b32URR), MAT, MF, MT, NS)
     endif
   enddo
   write(2, fmt = SEND) blank2, MAT, MF, 0, NS
