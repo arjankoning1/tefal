@@ -137,17 +137,20 @@ subroutine make12
     if (flagpartmt .and. flaggam13) cycle
     if ( .not. flagpartmt .and. flagdisc6) cycle
     iE = 0
+    if (flagpartmt) then
+      idc = -1
+      do id = 0, idnum
+        if (idchannel(id) == MTid(MT)) then
+          idc = id
+          exit
+        endif
+      enddo
+      if (idc < 0) cycle
+    endif
     if (adopt(MF, MT)) then
       call read12(MT)
       goto 100
     endif
-    idc = 0
-    do id = 0, idnum
-      if (idchannel(id) == MTid(MT)) then
-        idc = id
-        exit
-      endif
-    enddo
 !
 ! 1. Total gamma-ray yields
 !
