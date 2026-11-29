@@ -30,9 +30,10 @@ subroutine make33(MF)
   real(sgl) :: E33end(numchan), Egrid(0:numencov+1)
   real(sgl) :: Efast(numchan,0:numencov+1)
   real(sgl) :: ELB5(0:numencov+1), ELB8(0:numencov+1), EZA(0:numencov+1)
-  real(sgl) :: err, val, Eprev
+  real(sgl) :: Eprev
+  real(dbl) :: err, val
   real(sgl), parameter :: Efirst = 1.e-11_sgl ! 1.e-5 eV
-  real(sgl), allocatable :: RZA(:,:,:), Rmt8(:,:), Rmtfinal(:,:,:)
+  real(dbl), allocatable :: RZA(:,:,:), Rmt8(:,:), Rmtfinal(:,:,:)
 !
 ! ***************************** Make MF33 ******************************
 !
