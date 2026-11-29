@@ -72,6 +72,7 @@ subroutine talyscovar
   integer   :: nin                          ! counter for incident energy
   real(sgl) :: ee                           ! energy
   real(sgl) :: ee1                          ! help variable
+  real(sgl) :: ee2                          ! help variable
 ! ************ Read covariance data within same MT number **************
 !
   open (unit = 2, file = 'cov_intra.ave', status = 'old')
@@ -85,9 +86,12 @@ Loop1:  do ichan = 1, Nchancov
         read(2,'(/)')
         do nen = 1, Nencov
           do nen2 = 1, Nencov
-!           read(2, * , iostat = istat) mt, ie, ie, ee, mt, ie, ie, ee, Rmt(ichan, nen, nen2)
-            read(2, * , iostat = istat) ee, ee, Rmt(ichan, nen, nen2)
-            if (istat > 0) cycle
+            read(2, * , iostat = istat) ee1, ee2, Rmt(ichan, nen, nen2)
+            if (istat /= 0) then
+              write(*,*) 'TEFAL: Error reading intra-reaction covariance'
+              write(*,*) ichan, nen, nen2
+              cycle
+            endif
           enddo
         enddo
         exit
@@ -110,8 +114,12 @@ Loop2:  do ichan = 1, Nchancovint
           read(3,'(/)')
           do nen = 1, Nencov
             do nen2 = 1, Nencov
-              read(3, * , iostat = istat) ee, ee, Rcov(ichan, nen, ichan2, nen2)
-              if (istat > 0) cycle
+              read(3, * , iostat = istat) ee1, ee2, Rcov(ichan, nen, ichan2, nen2)
+              if (istat /= 0) then
+                write(*,*) 'TEFAL: Error reading inter-reaction covariance'
+                write(*,*) ichan, nen, ichan2, nen2
+                cycle
+              endif
             enddo
           enddo
           exit
@@ -139,8 +147,12 @@ Loop3:  do ichan = 1, Nchancov
       if (keyix > 0) then
         read(4,'(/)')
         do nen = 1, Nencov
-          read(4, * , iostat = istat) ee1, ee, relerr(ichan, nen), ee, xserr(ichan, nen)
-          if (istat > 0) cycle
+          read(4, * , iostat = istat) ee, ee1, relerr(ichan, nen), ee2, xserr(ichan, nen)
+          if (istat /= 0) then
+            write(*,*) 'TEFAL: Error reading variance'
+            write(*,*) ichan, nen
+            cycle
+          endif
         enddo
         exit
       endif
@@ -164,7 +176,11 @@ Loop4: do ichan = 1, Nchanleg
             do j = 0, Nleg34
               do l = 0, Nleg34
                 read(3, * , iostat = istat) mt, mt, Rleg(ichan, j, ichan2, l)
-                if (istat > 0) cycle
+                if (istat /= 0) then
+                  write(*,*) 'TEFAL: Error reading Legendre covariance'
+                  write(*,*) ichan, j, ichan2, l
+                  cycle
+                endif
               enddo
             enddo
             exit
@@ -202,8 +218,12 @@ Loop5:do ichan = 1, Ncovrp
             read(3,'(/)')
             do nen = 1, Nencov
               do nen2 = 1, Nencov
-                read(3, * , iostat = istat)  ee, ee, Rrp(ichan, nen, nen2)
-                if (istat > 0) cycle
+                read(3, * , iostat = istat)  ee1, ee2, Rrp(ichan, nen, nen2)
+                if (istat /= 0) then
+                  write(*,*) 'TEFAL: Error reading residual cross section covariance'
+                  write(*,*) ichan, nen, nen2
+                  cycle
+                endif
               enddo
             enddo
             exit
@@ -212,7 +232,7 @@ Loop5:do ichan = 1, Ncovrp
       enddo Loop5
       close (unit = 3)
     else
-      write(*, '(" TEFAL-warning: No covariance matrix for ", "residual production cross sections available, continuing without")')
+      write(*, '(" TEFAL-warning: No covariance matrix for residual production cross sections available, continuing without")')
       flagcovrp = .false.
     endif
   endif
