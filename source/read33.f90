@@ -104,7 +104,7 @@ subroutine read33(MT)
       read(3, '(6e11.6)', iostat = istat) (bdb(j), j = 1, 6)
       if (istat /= 0) call read_error(adoptfile(MF, MT), istat)
       do j = ii + 1, ii + 6
-        if (abs(bdb(j - ii)) >= 1.e-38) b33MTread(ichan, j) = real(bdb(j - ii))
+        if (abs(bdb(j - ii)) >= 1.e-38) b33MTread(ichan, j) = bdb(j - ii)
       enddo
     enddo
 !
@@ -118,7 +118,7 @@ subroutine read33(MT)
       read(3, '(6e11.6)', iostat = istat) (bdb(j), j = 1, 6)
       if (istat /= 0) call read_error(adoptfile(MF, MT), istat)
       do j = ii + 1, ii + 6
-        if (abs(bdb(j - ii)) >= 1.e-38) b8read(ichan, j) = real(bdb(j - ii))
+        if (abs(bdb(j - ii)) >= 1.e-38) b8read(ichan, j) = bdb(j - ii)
       enddo
     enddo
 !
@@ -140,7 +140,7 @@ subroutine read33(MT)
             read(3, '(6e11.6)', iostat = istat) (bdb(j), j = 1, 6)
             if (istat /= 0) call read_error(adoptfile(MF, MT), istat)
             do j = ii + 1, ii + 6
-              if (abs(bdb(j - ii)) >= 1.e-38) b33read(i1, k, j) = real(bdb(j - ii))
+              if (abs(bdb(j - ii)) >= 1.e-38) b33read(i1, k, j) = bdb(j - ii)
             enddo
           enddo
         enddo
