@@ -76,7 +76,7 @@ subroutine read35(MT)
       if (istat /= 0) call read_error(adoptfile(MF, MT), istat)
       do j = ii + 1, ii + 6
         if (abs(bdb(j - ii)) >= 1.e-38) then
-          b35(k, j) = real(bdb(j - ii))
+          b35(k, j) = bdb(j - ii)
         else
           b35(k, j) = 0.
         endif
