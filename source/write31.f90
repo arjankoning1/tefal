@@ -52,7 +52,7 @@ subroutine write31
   call hrwrite(ZA, AWR, 0, MTL(MT), 0, NL31, MAT, MF, MT, NS)
   call hrwrite(0., 0., 0, MT, NC31, NI31, MAT, MF, MT, NS)
   call hrwrite(0., 0., LS31, LB31, NT31, NE31, MAT, MF, MT, NS)
-  call xwrite(NT31, b31, MAT, MF, MT, NS)
+  call xwrite(NT31, real(b31), MAT, MF, MT, NS)
   write(2, fmt = SEND) blank2, MAT, MF, 0, NS
   if (mfexist(MF)) write(2, fmt = FEND) blank2, MAT, 0, 0, NS
   close (unit = 2)
