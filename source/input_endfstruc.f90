@@ -99,7 +99,7 @@ subroutine input_endfstruc
   flaggamspec = .false.
   flagmtall = .true.
   flagmtextra = .false.
-  flagmulti = .true.
+  flagmulti = .false.
   flagrecoil = flagtalysrec
   flagsubfis = .false.
   flagtabddx = .false.
