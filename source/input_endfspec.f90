@@ -11,6 +11,7 @@ subroutine input_endfspec
 ! *** Use data from other modules
 !
   use A0_tefal_mod
+  use A1_capture_primary_mod, only: flagcaptureprimary
   use A1_error_handling_mod
 !
 ! All global variables
@@ -51,6 +52,7 @@ subroutine input_endfspec
 !
 ! ********************************* Defaults ***************************
 !
+  flagcaptureprimary = .false.
   adopt = .false.
   adoptfile = ' '
   Ealow = 1.e-5
@@ -79,6 +81,15 @@ subroutine input_endfspec
 !
 ! Test for keywords
 !
+    if (key == 'captureprimary') then
+      if (ch == 'y') flagcaptureprimary = .true.
+      if (ch == 'n') flagcaptureprimary = .false.
+      if (ch /= 'y' .and. ch /= 'n') then
+        write(*,'(a)') ' TEFAL-error: captureprimary requires y or n'
+        error stop 1
+      endif
+      cycle
+    endif
     if (key == 'urrcomp') then
       read(val, * , iostat = istat) urrcomp
       if (istat /= 0) call read_error(line, istat)

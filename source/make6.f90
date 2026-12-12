@@ -11,6 +11,7 @@ subroutine make6
 ! *** Use data from other modules
 !
   use A0_tefal_mod
+  use A1_capture_primary_mod, only: flagcaptureprimary, capture_write6
 !
 ! All global variables
 !   nummt          ! number of MT numbers
@@ -49,6 +50,10 @@ subroutine make6
   if (flagendfdet .and. flaggpf) then
     do MT = 6, nummt
       if ( .not. mtexist(3, MT)) cycle
+      if (flagcaptureprimary .and. MT == 102) then
+        if (flagcapt6) call capture_write6
+        cycle
+      endif
       if (mtexist(4, MT)) cycle
       if (mtexist(5, MT)) cycle
       if (flagdisc6) call make6discrete(MT)

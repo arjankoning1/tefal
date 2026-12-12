@@ -11,6 +11,7 @@ subroutine inputout
 ! *** Use data from other modules
 !
   use A0_tefal_mod
+  use A1_capture_primary_mod, only: flagcaptureprimary
 !
 ! All global variables
 !   nummf           ! number of MF numbers
@@ -126,6 +127,8 @@ subroutine inputout
   write(*, '(" Eswitch4     ", f8.3, "     Eswitch4      energy where MF4 representation is switched (in MeV)")') Eswitch4
   write(*, '(" cuteps       ", f8.3, "     cuteps        energy shift  at MT5 cutoff energy (in eV)")') cuteps
   write(*, '(" resonance           ", a1, "     flagres       flag to include resonance parameters")') yesno(flagres)
+  write(*, '(" captureprimary      ", a1, "     explicit TALYS MT102 primary photon lines")') &
+ &  yesno(flagcaptureprimary)
   write(*, '(" capt6               ", a1, "     flagcapt6     flag to put all MT102 gamma production ", &
  &  "in MF6 instead of MF12/14/15")') yesno(flagcapt6)
   write(*, '(" disc6               ", a1, "     flagdisc6     flag to put all discrete angular distributions and ", &

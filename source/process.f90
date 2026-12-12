@@ -11,6 +11,7 @@ subroutine process
 ! *** Use data from other modules
 !
   use A0_tefal_mod
+  use A1_capture_primary_mod, only: capture_prepare
 !
 ! Variables for input of ENDF library type
 !   flagendfdet    ! flag for detailed ENDF - 6 information per channel
@@ -36,6 +37,7 @@ subroutine process
 ! processcpelastic: subroutine to process charged-particle elastic scattering data
 ! processtotal    : subroutine to process total cross sections
 !
+  call capture_prepare
   if (flagendfdet) call processchannels
   call processresidual
   if (flagfission) call processfission

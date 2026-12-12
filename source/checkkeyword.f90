@@ -19,7 +19,7 @@ subroutine checkkeyword
 ! *** Declaration of local data
 !
   implicit none
-  integer, parameter  :: numkey=61         ! number of keywords
+  integer, parameter  :: numkey=62         ! number of keywords
   integer             :: i                 ! counter
   integer             :: j                 ! counter
   character(len=132)  :: key               ! keyword
@@ -34,7 +34,7 @@ subroutine checkkeyword
 ! TEFAL will stop if a keyword is incorrect
 !
   data (keyword(i), i = 1, numkey) / ' ', 'addlow', 'adopt', 'author', 'background', 'breakup', &
-    'capt6', 'clean', 'covariance', 'covdiscrete', 'covrp', 'cross', 'cuteps', 'diffweight', 'disc6', 'disclim', 'eaf', &
+    'capt6', 'captureprimary', 'clean', 'covariance', 'covdiscrete', 'covrp', 'cross', 'cuteps', 'diffweight', 'disc6', 'disclim', 'eaf', &
     'endfdetail', 'endffile', 'endftext', 'eswitch', 'eswitch4', 'exclude', 'fis10', 'gam13', 'gamdiscrete', 'gamspectrum', &
     'gpf', 'high', 'identifier', 'include', 'intercor', 'lab', 'linenumbers', 'lssf', 'maxrp', 'mtall', 'mtextra', 'multichance', &
     'ngn', 'nmtmax', 'nocross', 'nomf', 'part6', 'partiala', 'partialcov', 'partiald', 'partialh', 'partialn', 'partialp', &

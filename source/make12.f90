@@ -11,6 +11,7 @@ subroutine make12
 ! *** Use data from other modules
 !
   use A0_tefal_mod
+  use A1_capture_primary_mod, only: flagcaptureprimary, capture_write12
 !
 ! Definition of single and double precision variables
 !   sgl            ! single precision kind
@@ -122,6 +123,10 @@ subroutine make12
   open (unit = 2, file = 'MF12', status = 'replace')
   do MT = 4, nummt
     if ( .not. mtexist(3, MT)) cycle
+    if (flagcaptureprimary .and. MT == 102) then
+      if (.not.flagcapt6) call capture_write12
+      cycle
+    endif
     if (adopt(13, MT)) cycle
     if (MT == 18 .or. MT == 19 .or. MT == 20 .or. MT == 21 .or. MT == 38) cycle
     if (MT == 600 .or. MT == 650 .or. MT == 700 .or. MT == 750 .or. MT == 800) cycle
