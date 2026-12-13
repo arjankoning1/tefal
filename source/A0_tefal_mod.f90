@@ -38,7 +38,7 @@ module A0_tefal_mod
   integer, parameter :: numen6=memorypar*2000           ! number of incident energies
   integer, parameter :: numen2=175+16*(memorypar-2)     ! number of emission energies
   integer, parameter :: numl=60                         ! number of l values
-  integer, parameter :: numgam=100                      ! number of gamma lines
+  integer, parameter :: numgam=500                      ! number of gamma lines
   integer, parameter :: numres=5                        ! number of resonance sections
   integer, parameter :: numnrs=5000                     ! number of resonances
   integer, parameter :: numrespar=5                     ! number of different resonance parameters
