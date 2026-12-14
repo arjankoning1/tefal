@@ -3,7 +3,7 @@ module A1_capture_primary_mod
 ! The old TEFAL photon path is untouched unless captureprimary y is requested.
   use A0_tefal_mod, only: sgl,dbl,k0,Ztarget,Atarget,flagblock,flagendfdet,flaggpf, &
  & flaggam13,flaggamspec,adopt,numcut,eninc,idnum,idchannel,xsexcl,xsgamexcl, &
- & ZA,AWR,MAT,NP,E3,NK,mfexist,mtexist,blank2,SEND
+ & ZA,AWR,MAT,NP,E3,NK,mfexist,mtexist,blank2,SEND,Ltarget
   use, intrinsic :: ieee_arithmetic, only: ieee_is_finite
   implicit none
   private
@@ -113,7 +113,6 @@ contains
         pt(i)%cap=cap;pt(i)%gam=gam;pt(i)%source_e=source_e;pt(i)%weight=w
         pt(i)%haspri=.true.;pt(i)%available=available
         call move_alloc(ls,pt(i)%lines)
-        if(.not.available.and.gam>0.d0)call fail('TALYS marked a nonzero photon block unavailable')
         if(cap<=0.d0.and.gam>0.d0)call fail('photons without capture cross section')
       else
         deallocate(ls)
@@ -372,7 +371,14 @@ contains
 
   subroutine capture_prepare
     integer::i,idc
-    if(.not.flagcaptureprimary)return
+    if (.not. flagcaptureprimary) return
+
+    if (Ltarget /= 0) then
+      write(*,'(a)') &
+ &      ' TEFAL-warning: explicit capture primaries not supported for excited targets; using legacy photons.'
+      flagcaptureprimary = .false.
+      return
+    endif
     if(k0/=1.or..not.flaggpf.or..not.flagendfdet.or..not.flagblock) &
  &    call fail('requires neutron, detailed general-purpose data and block-format TALYS output')
     if(flaggam13.or.flaggamspec)call fail('requires gam13 n and gamspectrum n')
@@ -394,6 +400,16 @@ contains
       endif
     enddo
     call read_primary_file(idc)
+    if (all(.not. pt%available) .or. all(pt%gam <= 0.d0)) then
+      write(*,'(a)') &
+ &      ' TEFAL-warning: no usable primary photon blocks; using legacy photons.'
+      flagcaptureprimary = .false.
+      deallocate(pt)
+      return
+    endif
+    if (any((.not. pt%available) .and. pt%gam > 0.d0)) then
+      call fail('Incomplete primary photon data on incident energy grid')
+    endif
     call read_secondary_file
     call read_continuum_file
     call complete_spectra
