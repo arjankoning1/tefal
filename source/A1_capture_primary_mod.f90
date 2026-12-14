@@ -9,7 +9,7 @@ module A1_capture_primary_mod
   private
   public :: flagcaptureprimary,capture_prepare,capture_write6,capture_write12,capture_write15
   logical :: flagcaptureprimary=.false.
-  real(dbl), parameter :: gridtol=2.d-6, xstol=3.d-5, closuretol=0.05d0
+  real(dbl), parameter :: gridtol=2.d-6, xstol=3.d-5, closuretol=0.05d0, weakbalancetol=2.d-4
   type :: line_type
     integer :: parent=0, daughter=0 ! parent=-1 for primary
     real(dbl) :: e=0.d0, es=0.d0, xs=0.d0
@@ -297,6 +297,9 @@ contains
         write(*,'(a,3es16.7)') ' TEFAL: E, raw continuum, required continuum: ',pt(i)%e,raw,remaining
         call fail('photon balance exceeds 5% of gamma total; inspect missing or double-counted lines')
       endif
+      ! Keep a measured weak continuum; omitted weak lines need not be assigned to it.
+      if(remaining<=weakbalancetol*max(pt(i)%gam,1.d-30).and. &
+ &      abs(raw-remaining)<=weakbalancetol*max(pt(i)%gam,1.d-30))remaining=raw
       scale=0.d0
       if(remaining>0.d0.and.raw<=0.d0)then
         if(remaining>xstol*max(pt(i)%gam,1.d-30))call fail('nonzero continuum yield but no continuum spectrum')
