@@ -2,7 +2,7 @@
 #   title: O22 Nuclear masses and levels
 #   source: TALYS-2.24
 #   user: Arjan Koning
-#   date: 2026-11-29
+#   date: 2026-12-15
 #   format: YANDF-0.4
 # residual: 
 #   Z: 8
@@ -10,15 +10,15 @@
 #   nuclide: O22
 #   parameters: 
 #     nuclear mass [amu]:  2.200997E+01
-#     neutron separation energy [MeV]:  6.850319E+00
+#     neutron separation energy [MeV]:  6.850254E+00
 #     proton separation energy [MeV]:  2.323778E+01
-#     alpha separation energy [MeV]:  1.806085E+01
-#     number of excited levels: 10
+#     alpha separation energy [MeV]:  1.806087E+01
+#     number of excited levels: 20
 #   quantity: 
 #     type: Nuclear masses and levels
 #   datablock: 
 #     columns: 11
-#     entries: 29
+#     entries: 76
 ##     Level         Energy          Spin          Parity      Num._Branches  Branch._level  Branch._ratio  Intern._conv     Half-life     Assignment        ENSDF
 ##      []            [MeV]           []             []             []             []             [%]            []            [sec]           []             []
      0            0.000000E+00        0.0             +              0                                                      2.250000E+00                          0+
@@ -50,3 +50,50 @@
                                                                            --->     7          10.2923       0.000000E+00                          B
                                                                            --->     4          29.8492       0.000000E+00                          B
                                                                            --->     2          55.1002       0.000000E+00                          B
+    11            1.354800E+01        2.0             +              4                                                                        EJP    extrapolated   
+                                                                           --->     9          67.1434       0.000000E+00                          B
+                                                                           --->     6           1.2915       0.000000E+00                          B
+                                                                           --->     3           3.7514       0.000000E+00                          B
+                                                                           --->     0          27.8137       0.000000E+00                          B
+    12            1.379800E+01        3.0             +              4                                                                        EJP    extrapolated   
+                                                                           --->    10           7.7957       0.000000E+00                          B
+                                                                           --->     8          10.5254       0.000000E+00                          B
+                                                                           --->     7          21.6785       0.000000E+00                          B
+                                                                           --->     4          60.0004       0.000000E+00                          B
+    13            1.404800E+01        0.0             +              4                                                                        EJP    extrapolated   
+                                                                           --->    11           0.0039       0.000000E+00                          B
+                                                                           --->     9           0.0014       0.000000E+00                          B
+                                                                           --->     5          17.8495       0.000000E+00                          B
+                                                                           --->     1          82.1452       0.000000E+00                          B
+    14            1.429800E+01        1.0             +              3                                                                        EJP    extrapolated   
+                                                                           --->    12           0.0055       0.000000E+00                          B
+                                                                           --->    10          29.1992       0.000000E+00                          B
+                                                                           --->     2          70.7953       0.000000E+00                          B
+    15            1.454800E+01        2.0             +              4                                                                        EJP    extrapolated   
+                                                                           --->     9          78.0253       0.000000E+00                          B
+                                                                           --->     6           1.0370       0.000000E+00                          B
+                                                                           --->     3           2.7572       0.000000E+00                          B
+                                                                           --->     0          18.1804       0.000000E+00                          B
+    16            1.479800E+01        4.0             +              4                                                                        EJP    extrapolated   
+                                                                           --->    11           0.0029       0.000000E+00                          B
+                                                                           --->     9          92.5495       0.000000E+00                          B
+                                                                           --->     5           1.4246       0.000000E+00                          B
+                                                                           --->     1           6.0230       0.000000E+00                          B
+    17            1.504800E+01        1.0             +              3                                                                        EJP    extrapolated   
+                                                                           --->    12           0.0300       0.000000E+00                          B
+                                                                           --->    10          60.7347       0.000000E+00                          B
+                                                                           --->     2          39.2353       0.000000E+00                          B
+    18            1.529800E+01        1.0             +              3                                                                        EJP    extrapolated   
+                                                                           --->    12           0.0382       0.000000E+00                          B
+                                                                           --->    10          67.5333       0.000000E+00                          B
+                                                                           --->     2          32.4285       0.000000E+00                          B
+    19            1.554800E+01        3.0             -              4                                                                        EJP    extrapolated   
+                                                                           --->    11           0.0996       0.000000E+00                          B
+                                                                           --->     6          14.1727       0.000000E+00                          B
+                                                                           --->     5          17.3355       0.000000E+00                          B
+                                                                           --->     1          68.3922       0.000000E+00                          B
+    20            1.579800E+01        2.0             -              4                                                                        EJP    extrapolated   
+                                                                           --->     8           7.0602       0.000000E+00                          B
+                                                                           --->     7          12.8339       0.000000E+00                          B
+                                                                           --->     4          30.2198       0.000000E+00                          B
+                                                                           --->     2          49.8860       0.000000E+00                          B

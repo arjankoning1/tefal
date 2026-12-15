@@ -1,5 +1,5 @@
 
-    TEFAL-2.25 (Version: September 13, 2026)
+    TEFAL-2.26 (Version: December 12, 2026)
 
            Creating ENDF-6 files with TALYS
 
@@ -39,6 +39,7 @@
  Eswitch4       30.000     Eswitch4      energy where MF4 representation is switched (in MeV)
  cuteps          0.000     cuteps        energy shift  at MT5 cutoff energy (in eV)
  resonance           y     flagres       flag to include resonance parameters
+ captureprimary      n     explicit TALYS MT102 primary photon lines
  capt6               y     flagcapt6     flag to put all MT102 gamma production in MF6 instead of MF12/14/15
  disc6               y     flagdisc6     flag to put all discrete angular distributions and gamma production in MF6 instead of MF4/12/14
  part6               y     flagpart6     flag to put all gamma production for partial cross sections in MF6 instead of MF12/14/15
@@ -59,7 +60,7 @@
  addlow              y     flagaddlow    flag to add low-energy Q>0 reactions to total cross section
  clean               y     flagclean     flag for cleaning up double points
  renorm              y     flagrenorm    flag for renormalization of spectra
- multichance         y     flagmulti     flag to include multi-chance fission
+ multichance         n     flagmulti     flag to include multi-chance fission
  recoil              n     flagrecoil    flag to include recoil information
  subfission          n     flagsubfis    flag to include subactinide fission
  urrmode             0     urrmode       0: no URR, 1: URR from TALYS, 2: URR from data library
@@ -94,6 +95,6 @@
 
  Number of deleted points:    54 (see file tefal.clean)
 
- Execution time:  0 hours  0 minutes  1.84 seconds 
+ Execution time:  0 hours  0 minutes  1.57 seconds 
 
  TEFAL has created the following ENDF-6 file: g-Zn064.gpf

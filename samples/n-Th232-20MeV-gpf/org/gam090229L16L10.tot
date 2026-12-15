@@ -2,7 +2,7 @@
 #   title: Th232(n,xg_16-10)Th229 gamma-ray production cross section
 #   source: TALYS-2.24
 #   user: Arjan Koning
-#   date: 2026-11-29
+#   date: 2026-12-15
 #   format: YANDF-0.4
 # target: 
 #   Z: 90
@@ -10,8 +10,8 @@
 #   nuclide: Th232
 # reaction: 
 #   type: (n,xg_16-10)
-#   Q-value [MeV]: -1.856992E+01
-#   E-threshold [MeV]:  1.865064E+01
+#   Q-value [MeV]: -1.856916E+01
+#   E-threshold [MeV]:  1.864988E+01
 #   level: 
 #     number: 16
 #     energy [MeV]:  2.171600E-01
@@ -31,15 +31,13 @@
 #     type: cross section
 #   datablock: 
 #     columns: 2
-#     entries: 58
+#     entries: 56
 ##       E             xs
 ##     [MeV]          [mb]
    1.000000E-11   0.000000E+00
    2.530000E-08   0.000000E+00
    1.000000E-06   0.000000E+00
-   3.300000E-06   0.000000E+00
    1.000000E-05   0.000000E+00
-   1.650000E-05   0.000000E+00
    1.000000E-04   0.000000E+00
    1.000000E-03   0.000000E+00
    2.000000E-03   0.000000E+00
@@ -90,5 +88,5 @@
    1.600000E+01   0.000000E+00
    1.700000E+01   0.000000E+00
    1.800000E+01   0.000000E+00
-   1.900000E+01   3.622903E-08
-   2.000000E+01   3.584271E-05
+   1.900000E+01   3.704019E-08
+   2.000000E+01   3.565537E-05

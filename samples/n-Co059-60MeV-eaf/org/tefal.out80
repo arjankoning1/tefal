@@ -1,5 +1,5 @@
 
-    TEFAL-2.25 (Version: September 13, 2026)
+    TEFAL-2.26 (Version: December 12, 2026)
 
            Creating ENDF-6 files with TALYS
 
@@ -40,6 +40,7 @@
  Eswitch4       50.000     Eswitch4      energy where MF4 representation is swit
  cuteps          0.000     cuteps        energy shift  at MT5 cutoff energy (in 
  resonance           y     flagres       flag to include resonance parameters
+ captureprimary      n     explicit TALYS MT102 primary photon lines
  capt6               y     flagcapt6     flag to put all MT102 gamma production 
  disc6               n     flagdisc6     flag to put all discrete angular distri
  part6               y     flagpart6     flag to put all gamma production for pa
@@ -60,7 +61,7 @@
  addlow              y     flagaddlow    flag to add low-energy Q>0 reactions to
  clean               y     flagclean     flag for cleaning up double points
  renorm              y     flagrenorm    flag for renormalization of spectra
- multichance         y     flagmulti     flag to include multi-chance fission
+ multichance         n     flagmulti     flag to include multi-chance fission
  recoil              n     flagrecoil    flag to include recoil information
  subfission          n     flagsubfis    flag to include subactinide fission
  urrmode             0     urrmode       0: no URR, 1: URR from TALYS, 2: URR fr
@@ -93,8 +94,8 @@
  endffile n-Co059.eaf endffile      name of ENDF file
 
 
- Number of deleted points:   177 (see file tefal.clean)
+ Number of deleted points:   174 (see file tefal.clean)
 
- Execution time:  0 hours  0 minutes  0.11 seconds 
+ Execution time:  0 hours  0 minutes  0.08 seconds 
 
  TEFAL has created the following ENDF-6 file: n-Co059.eaf

@@ -2,7 +2,7 @@
 #   title: Al27(p,x)Si23 cross section
 #   source: TALYS-2.24
 #   user: Arjan Koning
-#   date: 2026-11-29
+#   date: 2026-12-15
 #   format: YANDF-0.4
 # target: 
 #   Z: 13
@@ -10,8 +10,8 @@
 #   nuclide: Al27
 # reaction: 
 #   type: (p,x)
-#   Q-value [MeV]: -7.421455E+01
-#   E-threshold [MeV]:  7.698665E+01
+#   Q-value [MeV]: -7.362764E+01
+#   E-threshold [MeV]:  7.637781E+01
 #   ENDF_MF: 6
 #   ENDF_MT: 5
 #   residual: 
@@ -19,7 +19,7 @@
 #     A: 23
 #     nuclide: Si23
 #   parameters: 
-#     mass [amu]:  2.302571E+01
+#     mass [amu]:  2.302508E+01
 #   quantity: 
 #     type: cross section
 #   datablock: 
@@ -65,5 +65,5 @@
    1.200000E+02   0.000000E+00
    1.400000E+02   0.000000E+00
    1.600000E+02   0.000000E+00
-   1.800000E+02   4.380565E-07
-   2.000000E+02   3.351270E-07
+   1.800000E+02   5.400270E-07
+   2.000000E+02   4.117486E-07

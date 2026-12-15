@@ -2,7 +2,7 @@
 #   title: Al27(p,x)Mg19 cross section
 #   source: TALYS-2.24
 #   user: Arjan Koning
-#   date: 2026-11-29
+#   date: 2026-12-15
 #   format: YANDF-0.4
 # target: 
 #   Z: 13
@@ -10,8 +10,8 @@
 #   nuclide: Al27
 # reaction: 
 #   type: (p,x)
-#   Q-value [MeV]: -8.452757E+01
-#   E-threshold [MeV]:  8.768487E+01
+#   Q-value [MeV]: -8.456156E+01
+#   E-threshold [MeV]:  8.772013E+01
 #   ENDF_MF: 6
 #   ENDF_MT: 5
 #   residual: 
@@ -19,7 +19,7 @@
 #     A: 19
 #     nuclide: Mg19
 #   parameters: 
-#     mass [amu]:  1.903418E+01
+#     mass [amu]:  1.903422E+01
 #   quantity: 
 #     type: cross section
 #   datablock: 
@@ -66,4 +66,4 @@
    1.400000E+02   0.000000E+00
    1.600000E+02   0.000000E+00
    1.800000E+02   0.000000E+00
-   2.000000E+02   5.477691E-07
+   2.000000E+02   1.194357E-06

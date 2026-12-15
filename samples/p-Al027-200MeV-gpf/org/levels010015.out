@@ -2,7 +2,7 @@
 #   title: Ne15 Nuclear masses and levels
 #   source: TALYS-2.24
 #   user: Arjan Koning
-#   date: 2026-11-29
+#   date: 2026-12-15
 #   format: YANDF-0.4
 # residual: 
 #   Z: 10
@@ -12,15 +12,100 @@
 #     nuclear mass [amu]:  1.504317E+01
 #     neutron separation energy [MeV]:  2.164099E+01
 #     proton separation energy [MeV]: -9.620739E-01
-#     alpha separation energy [MeV]:  9.948158E+00
-#     number of excited levels: 1
+#     alpha separation energy [MeV]:  9.948230E+00
+#     number of excited levels: 30
 #   quantity: 
 #     type: Nuclear masses and levels
 #   datablock: 
 #     columns: 11
-#     entries: 3
+#     entries: 88
 ##     Level         Energy          Spin          Parity      Num._Branches  Branch._level  Branch._ratio  Intern._conv     Half-life     Assignment        ENSDF
 ##      []            [MeV]           []             []             []             []             [%]            []            [sec]           []             []
      0            0.000000E+00        1.5             -              0                                                      7.700000E-22                      (3/2-)
      1            1.900000E+00        2.5             -              1                                                                                        (5/2-)
                                                                            --->     0         100.0000       0.000000E+00                          B
+     2            2.150000E+00        2.5             -              1                                                                        EJP    extrapolated   
+                                                                           --->     1         100.0000       0.000000E+00                          B
+     3            2.400000E+00        1.5             -              1                                                                        EJP    extrapolated   
+                                                                           --->     0         100.0000       0.000000E+00                          B
+     4            2.650000E+00        2.5             -              2                                                                        EJP    extrapolated   
+                                                                           --->     2          50.0000       0.000000E+00                          B
+                                                                           --->     1          50.0000       0.000000E+00                          B
+     5            2.900000E+00        1.5             -              2                                                                        EJP    extrapolated   
+                                                                           --->     3          50.0000       0.000000E+00                          B
+                                                                           --->     0          50.0000       0.000000E+00                          B
+     6            3.150000E+00        2.5             -              2                                                                        EJP    extrapolated   
+                                                                           --->     2          50.0000       0.000000E+00                          B
+                                                                           --->     1          50.0000       0.000000E+00                          B
+     7            3.400000E+00        1.5             -              2                                                                        EJP    extrapolated   
+                                                                           --->     3          50.0000       0.000000E+00                          B
+                                                                           --->     0          50.0000       0.000000E+00                          B
+     8            3.650000E+00        2.5             -              2                                                                        EJP    extrapolated   
+                                                                           --->     2          50.0000       0.000000E+00                          B
+                                                                           --->     1          50.0000       0.000000E+00                          B
+     9            3.900000E+00        1.5             -              2                                                                        EJP    extrapolated   
+                                                                           --->     3          50.0000       0.000000E+00                          B
+                                                                           --->     0          50.0000       0.000000E+00                          B
+    10            4.150000E+00        2.5             -              2                                                                        EJP    extrapolated   
+                                                                           --->     2          50.0000       0.000000E+00                          B
+                                                                           --->     1          50.0000       0.000000E+00                          B
+    11            4.400000E+00        1.5             -              2                                                                        EJP    extrapolated   
+                                                                           --->     3          50.0000       0.000000E+00                          B
+                                                                           --->     0          50.0000       0.000000E+00                          B
+    12            4.650000E+00        2.5             -              2                                                                        EJP    extrapolated   
+                                                                           --->     2          50.0000       0.000000E+00                          B
+                                                                           --->     1          50.0000       0.000000E+00                          B
+    13            4.900000E+00        1.5             -              2                                                                        EJP    extrapolated   
+                                                                           --->     3          50.0000       0.000000E+00                          B
+                                                                           --->     0          50.0000       0.000000E+00                          B
+    14            5.150000E+00        2.5             -              2                                                                        EJP    extrapolated   
+                                                                           --->     2          50.0000       0.000000E+00                          B
+                                                                           --->     1          50.0000       0.000000E+00                          B
+    15            5.400000E+00        1.5             -              2                                                                        EJP    extrapolated   
+                                                                           --->     3          50.0000       0.000000E+00                          B
+                                                                           --->     0          50.0000       0.000000E+00                          B
+    16            5.650000E+00        2.5             -              2                                                                        EJP    extrapolated   
+                                                                           --->     2          50.0000       0.000000E+00                          B
+                                                                           --->     1          50.0000       0.000000E+00                          B
+    17            5.900000E+00        1.5             -              2                                                                        EJP    extrapolated   
+                                                                           --->     3          50.0000       0.000000E+00                          B
+                                                                           --->     0          50.0000       0.000000E+00                          B
+    18            6.150000E+00        2.5             -              2                                                                        EJP    extrapolated   
+                                                                           --->     2          50.0000       0.000000E+00                          B
+                                                                           --->     1          50.0000       0.000000E+00                          B
+    19            6.400000E+00        1.5             -              2                                                                        EJP    extrapolated   
+                                                                           --->     3          50.0000       0.000000E+00                          B
+                                                                           --->     0          50.0000       0.000000E+00                          B
+    20            6.650000E+00        2.5             -              2                                                                        EJP    extrapolated   
+                                                                           --->     2          50.0000       0.000000E+00                          B
+                                                                           --->     1          50.0000       0.000000E+00                          B
+    21            6.900000E+00        1.5             -              2                                                                        EJP    extrapolated   
+                                                                           --->     3          50.0000       0.000000E+00                          B
+                                                                           --->     0          50.0000       0.000000E+00                          B
+    22            7.150000E+00        2.5             -              2                                                                        EJP    extrapolated   
+                                                                           --->     2          50.0000       0.000000E+00                          B
+                                                                           --->     1          50.0000       0.000000E+00                          B
+    23            7.400000E+00        1.5             -              2                                                                        EJP    extrapolated   
+                                                                           --->     3          50.0000       0.000000E+00                          B
+                                                                           --->     0          50.0000       0.000000E+00                          B
+    24            7.650000E+00        2.5             -              2                                                                        EJP    extrapolated   
+                                                                           --->     2          50.0000       0.000000E+00                          B
+                                                                           --->     1          50.0000       0.000000E+00                          B
+    25            7.900000E+00        1.5             -              2                                                                        EJP    extrapolated   
+                                                                           --->     3          50.0000       0.000000E+00                          B
+                                                                           --->     0          50.0000       0.000000E+00                          B
+    26            8.150000E+00        2.5             -              2                                                                        EJP    extrapolated   
+                                                                           --->     2          50.0000       0.000000E+00                          B
+                                                                           --->     1          50.0000       0.000000E+00                          B
+    27            8.400000E+00        1.5             -              2                                                                        EJP    extrapolated   
+                                                                           --->     3          50.0000       0.000000E+00                          B
+                                                                           --->     0          50.0000       0.000000E+00                          B
+    28            8.650000E+00        2.5             -              2                                                                        EJP    extrapolated   
+                                                                           --->     2          50.0000       0.000000E+00                          B
+                                                                           --->     1          50.0000       0.000000E+00                          B
+    29            8.900000E+00        1.5             -              2                                                                        EJP    extrapolated   
+                                                                           --->     3          50.0000       0.000000E+00                          B
+                                                                           --->     0          50.0000       0.000000E+00                          B
+    30            9.150000E+00        2.5             -              2                                                                        EJP    extrapolated   
+                                                                           --->     2          50.0000       0.000000E+00                          B
+                                                                           --->     1          50.0000       0.000000E+00                          B

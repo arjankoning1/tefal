@@ -2,7 +2,7 @@
 #   title: Be8 Nuclear masses and levels
 #   source: TALYS-2.24
 #   user: Arjan Koning
-#   date: 2026-11-29
+#   date: 2026-12-15
 #   format: YANDF-0.4
 # residual: 
 #   Z: 4
@@ -10,15 +10,15 @@
 #   nuclide: Be8
 #   parameters: 
 #     nuclear mass [amu]:  8.005305E+00
-#     neutron separation energy [MeV]:  1.889864E+01
+#     neutron separation energy [MeV]:  1.889871E+01
 #     proton separation energy [MeV]:  1.725433E+01
-#     alpha separation energy [MeV]: -9.213718E-02
-#     number of excited levels: 27
+#     alpha separation energy [MeV]: -9.213818E-02
+#     number of excited levels: 30
 #   quantity: 
 #     type: Nuclear masses and levels
 #   datablock: 
 #     columns: 11
-#     entries: 82
+#     entries: 91
 ##     Level         Energy          Spin          Parity      Num._Branches  Branch._level  Branch._ratio  Intern._conv     Half-life     Assignment        ENSDF
 ##      []            [MeV]           []             []             []             []             [%]            []            [sec]           []             []
      0            0.000000E+00        0.0             +              0                                                      8.190000E-17                          0+
@@ -103,3 +103,12 @@
     27            4.100000E+01        1.0             -              2                                                                         JP                   
                                                                            --->     1          50.0000       0.000000E+00                          B
                                                                            --->     0          50.0000       0.000000E+00                          B
+    28            4.125000E+01        1.0             -              2                                                                        EJP    extrapolated   
+                                                                           --->     1          50.0000       0.000000E+00                          B
+                                                                           --->     0          50.0000       0.000000E+00                          B
+    29            4.150000E+01        2.0             +              2                                                                        EJP    extrapolated   
+                                                                           --->     1          50.0000       0.000000E+00                          B
+                                                                           --->     0          50.0000       0.000000E+00                          B
+    30            4.175000E+01        4.0             +              2                                                                        EJP    extrapolated   
+                                                                           --->     2          50.0000       0.000000E+00                          B
+                                                                           --->     1          50.0000       0.000000E+00                          B

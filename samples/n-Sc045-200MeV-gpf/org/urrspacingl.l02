@@ -2,7 +2,7 @@
 #   title: Sc45(n,urr) URR parameter - mean level spacing per l
 #   source: TALYS-2.24
 #   user: Arjan Koning
-#   date: 2026-11-29
+#   date: 2026-12-15
 #   format: YANDF-0.4
 # target: 
 #   Z: 21
@@ -15,15 +15,13 @@
 #     type: URR parameter
 #   datablock: 
 #     columns: 2
-#     entries: 102
+#     entries: 100
 ##       E           spacing
 ##     [MeV]           []
-   1.000000E-11   5.273191E+02
-   2.530000E-08   5.273191E+02
-   1.000000E-06   5.273191E+02
-   2.600000E-04   5.273191E+02
-   1.000000E-03   5.273191E+02
-   1.300000E-03   5.273191E+02
+   1.000000E-11 !!! not calculated
+   2.530000E-08   5.277789E+02
+   1.000000E-06   5.277784E+02
+   1.000000E-03   5.274246E+02
    2.000000E-03   5.270712E+02
    5.000000E-03   5.260114E+02
    1.000000E-02   5.242500E+02

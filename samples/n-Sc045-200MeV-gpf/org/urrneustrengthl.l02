@@ -2,7 +2,7 @@
 #   title: Sc45(n,urr) URR parameter - neutron strength function per l
 #   source: TALYS-2.24
 #   user: Arjan Koning
-#   date: 2026-11-29
+#   date: 2026-12-15
 #   format: YANDF-0.4
 # target: 
 #   Z: 21
@@ -15,15 +15,13 @@
 #     type: URR parameter
 #   datablock: 
 #     columns: 2
-#     entries: 102
+#     entries: 100
 ##       E          strength
 ##     [MeV]           []
-   1.000000E-11   1.582531E+00
-   2.530000E-08   1.582531E+00
-   1.000000E-06   1.582531E+00
-   2.600000E-04   1.582531E+00
-   1.000000E-03   1.582531E+00
-   1.300000E-03   1.582531E+00
+   1.000000E-11 !!! not calculated
+   2.530000E-08   1.581370E+00
+   1.000000E-06   1.581359E+00
+   1.000000E-03   1.582267E+00
    2.000000E-03   1.583171E+00
    5.000000E-03   1.585885E+00
    1.000000E-02   1.590437E+00

@@ -2,7 +2,7 @@
 #   title: Co59(n,urr) URR parameter - neutron strength function per l
 #   source: TALYS-2.24
 #   user: Arjan Koning
-#   date: 2026-11-29
+#   date: 2026-12-15
 #   format: YANDF-0.4
 # target: 
 #   Z: 27
@@ -15,15 +15,13 @@
 #     type: URR parameter
 #   datablock: 
 #     columns: 2
-#     entries: 100
+#     entries: 98
 ##       E          strength
 ##     [MeV]           []
-   1.000000E-11   5.336509E-01
-   2.530000E-08   5.336509E-01
-   1.000000E-06   5.336509E-01
-   2.900000E-04   5.336509E-01
-   1.000000E-03   5.336509E-01
-   1.450000E-03   5.336509E-01
+   1.000000E-11   5.332469E-01
+   2.530000E-08   5.332494E-01
+   1.000000E-06   5.332547E-01
+   1.000000E-03   5.335215E-01
    2.000000E-03   5.337940E-01
    5.000000E-03   5.345901E-01
    1.000000E-02   5.358853E-01

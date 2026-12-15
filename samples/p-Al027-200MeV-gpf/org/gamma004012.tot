@@ -2,7 +2,7 @@
 #   title: Al27 Cumulative discrete gamma decay
 #   source: TALYS-2.24
 #   user: Arjan Koning
-#   date: 2026-11-29
+#   date: 2026-12-15
 #   format: YANDF-0.4
 # target: 
 #   Z: 13
@@ -12,7 +12,7 @@
 #   type: Cumulative discrete gamma decay
 # datablock: 
 #   columns: 10
-#   entries: 126
+#   entries: 132
 ##     Level         Energy       Num._branch    Total_yield   Parent_level  Daughter_level  Gamma_energy   Branch._ratio  Parent_energy Daughter_energy
 ##      []            [MeV]           []             []             []             []            [MeV]           []            [MeV]          [MeV]
      1            2.109000E+00     1            1.000000E+00
@@ -141,3 +141,9 @@
                                                                 29             10            1.940000E+01   2.000000E-01   2.800000E+01   8.600000E+00
                                                                  4              0            4.412000E+00   4.000000E-01   4.412000E+00   0.000000E+00
                                                                 10              4            4.188000E+00   2.000000E-01   8.600000E+00   4.412000E+00
+    30            2.825000E+01     5            3.500000E+00
+                                                                30             11            1.895000E+01   1.428571E-01   2.825000E+01   9.300000E+00
+                                                                30             21            1.215000E+01   1.428571E-01   2.825000E+01   1.610000E+01
+                                                                21             11            6.800000E+00   1.428571E-01   1.610000E+01   9.300000E+00
+                                                                11              4            4.888000E+00   2.857143E-01   9.300000E+00   4.412000E+00
+                                                                 4              0            4.412000E+00   2.857143E-01   4.412000E+00   0.000000E+00
