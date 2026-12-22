@@ -34,11 +34,12 @@ subroutine checkkeyword
 ! TEFAL will stop if a keyword is incorrect
 !
   data (keyword(i), i = 1, numkey) / ' ', 'addlow', 'adopt', 'author', 'background', 'breakup', &
-    'capt6', 'captureprimary', 'clean', 'covariance', 'covdiscrete', 'covrp', 'cross', 'cuteps', 'diffweight', 'disc6', 'disclim', 'eaf', &
-    'endfdetail', 'endffile', 'endftext', 'eswitch', 'eswitch4', 'exclude', 'fis10', 'gam13', 'gamdiscrete', 'gamspectrum', &
-    'gpf', 'high', 'identifier', 'include', 'intercor', 'lab', 'linenumbers', 'lssf', 'maxrp', 'mtall', 'mtextra', 'multichance', &
-    'ngn', 'nmtmax', 'nocross', 'nomf', 'part6', 'partiala', 'partialcov', 'partiald', 'partialh', 'partialn', 'partialp', &
-    'partialt', 'recoil', 'renorm', 'resonance', 'rp10', 'rp6', 'subfission', 'tabddx', 'urrcomp', 'urrenergy', 'urrmode'/
+ &  'capt6', 'captureprimary', 'clean', 'covariance', 'covdiscrete', 'covrp', 'cross', 'cuteps', 'diffweight', 'disc6', &
+ &  'disclim', 'eaf', &
+ &  'endfdetail', 'endffile', 'endftext', 'eswitch', 'eswitch4', 'exclude', 'fis10', 'gam13', 'gamdiscrete', 'gamspectrum', &
+ &  'gpf', 'high', 'identifier', 'include', 'intercor', 'lab', 'linenumbers', 'lssf', 'maxrp', 'mtall', 'mtextra', 'multichance', &
+ &  'ngn', 'nmtmax', 'nocross', 'nomf', 'part6', 'partiala', 'partialcov', 'partiald', 'partialh', 'partialn', 'partialp', &
+ &  'partialt', 'recoil', 'renorm', 'resonance', 'rp10', 'rp6', 'subfission', 'tabddx', 'urrcomp', 'urrenergy', 'urrmode'/
 !
 ! A keyword can be de-activated by putting a # in front of it.
 ! All first words of the input lines are checked against the list of keywords.
