@@ -1,8 +1,8 @@
 # header: 
 #   title: Al28 Nuclear masses and levels
-#   source: TALYS-2.24
+#   source: TALYS-2.26
 #   user: Arjan Koning
-#   date: 2026-12-15
+#   date: 2026-12-26
 #   format: YANDF-0.4
 # residual: 
 #   Z: 13
@@ -18,7 +18,7 @@
 #     type: Nuclear masses and levels
 #   datablock: 
 #     columns: 11
-#     entries: 99
+#     entries: 98
 ##     Level         Energy          Spin          Parity      Num._Branches  Branch._level  Branch._ratio  Intern._conv     Half-life     Assignment        ENSDF
 ##      []            [MeV]           []             []             []             []             [%]            []            [sec]           []             []
      0            0.000000E+00        3.0             +              0                                                      1.347000E+02                         3+*
@@ -94,11 +94,10 @@
                                                                            --->     6          52.3574       0.000000E+00                           
                                                                            --->     3           3.6648       0.000000E+00                           
                                                                            --->     0          43.9778       0.000000E+00                           
-    14            3.011000E+00        0.0             +              4                                                                                            0+
-                                                                           --->     8           5.5025       0.000000E+00                          B
-                                                                           --->     5          29.5299       0.000000E+00                          B
-                                                                           --->     4          50.0664       0.000000E+00                          B
-                                                                           --->     1          14.9012       0.000000E+00                          B
+    14            3.011000E+00        0.0             +              3                                                                                            0+
+                                                                           --->     8           1.8488       0.000000E+00                          B
+                                                                           --->     5          29.2789       0.000000E+00                          B
+                                                                           --->     4          68.8722       0.000000E+00                          B
     15            3.105000E+00        1.0             +              1                                                      1.500000E-14                          1+
                                                                            --->     1         100.0000       0.000000E+00                           
     16            3.296340E+00        3.0             +              3                                                      8.000000E-15                        (3+)

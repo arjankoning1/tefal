@@ -1,8 +1,8 @@
 # header: 
 #   title: Sc45(n,xg_20-5)S40 gamma-ray production cross section
-#   source: TALYS-2.24
+#   source: TALYS-2.26
 #   user: Arjan Koning
-#   date: 2026-12-15
+#   date: 2026-12-26
 #   format: YANDF-0.4
 # target: 
 #   Z: 21
@@ -10,19 +10,19 @@
 #   nuclide: Sc45
 # reaction: 
 #   type: (n,xg_20-5)
-#   Q-value [MeV]: -5.271733E+01
-#   E-threshold [MeV]:  5.390014E+01
+#   Q-value [MeV]: -5.248096E+01
+#   E-threshold [MeV]:  5.365846E+01
 #   level: 
 #     number: 20
-#     energy [MeV]:  5.756773E+00
+#     energy [MeV]:  5.520405E+00
 #     spin:  0.000000E+00
-#     parity: -1
+#     parity: 1
 #     level: 
 #       number: 5
 #       energy [MeV]:  3.489460E+00
 #       spin:  1.000000E+00
 #       parity: -1
-#   gamma energy [MeV]:  2.267313E+00
+#   gamma energy [MeV]:  2.030945E+00
 #   residual: 
 #     Z: 16
 #     A: 40
@@ -126,11 +126,11 @@
    9.000000E+01   0.000000E+00
    9.500000E+01   0.000000E+00
    1.000000E+02   0.000000E+00
-   1.100000E+02   4.236373E-09
-   1.200000E+02   4.892976E-09
-   1.300000E+02   3.681089E-09
-   1.400000E+02   3.386672E-09
-   1.500000E+02   2.701830E-09
-   1.600000E+02   2.223502E-09
-   1.800000E+02   1.546661E-09
-   2.000000E+02   1.143523E-09
+   1.100000E+02   8.002615E-09
+   1.200000E+02   6.300806E-09
+   1.300000E+02   6.668602E-09
+   1.400000E+02   5.046118E-09
+   1.500000E+02   3.473343E-09
+   1.600000E+02   3.347851E-09
+   1.800000E+02   2.322754E-09
+   2.000000E+02   1.698446E-09

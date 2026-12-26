@@ -1,8 +1,8 @@
 # header: 
 #   title: Ra230 Nuclear masses and levels
-#   source: TALYS-2.24
+#   source: TALYS-2.26
 #   user: Arjan Koning
-#   date: 2026-12-15
+#   date: 2026-12-26
 #   format: YANDF-0.4
 # residual: 
 #   Z: 88
@@ -18,7 +18,7 @@
 #     type: Nuclear masses and levels
 #   datablock: 
 #     columns: 11
-#     entries: 99
+#     entries: 98
 ##     Level         Energy          Spin          Parity      Num._Branches  Branch._level  Branch._ratio  Intern._conv     Half-life     Assignment        ENSDF
 ##      []            [MeV]           []             []             []             []             [%]            []            [sec]           []             []
      0            0.000000E+00        0.0             +              0                                                      5.580000E+03                          0+
@@ -116,7 +116,6 @@
                                                                            --->     2          38.6100       0.000000E+00                           
     29            2.418300E+00       18.0             +              1                                                                                         (18+)
                                                                            --->    27         100.0000       8.510000E-02                           
-    30            2.419412E+00       11.0             +              3                                                                        EJP    level density  
-                                                                           --->    19          18.3545       0.000000E+00                          B
-                                                                           --->    12          81.6451       0.000000E+00                          B
-                                                                           --->     4           0.0004       0.000000E+00                          B
+    30            2.419412E+00       11.0             +              2                                                                        EJP    level density  
+                                                                           --->    19          11.9896       0.000000E+00                          B
+                                                                           --->    12          88.0104       0.000000E+00                          B

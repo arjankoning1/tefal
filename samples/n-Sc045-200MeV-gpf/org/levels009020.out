@@ -1,8 +1,8 @@
 # header: 
 #   title: F20 Nuclear masses and levels
-#   source: TALYS-2.24
+#   source: TALYS-2.26
 #   user: Arjan Koning
-#   date: 2026-12-15
+#   date: 2026-12-26
 #   format: YANDF-0.4
 # residual: 
 #   Z: 9
@@ -18,7 +18,7 @@
 #     type: Nuclear masses and levels
 #   datablock: 
 #     columns: 11
-#     entries: 85
+#     entries: 84
 ##     Level         Energy          Spin          Parity      Num._Branches  Branch._level  Branch._ratio  Intern._conv     Half-life     Assignment        ENSDF
 ##      []            [MeV]           []             []             []             []             [%]            []            [sec]           []             []
      0            0.000000E+00        2.0             +              0                                                      1.101000E+01                          2+
@@ -95,11 +95,10 @@
                                                                            --->     9           6.1000       0.000000E+00                           
                                                                            --->     1          10.7000       0.000000E+00                           
                                                                            --->     0          83.2000       0.000000E+00                           
-    19            3.669000E+00        0.0             -              4                                                                         JP                   
-                                                                           --->    14           0.8043       0.000000E+00                          B
-                                                                           --->     7           0.0451       0.000000E+00                          B
-                                                                           --->     5           0.0971       0.000000E+00                          B
-                                                                           --->     4          99.0535       0.000000E+00                          B
+    19            3.669000E+00        0.0             -              3                                                                         JP                   
+                                                                           --->    15           0.0002       0.000000E+00                          B
+                                                                           --->    14           0.0294       0.000000E+00                          B
+                                                                           --->     4          99.9704       0.000000E+00                          B
     20            3.680170E+00        2.0             +              5                                                      1.540000E-14       J                 1,2
                                                                            --->     7           8.6000       0.000000E+00                           
                                                                            --->     5           4.3000       0.000000E+00                           

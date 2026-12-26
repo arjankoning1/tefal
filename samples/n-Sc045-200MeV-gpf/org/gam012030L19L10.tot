@@ -1,8 +1,8 @@
 # header: 
 #   title: Sc45(n,xg_19-10)Mg30 gamma-ray production cross section
-#   source: TALYS-2.24
+#   source: TALYS-2.26
 #   user: Arjan Koning
-#   date: 2026-12-15
+#   date: 2026-12-26
 #   format: YANDF-0.4
 # target: 
 #   Z: 21
@@ -10,19 +10,19 @@
 #   nuclide: Sc45
 # reaction: 
 #   type: (n,xg_19-10)
-#   Q-value [MeV]: -5.922044E+01
-#   E-threshold [MeV]:  6.054916E+01
+#   Q-value [MeV]: -5.928583E+01
+#   E-threshold [MeV]:  6.061601E+01
 #   level: 
 #     number: 19
-#     energy [MeV]:  5.607341E+00
-#     spin:  2.000000E+00
-#     parity: -1
+#     energy [MeV]:  5.672727E+00
+#     spin:  4.000000E+00
+#     parity: 1
 #     level: 
 #       number: 10
 #       energy [MeV]:  4.260200E+00
 #       spin:  3.000000E+00
 #       parity: -1
-#   gamma energy [MeV]:  1.347141E+00
+#   gamma energy [MeV]:  1.412527E+00
 #   residual: 
 #     Z: 12
 #     A: 30
@@ -129,8 +129,8 @@
    1.100000E+02   0.000000E+00
    1.200000E+02   0.000000E+00
    1.300000E+02   0.000000E+00
-   1.400000E+02   6.305002E-11
-   1.500000E+02   9.739385E-11
-   1.600000E+02   1.739479E-10
-   1.800000E+02   3.071731E-10
-   2.000000E+02   6.202214E-10
+   1.400000E+02   1.367298E-07
+   1.500000E+02   2.082614E-07
+   1.600000E+02   3.528822E-07
+   1.800000E+02   6.152344E-07
+   2.000000E+02   1.236975E-06

@@ -1,8 +1,8 @@
 ## header:
 ##   title: Th232(n,x) nuclear model parameters
-##   source: TALYS-2.24
+##   source: TALYS-2.26
 ##   user: Arjan Koning
-##   date: 2026-12-15
+##   date: 2026-12-26
 ##   format: YANDF-0.4
 ## target:
 ##   Z: 90
@@ -78,6 +78,7 @@ gnadjust         90 233   1.00000
 gpadjust         90 233   1.00000
 gadjust          90 233   1.00000
 Risomer          90 233   1.00000
+Rspincascade     90 233   1.00000
 ## parameters: 
 ##   photon strength function
 gamgam           90 233   0.02400
@@ -211,6 +212,7 @@ gnadjust         90 232   1.00000
 gpadjust         90 232   1.00000
 gadjust          90 232   1.00000
 Risomer          90 232   1.00000
+Rspincascade     90 232   1.00000
 ## parameters: 
 ##   photon strength function
 gamgam           90 232   0.00000
@@ -324,6 +326,7 @@ gnadjust         89 232   1.00000
 gpadjust         89 232   1.00000
 gadjust          89 232   1.00000
 Risomer          89 232   1.00000
+Rspincascade     89 232   1.00000
 ## parameters: 
 ##   photon strength function
 gamgam           89 232   0.00000
@@ -417,6 +420,7 @@ gnadjust         89 231   1.00000
 gpadjust         89 231   1.00000
 gadjust          89 231   1.00000
 Risomer          89 231   1.00000
+Rspincascade     89 231   1.00000
 ## parameters: 
 ##   photon strength function
 gamgam           89 231   0.00000
@@ -510,6 +514,7 @@ gnadjust         89 230   1.00000
 gpadjust         89 230   1.00000
 gadjust          89 230   1.00000
 Risomer          89 230   1.00000
+Rspincascade     89 230   1.00000
 ## parameters: 
 ##   photon strength function
 gamgam           89 230   0.00000
@@ -603,6 +608,7 @@ gnadjust         88 230   1.00000
 gpadjust         88 230   1.00000
 gadjust          88 230   1.00000
 Risomer          88 230   1.00000
+Rspincascade     88 230   1.00000
 ## parameters: 
 ##   photon strength function
 gamgam           88 230   0.00000
@@ -696,6 +702,7 @@ gnadjust         88 229   1.00000
 gpadjust         88 229   1.00000
 gadjust          88 229   1.00000
 Risomer          88 229   1.00000
+Rspincascade     88 229   1.00000
 ## parameters: 
 ##   photon strength function
 gamgam           88 229   0.00000
@@ -816,6 +823,7 @@ gnadjust         90 231   1.00000
 gpadjust         90 231   1.00000
 gadjust          90 231   1.00000
 Risomer          90 231   1.00000
+Rspincascade     90 231   1.00000
 ## parameters: 
 ##   photon strength function
 gamgam           90 231   0.02600
@@ -923,6 +931,7 @@ gnadjust         89 229   1.00000
 gpadjust         89 229   1.00000
 gadjust          89 229   1.00000
 Risomer          89 229   1.00000
+Rspincascade     89 229   1.00000
 ## parameters: 
 ##   photon strength function
 gamgam           89 229   0.00000
@@ -1016,6 +1025,7 @@ gnadjust         88 228   1.00000
 gpadjust         88 228   1.00000
 gadjust          88 228   1.00000
 Risomer          88 228   1.00000
+Rspincascade     88 228   1.00000
 ## parameters: 
 ##   photon strength function
 gamgam           88 228   0.00000
@@ -1136,6 +1146,7 @@ gnadjust         90 230   1.00000
 gpadjust         90 230   1.00000
 gadjust          90 230   1.00000
 Risomer          90 230   1.00000
+Rspincascade     90 230   1.00000
 ## parameters: 
 ##   photon strength function
 gamgam           90 230   0.04300
@@ -1243,6 +1254,7 @@ gnadjust         89 228   1.00000
 gpadjust         89 228   1.00000
 gadjust          89 228   1.00000
 Risomer          89 228   1.00000
+Rspincascade     89 228   1.00000
 ## parameters: 
 ##   photon strength function
 gamgam           89 228   0.00000
@@ -1337,6 +1349,7 @@ gnadjust         88 227   1.00000
 gpadjust         88 227   1.00000
 gadjust          88 227   1.00000
 Risomer          88 227   1.00000
+Rspincascade     88 227   1.00000
 ## parameters: 
 ##   photon strength function
 gamgam           88 227   0.02600
@@ -1430,6 +1443,7 @@ gnadjust         88 231   1.00000
 gpadjust         88 231   1.00000
 gadjust          88 231   1.00000
 Risomer          88 231   1.00000
+Rspincascade     88 231   1.00000
 ## parameters: 
 ##   photon strength function
 gamgam           88 231   0.00000
@@ -1523,6 +1537,7 @@ gnadjust         87 229   1.00000
 gpadjust         87 229   1.00000
 gadjust          87 229   1.00000
 Risomer          87 229   1.00000
+Rspincascade     87 229   1.00000
 ## parameters: 
 ##   photon strength function
 gamgam           87 229   0.00000
@@ -1616,6 +1631,7 @@ gnadjust         87 228   1.00000
 gpadjust         87 228   1.00000
 gadjust          87 228   1.00000
 Risomer          87 228   1.00000
+Rspincascade     87 228   1.00000
 ## parameters: 
 ##   photon strength function
 gamgam           87 228   0.00000
@@ -1709,6 +1725,7 @@ gnadjust         87 227   1.00000
 gpadjust         87 227   1.00000
 gadjust          87 227   1.00000
 Risomer          87 227   1.00000
+Rspincascade     87 227   1.00000
 ## parameters: 
 ##   photon strength function
 gamgam           87 227   0.00000
@@ -1802,6 +1819,7 @@ gnadjust         87 226   1.00000
 gpadjust         87 226   1.00000
 gadjust          87 226   1.00000
 Risomer          87 226   1.00000
+Rspincascade     87 226   1.00000
 ## parameters: 
 ##   photon strength function
 gamgam           87 226   0.00000
@@ -1895,6 +1913,7 @@ gnadjust         86 226   1.00000
 gpadjust         86 226   1.00000
 gadjust          86 226   1.00000
 Risomer          86 226   1.00000
+Rspincascade     86 226   1.00000
 ## parameters: 
 ##   photon strength function
 gamgam           86 226   0.00000
@@ -1988,6 +2007,7 @@ gnadjust         86 225   1.00000
 gpadjust         86 225   1.00000
 gadjust          86 225   1.00000
 Risomer          86 225   1.00000
+Rspincascade     86 225   1.00000
 ## parameters: 
 ##   photon strength function
 gamgam           86 225   0.00000
@@ -2108,6 +2128,7 @@ gnadjust         90 229   1.00000
 gpadjust         90 229   1.00000
 gadjust          90 229   1.00000
 Risomer          90 229   1.00000
+Rspincascade     90 229   1.00000
 ## parameters: 
 ##   photon strength function
 gamgam           90 229   0.03600
@@ -2215,6 +2236,7 @@ gnadjust         89 227   1.00000
 gpadjust         89 227   1.00000
 gadjust          89 227   1.00000
 Risomer          89 227   1.00000
+Rspincascade     89 227   1.00000
 ## parameters: 
 ##   photon strength function
 gamgam           89 227   0.00000
@@ -2308,6 +2330,7 @@ gnadjust         88 226   1.00000
 gpadjust         88 226   1.00000
 gadjust          88 226   1.00000
 Risomer          88 226   1.00000
+Rspincascade     88 226   1.00000
 ## parameters: 
 ##   photon strength function
 gamgam           88 226   0.00000
@@ -2401,6 +2424,7 @@ gnadjust         87 225   1.00000
 gpadjust         87 225   1.00000
 gadjust          87 225   1.00000
 Risomer          87 225   1.00000
+Rspincascade     87 225   1.00000
 ## parameters: 
 ##   photon strength function
 gamgam           87 225   0.00000
@@ -2494,6 +2518,7 @@ gnadjust         86 224   1.00000
 gpadjust         86 224   1.00000
 gadjust          86 224   1.00000
 Risomer          86 224   1.00000
+Rspincascade     86 224   1.00000
 ## parameters: 
 ##   photon strength function
 gamgam           86 224   0.00000
@@ -2613,6 +2638,7 @@ gnadjust         90 228   1.00000
 gpadjust         90 228   1.00000
 gadjust          90 228   1.00000
 Risomer          90 228   1.00000
+Rspincascade     90 228   1.00000
 ## parameters: 
 ##   photon strength function
 gamgam           90 228   0.00000
@@ -2720,6 +2746,7 @@ gnadjust         89 226   1.00000
 gpadjust         89 226   1.00000
 gadjust          89 226   1.00000
 Risomer          89 226   1.00000
+Rspincascade     89 226   1.00000
 ## parameters: 
 ##   photon strength function
 gamgam           89 226   0.00000
@@ -2813,6 +2840,7 @@ gnadjust         88 225   1.00000
 gpadjust         88 225   1.00000
 gadjust          88 225   1.00000
 Risomer          88 225   1.00000
+Rspincascade     88 225   1.00000
 ## parameters: 
 ##   photon strength function
 gamgam           88 225   0.00000

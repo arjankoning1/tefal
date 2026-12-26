@@ -1,8 +1,8 @@
 # header: 
 #   title: Sc45(n,xg_14-8)K35 gamma-ray production cross section
-#   source: TALYS-2.24
+#   source: TALYS-2.26
 #   user: Arjan Koning
-#   date: 2026-12-15
+#   date: 2026-12-26
 #   format: YANDF-0.4
 # target: 
 #   Z: 21
@@ -10,19 +10,19 @@
 #   nuclide: Sc45
 # reaction: 
 #   type: (n,xg_14-8)
-#   Q-value [MeV]: -8.994514E+01
-#   E-threshold [MeV]:  9.196322E+01
+#   Q-value [MeV]: -8.992432E+01
+#   E-threshold [MeV]:  9.194193E+01
 #   level: 
 #     number: 14
-#     energy [MeV]:  9.193198E+00
-#     spin:  7.500000E+00
-#     parity: -1
+#     energy [MeV]:  9.172380E+00
+#     spin:  6.500000E+00
+#     parity: 1
 #     level: 
 #       number: 8
 #       energy [MeV]:  5.536000E+00
 #       spin:  5.500000E+00
 #       parity: 1
-#   gamma energy [MeV]:  3.657198E+00
+#   gamma energy [MeV]:  3.636381E+00
 #   residual: 
 #     Z: 19
 #     A: 35
@@ -131,6 +131,6 @@
    1.300000E+02   0.000000E+00
    1.400000E+02   0.000000E+00
    1.500000E+02   0.000000E+00
-   1.600000E+02   3.989799E-08
-   1.800000E+02   6.479046E-08
-   2.000000E+02   6.823570E-08
+   1.600000E+02   1.455832E-07
+   1.800000E+02   2.303388E-07
+   2.000000E+02   2.339945E-07
