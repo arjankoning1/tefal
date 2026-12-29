@@ -183,7 +183,7 @@ subroutine make33(MF)
 !
       Akeep(ichan,a) = .true.
       if (val <= EthMT(MT)) Akeep(ichan,a) = .false.
-      if (adopt(32,151) .and. val*1.e6 <= EHres) Akeep(ichan,a) = .false.
+      if (adopt(32,151) .and. Efast(ichan,a)*1.e6_sgl <= EHres) Akeep(ichan,a) = .false.
     enddo
   enddo
 !
