@@ -13,7 +13,7 @@ Ref.: A.J. Koning, D. Rochman, J.-Ch. Sublet, N. Dzysiuk,
 ************** G E N E R A L   I N F O R M A T I O N *************
                                                                   
 This evaluated data file is based on a software system built      
-around the nuclear model code TALYS [kon23], version 2.0. It is   
+around the nuclear model code TALYS [kon23], version 2.3. It is
 part of a large collection of isotopic evaluations, all created by
 running the system with either adjusted or default input          
 parameters. This means that the data in the entire collection have
@@ -251,18 +251,21 @@ same procedures as for MF33 are used.
                                                                   
 ***** F I L E   C H E C K I N G   A N D   P R O C E S S I N G ****
 
-This file has been checked and processed by
+The current checking and processing software versions are:
 - the BNL checking codes CHECKR-8.24, FIZCON-8.19 and PSYCHE-8.11
-  [her08],
-- the preprocessing codes PREPRO-2021 [cul23] into a PENDF file,
-- the processing code NJOY-2016.68 [mac10] into a PENDF file and a
-  MCNP (ACE) library,
+  [her08, bnl26],
+- the preprocessing codes PREPRO-2026 [cul26] into a PENDF file,
+- the processing code NJOY-2016.80 [mac10, njoy26] into a PENDF
+  file and an MCNP (ACE) library,
 - MCNP for a standard calculation with the ACE library.
 
 *********************** R E F E R E N C E S **********************
 
-[cul23] D.E. Cullen, PREPRO 2023 - ENDF/B Pre-processing codes,
-        Technical report IAEA-NDS-0241, IAEA (2023)
+[bnl26] IAEA Nuclear Data Section, ENDF Utility Codes, source
+        repository, github.com/IAEA-NDS/ENDF-utility-codes
+        (accessed 2026).
+[cul26] D.E. Cullen, PREPRO 2026: ENDF/B Pre-processing Codes,
+        report IAEA-NDS-0261, IAEA (2026).
 [her08] M. Herman, ENDF Utility Codes Release 8.0, (2008)         
 [kon23] A.J. Koning, S. Hilaire and S. Goriely,
         TALYS: modeling of nuclear reactions,
@@ -273,6 +276,8 @@ This file has been checked and processed by
         technology, Nuclear Data Sheets 155, 1 (2019)             
 [mac10] R.E. Macfarlane and A.C. Kahler, Methods for processing   
         ENDF/B-VII with NJOY, Nuclear Data Sheets 111, 2739 (2010)
+[njoy26] NJOY Collaboration, NJOY2016.80, release notes (2026),
+         github.com/njoy/NJOY2016/releases/tag/2016.80.
                                                                   
 ************************* C O N T E N T S ************************
                                                                   
