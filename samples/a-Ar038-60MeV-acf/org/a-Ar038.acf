@@ -2,7 +2,7 @@
  1.803800+4 3.763661+1         -1          0         17          11831 1451    1
  0.000000+0 0.000000+0          0          0          0          61831 1451    2
  3.967131+0 6.000000+7          1          0      20040       20251831 1451    3
- 0.000000+0 0.000000+0          0          0        143          31831 1451    4
+ 0.000000+0 0.000000+0          0          0        148          31831 1451    4
  18-Ar- 38 IAEA       EVAL-DEC26 A.J. Koning                      1831 1451    5
  ACF-2023             DIST-      REV1-                            1831 1451    6
 ----ACF-2023          Material 1831         REVISION 1            1831 1451    7
@@ -23,7 +23,7 @@ Ref.: A.J. Koning, D. Rochman, J.-Ch. Sublet, N. Dzysiuk,         1831 1451   17
 ************** G E N E R A L   I N F O R M A T I O N *************1831 1451   22
                                                                   1831 1451   23
 This evaluated data file is based on a software system built      1831 1451   24
-around the nuclear model code TALYS [kon23], version 2.0. It is   1831 1451   25
+around the nuclear model code TALYS [kon23], version 2.3. It is   1831 1451   25
 part of a large collection of isotopic evaluations, all created by1831 1451   26
 running the system with either adjusted or default input          1831 1451   27
 parameters. This means that the data in the entire collection have1831 1451   28
@@ -121,34 +121,39 @@ MF3/MT5 to get the residual production cross sections.            1831 1451  119
                                                                   1831 1451  120
 ***** F I L E   C H E C K I N G   A N D   P R O C E S S I N G ****1831 1451  121
                                                                   1831 1451  122
-This file has been checked and processed by                       1831 1451  123
+The current checking and processing software versions are:        1831 1451  123
 - the BNL checking codes CHECKR-8.24, FIZCON-8.19 and PSYCHE-8.11 1831 1451  124
-  [her08],                                                        1831 1451  125
-- the preprocessing codes PREPRO-2021 [cul23] into a PENDF file,  1831 1451  126
-- the processing code NJOY-2016.68 [mac10] into a PENDF file and a1831 1451  127
-  MCNP (ACE) library,                                             1831 1451  128
+  [her08, bnl26],                                                 1831 1451  125
+- the preprocessing codes PREPRO-2026 [cul26] into a PENDF file,  1831 1451  126
+- the processing code NJOY-2016.80 [mac10, njoy26] into a PENDF   1831 1451  127
+  file and an MCNP (ACE) library,                                 1831 1451  128
 - MCNP for a standard calculation with the ACE library.           1831 1451  129
                                                                   1831 1451  130
 *********************** R E F E R E N C E S **********************1831 1451  131
                                                                   1831 1451  132
-[cul23] D.E. Cullen, PREPRO 2023 - ENDF/B Pre-processing codes,   1831 1451  133
-        Technical report IAEA-NDS-0241, IAEA (2023)               1831 1451  134
-[her08] M. Herman, ENDF Utility Codes Release 8.0, (2008)         1831 1451  135
-[kon23] A.J. Koning, S. Hilaire and S. Goriely,                   1831 1451  136
-        TALYS: modeling of nuclear reactions,                     1831 1451  137
-        European Journal of Physics A59 (6), 131 (2023).          1831 1451  138
-[kon19] A.J. Koning, D. Rochman, J.-Ch. Sublet, N. Dzysiuk,       1831 1451  139
-        M. Fleming, and S. van der Marck, TENDL: Complete nuclear 1831 1451  140
-        data library for innovative nuclear science and           1831 1451  141
-        technology, Nuclear Data Sheets 155, 1 (2019)             1831 1451  142
-[mac10] R.E. Macfarlane and A.C. Kahler, Methods for processing   1831 1451  143
-        ENDF/B-VII with NJOY, Nuclear Data Sheets 111, 2739 (2010)1831 1451  144
-                                                                  1831 1451  145
-************************* C O N T E N T S ************************1831 1451  146
-                                                                  1831 1451  147
-                                1        451        150          11831 1451  148
-                                3          5         18          11831 1451  149
-                                6          5        366          11831 1451  150
+[bnl26] IAEA Nuclear Data Section, ENDF Utility Codes, source     1831 1451  133
+        repository, github.com/IAEA-NDS/ENDF-utility-codes        1831 1451  134
+        (accessed 2026).                                          1831 1451  135
+[cul26] D.E. Cullen, PREPRO 2026: ENDF/B Pre-processing Codes,    1831 1451  136
+        report IAEA-NDS-0261, IAEA (2026).                        1831 1451  137
+[her08] M. Herman, ENDF Utility Codes Release 8.0, (2008)         1831 1451  138
+[kon23] A.J. Koning, S. Hilaire and S. Goriely,                   1831 1451  139
+        TALYS: modeling of nuclear reactions,                     1831 1451  140
+        European Journal of Physics A59 (6), 131 (2023).          1831 1451  141
+[kon19] A.J. Koning, D. Rochman, J.-Ch. Sublet, N. Dzysiuk,       1831 1451  142
+        M. Fleming, and S. van der Marck, TENDL: Complete nuclear 1831 1451  143
+        data library for innovative nuclear science and           1831 1451  144
+        technology, Nuclear Data Sheets 155, 1 (2019)             1831 1451  145
+[mac10] R.E. Macfarlane and A.C. Kahler, Methods for processing   1831 1451  146
+        ENDF/B-VII with NJOY, Nuclear Data Sheets 111, 2739 (2010)1831 1451  147
+[njoy26] NJOY Collaboration, NJOY2016.80, release notes (2026),   1831 1451  148
+         github.com/njoy/NJOY2016/releases/tag/2016.80.           1831 1451  149
+                                                                  1831 1451  150
+************************* C O N T E N T S ************************1831 1451  151
+                                                                  1831 1451  152
+                                1        451        155          11831 1451  153
+                                3          5         18          11831 1451  154
+                                6          5        366          11831 1451  155
                                                                   1831 1  099999
                                                                   1831 0  0    0
  1.803800+4 3.763661+1          0          0          0          01831 3  5    1

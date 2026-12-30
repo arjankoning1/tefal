@@ -1,7 +1,7 @@
  9.023200+4 2.300447+2          0          0         17          19040 1451    0
  0.000000+0 0.000000+0          0          0          0          69040 1451    0
  1.000000+0 2.000000+7          1          0         10       20259040 1451    0
- 0.000000+0 0.000000+0          0          0        377        1529040 1451    0
+ 0.000000+0 0.000000+0          0          0        382        1529040 1451    0
  90-Th-232 IAEA       EVAL-DEC26 A.J. Koning and D. Rochman       9040 1451    0
  TENDL-2026           DIST-      REV1-                            9040 1451    0
 ----TENDL-2026        Material 9040         REVISION 1            9040 1451    0
@@ -22,7 +22,7 @@ Ref.: A.J. Koning, D. Rochman, J.-Ch. Sublet, N. Dzysiuk,         9040 1451    0
 ************** G E N E R A L   I N F O R M A T I O N *************9040 1451    0
                                                                   9040 1451    0
 This evaluated data file is based on a software system built      9040 1451    0
-around the nuclear model code TALYS [kon23], version 2.0. It is   9040 1451    0
+around the nuclear model code TALYS [kon23], version 2.3. It is   9040 1451    0
 part of a large collection of isotopic evaluations, all created by9040 1451    0
 running the system with either adjusted or default input          9040 1451    0
 parameters. This means that the data in the entire collection have9040 1451    0
@@ -354,18 +354,21 @@ same procedures as for MF33 are used.                             9040 1451    0
                                                                   9040 1451    0
 ***** F I L E   C H E C K I N G   A N D   P R O C E S S I N G ****9040 1451    0
                                                                   9040 1451    0
-This file has been checked and processed by                       9040 1451    0
+The current checking and processing software versions are:        9040 1451    0
 - the BNL checking codes CHECKR-8.24, FIZCON-8.19 and PSYCHE-8.11 9040 1451    0
-  [her08],                                                        9040 1451    0
-- the preprocessing codes PREPRO-2021 [cul23] into a PENDF file,  9040 1451    0
-- the processing code NJOY-2016.68 [mac10] into a PENDF file and a9040 1451    0
-  MCNP (ACE) library,                                             9040 1451    0
+  [her08, bnl26],                                                 9040 1451    0
+- the preprocessing codes PREPRO-2026 [cul26] into a PENDF file,  9040 1451    0
+- the processing code NJOY-2016.80 [mac10, njoy26] into a PENDF   9040 1451    0
+  file and an MCNP (ACE) library,                                 9040 1451    0
 - MCNP for a standard calculation with the ACE library.           9040 1451    0
                                                                   9040 1451    0
 *********************** R E F E R E N C E S **********************9040 1451    0
                                                                   9040 1451    0
-[cul23] D.E. Cullen, PREPRO 2023 - ENDF/B Pre-processing codes,   9040 1451    0
-        Technical report IAEA-NDS-0241, IAEA (2023)               9040 1451    0
+[bnl26] IAEA Nuclear Data Section, ENDF Utility Codes, source     9040 1451    0
+        repository, github.com/IAEA-NDS/ENDF-utility-codes        9040 1451    0
+        (accessed 2026).                                          9040 1451    0
+[cul26] D.E. Cullen, PREPRO 2026: ENDF/B Pre-processing Codes,    9040 1451    0
+        report IAEA-NDS-0261, IAEA (2026).                        9040 1451    0
 [her08] M. Herman, ENDF Utility Codes Release 8.0, (2008)         9040 1451    0
 [kon23] A.J. Koning, S. Hilaire and S. Goriely,                   9040 1451    0
         TALYS: modeling of nuclear reactions,                     9040 1451    0
@@ -376,10 +379,12 @@ This file has been checked and processed by                       9040 1451    0
         technology, Nuclear Data Sheets 155, 1 (2019)             9040 1451    0
 [mac10] R.E. Macfarlane and A.C. Kahler, Methods for processing   9040 1451    0
         ENDF/B-VII with NJOY, Nuclear Data Sheets 111, 2739 (2010)9040 1451    0
+[njoy26] NJOY Collaboration, NJOY2016.80, release notes (2026),   9040 1451    0
+         github.com/njoy/NJOY2016/releases/tag/2016.80.           9040 1451    0
                                                                   9040 1451    0
 ************************* C O N T E N T S ************************9040 1451    0
                                                                   9040 1451    0
-                                1        451        533          19040 1451    0
+                                1        451        538          19040 1451    0
                                 2        151          4          19040 1451    0
                                 3          1         97          19040 1451    0
                                 3          2         97          19040 1451    0

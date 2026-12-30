@@ -2,7 +2,7 @@
  3.006400+4 6.337996+1         -1          0         17          13025 1451    1
  0.000000+0 0.000000+0          0          0          0          63025 1451    2
  0.000000+0 5.000000+7          1          0          0       20253025 1451    3
- 0.000000+0 0.000000+0          0          0        285         463025 1451    4
+ 0.000000+0 0.000000+0          0          0        290         463025 1451    4
  30-Zn- 64 IAEA       EVAL-DEC26 A.J. Koning                      3025 1451    5
  LIB-2023             DIST-      REV1-                            3025 1451    6
 ----LIB-2023          Material 3025         REVISION 1            3025 1451    7
@@ -23,7 +23,7 @@ Ref.: A.J. Koning, D. Rochman, J.-Ch. Sublet, N. Dzysiuk,         3025 1451   17
 ************** G E N E R A L   I N F O R M A T I O N *************3025 1451   22
                                                                   3025 1451   23
 This evaluated data file is based on a software system built      3025 1451   24
-around the nuclear model code TALYS [kon23], version 2.0. It is   3025 1451   25
+around the nuclear model code TALYS [kon23], version 2.3. It is   3025 1451   25
 part of a large collection of isotopic evaluations, all created by3025 1451   26
 running the system with either adjusted or default input          3025 1451   27
 parameters. This means that the data in the entire collection have3025 1451   28
@@ -263,77 +263,82 @@ same procedures as for MF33 are used.                             3025 1451  261
                                                                   3025 1451  262
 ***** F I L E   C H E C K I N G   A N D   P R O C E S S I N G ****3025 1451  263
                                                                   3025 1451  264
-This file has been checked and processed by                       3025 1451  265
+The current checking and processing software versions are:        3025 1451  265
 - the BNL checking codes CHECKR-8.24, FIZCON-8.19 and PSYCHE-8.11 3025 1451  266
-  [her08],                                                        3025 1451  267
-- the preprocessing codes PREPRO-2021 [cul23] into a PENDF file,  3025 1451  268
-- the processing code NJOY-2016.68 [mac10] into a PENDF file and a3025 1451  269
-  MCNP (ACE) library,                                             3025 1451  270
+  [her08, bnl26],                                                 3025 1451  267
+- the preprocessing codes PREPRO-2026 [cul26] into a PENDF file,  3025 1451  268
+- the processing code NJOY-2016.80 [mac10, njoy26] into a PENDF   3025 1451  269
+  file and an MCNP (ACE) library,                                 3025 1451  270
 - MCNP for a standard calculation with the ACE library.           3025 1451  271
                                                                   3025 1451  272
 *********************** R E F E R E N C E S **********************3025 1451  273
                                                                   3025 1451  274
-[cul23] D.E. Cullen, PREPRO 2023 - ENDF/B Pre-processing codes,   3025 1451  275
-        Technical report IAEA-NDS-0241, IAEA (2023)               3025 1451  276
-[her08] M. Herman, ENDF Utility Codes Release 8.0, (2008)         3025 1451  277
-[kon23] A.J. Koning, S. Hilaire and S. Goriely,                   3025 1451  278
-        TALYS: modeling of nuclear reactions,                     3025 1451  279
-        European Journal of Physics A59 (6), 131 (2023).          3025 1451  280
-[kon19] A.J. Koning, D. Rochman, J.-Ch. Sublet, N. Dzysiuk,       3025 1451  281
-        M. Fleming, and S. van der Marck, TENDL: Complete nuclear 3025 1451  282
-        data library for innovative nuclear science and           3025 1451  283
-        technology, Nuclear Data Sheets 155, 1 (2019)             3025 1451  284
-[mac10] R.E. Macfarlane and A.C. Kahler, Methods for processing   3025 1451  285
-        ENDF/B-VII with NJOY, Nuclear Data Sheets 111, 2739 (2010)3025 1451  286
-                                                                  3025 1451  287
-************************* C O N T E N T S ************************3025 1451  288
-                                                                  3025 1451  289
-                                1        451        335          13025 1451  290
-                                3          3         13          13025 1451  291
-                                3          4          9          13025 1451  292
-                                3          5          5          13025 1451  293
-                                3         16          6          13025 1451  294
-                                3         22          7          13025 1451  295
-                                3         28          6          13025 1451  296
-                                3         32          5          13025 1451  297
-                                3         41          5          13025 1451  298
-                                3         44          5          13025 1451  299
-                                3         50         19          13025 1451  300
-                                3         51         18          13025 1451  301
-                                3         91          9          13025 1451  302
-                                3        102         13          13025 1451  303
-                                3        103         10          13025 1451  304
-                                3        104          7          13025 1451  305
-                                3        105          6          13025 1451  306
-                                3        106          6          13025 1451  307
-                                3        107         11          13025 1451  308
-                                3        108          6          13025 1451  309
-                                3        111          7          13025 1451  310
-                                3        112          6          13025 1451  311
-                                3        115          6          13025 1451  312
-                                3        116          5          13025 1451  313
-                                6          5       1390          13025 1451  314
-                                6         16        421          13025 1451  315
-                                6         22        670          13025 1451  316
-                                6         28        613          13025 1451  317
-                                6         32        344          13025 1451  318
-                                6         41        156          13025 1451  319
-                                6         44        314          13025 1451  320
-                                6         50         33          13025 1451  321
-                                6         51         40          13025 1451  322
-                                6         91        700          13025 1451  323
-                                6        102       1033          13025 1451  324
-                                6        103       1003          13025 1451  325
-                                6        104        449          13025 1451  326
-                                6        105        471          13025 1451  327
-                                6        106        363          13025 1451  328
-                                6        107        991          13025 1451  329
-                                6        108        473          13025 1451  330
-                                6        111        541          13025 1451  331
-                                6        112        561          13025 1451  332
-                                6        115        450          13025 1451  333
-                                6        116        347          13025 1451  334
-                                8          5         39          13025 1451  335
+[bnl26] IAEA Nuclear Data Section, ENDF Utility Codes, source     3025 1451  275
+        repository, github.com/IAEA-NDS/ENDF-utility-codes        3025 1451  276
+        (accessed 2026).                                          3025 1451  277
+[cul26] D.E. Cullen, PREPRO 2026: ENDF/B Pre-processing Codes,    3025 1451  278
+        report IAEA-NDS-0261, IAEA (2026).                        3025 1451  279
+[her08] M. Herman, ENDF Utility Codes Release 8.0, (2008)         3025 1451  280
+[kon23] A.J. Koning, S. Hilaire and S. Goriely,                   3025 1451  281
+        TALYS: modeling of nuclear reactions,                     3025 1451  282
+        European Journal of Physics A59 (6), 131 (2023).          3025 1451  283
+[kon19] A.J. Koning, D. Rochman, J.-Ch. Sublet, N. Dzysiuk,       3025 1451  284
+        M. Fleming, and S. van der Marck, TENDL: Complete nuclear 3025 1451  285
+        data library for innovative nuclear science and           3025 1451  286
+        technology, Nuclear Data Sheets 155, 1 (2019)             3025 1451  287
+[mac10] R.E. Macfarlane and A.C. Kahler, Methods for processing   3025 1451  288
+        ENDF/B-VII with NJOY, Nuclear Data Sheets 111, 2739 (2010)3025 1451  289
+[njoy26] NJOY Collaboration, NJOY2016.80, release notes (2026),   3025 1451  290
+         github.com/njoy/NJOY2016/releases/tag/2016.80.           3025 1451  291
+                                                                  3025 1451  292
+************************* C O N T E N T S ************************3025 1451  293
+                                                                  3025 1451  294
+                                1        451        340          13025 1451  295
+                                3          3         13          13025 1451  296
+                                3          4          9          13025 1451  297
+                                3          5          5          13025 1451  298
+                                3         16          6          13025 1451  299
+                                3         22          7          13025 1451  300
+                                3         28          6          13025 1451  301
+                                3         32          5          13025 1451  302
+                                3         41          5          13025 1451  303
+                                3         44          5          13025 1451  304
+                                3         50         19          13025 1451  305
+                                3         51         18          13025 1451  306
+                                3         91          9          13025 1451  307
+                                3        102         13          13025 1451  308
+                                3        103         10          13025 1451  309
+                                3        104          7          13025 1451  310
+                                3        105          6          13025 1451  311
+                                3        106          6          13025 1451  312
+                                3        107         11          13025 1451  313
+                                3        108          6          13025 1451  314
+                                3        111          7          13025 1451  315
+                                3        112          6          13025 1451  316
+                                3        115          6          13025 1451  317
+                                3        116          5          13025 1451  318
+                                6          5       1390          13025 1451  319
+                                6         16        421          13025 1451  320
+                                6         22        670          13025 1451  321
+                                6         28        613          13025 1451  322
+                                6         32        344          13025 1451  323
+                                6         41        156          13025 1451  324
+                                6         44        314          13025 1451  325
+                                6         50         33          13025 1451  326
+                                6         51         40          13025 1451  327
+                                6         91        700          13025 1451  328
+                                6        102       1033          13025 1451  329
+                                6        103       1003          13025 1451  330
+                                6        104        449          13025 1451  331
+                                6        105        471          13025 1451  332
+                                6        106        363          13025 1451  333
+                                6        107        991          13025 1451  334
+                                6        108        473          13025 1451  335
+                                6        111        541          13025 1451  336
+                                6        112        561          13025 1451  337
+                                6        115        450          13025 1451  338
+                                6        116        347          13025 1451  339
+                                8          5         39          13025 1451  340
                                                                   3025 1  099999
                                                                   3025 0  0    0
  3.006400+4 6.337996+1          0          0          0          03025 3  3    1
